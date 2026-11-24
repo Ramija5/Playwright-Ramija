@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="17.363836">
+<testsuite name="amazoncodegen.spec.ts" timestamp="2026-11-24T13:57:19.954Z" hostname="firefox" tests="1" failures="0" skipped="0" time="15.365" errors="0">
+<testcase name="test1" classname="amazoncodegen.spec.ts" time="15.365">
+<system-out>
+<![CDATA[Get It Today filter is not available for these search results; continuing without it.
+
+[[ATTACHMENT|test-results\amazoncodegen-test1-firefox\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\amazoncodegen-test1-firefox\test-finished-2.png]]
+
+[[ATTACHMENT|test-results\amazoncodegen-test1-firefox\video-1.webm]]
+
+[[ATTACHMENT|test-results\amazoncodegen-test1-firefox\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

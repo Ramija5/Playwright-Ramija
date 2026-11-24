@@ -1,0 +1,5570 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: amazoncodegen.spec.ts >> test1
+- Location: tests\amazoncodegen.spec.ts:12:5
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Apply the filter Get It Today' })
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f3e2]:
+  - navigation "Shortcuts menu" [ref=f3e3]:
+    - heading "Skip to" [level=2] [ref=f3e4]
+    - list "Skip to" [ref=f3e5]:
+      - listitem [ref=f3e6]:
+        - link "main content" [ref=f3e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=f3e8]:
+        - link "Results" [ref=f3e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [aria-hidden] [ref=f3e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=f3e11]
+    - list "Keyboard shortcuts" [ref=f3e12]:
+      - listitem [ref=f3e13]:
+        - link "Search, alt, forward slash" [ref=f3e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [aria-hidden] [ref=f3e15]:
+            - generic [ref=f3e16]: Search
+            - generic [ref=f3e17]:
+              - generic [ref=f3e18]: alt
+              - generic [ref=f3e19]: +
+              - generic [ref=f3e20]: /
+      - listitem [ref=f3e21]:
+        - link "Cart, shift, alt, c" [ref=f3e22] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [aria-hidden] [ref=f3e23]:
+            - generic [ref=f3e24]: Cart
+            - generic [ref=f3e25]:
+              - generic [ref=f3e26]: shift
+              - generic [ref=f3e27]: +
+              - generic [ref=f3e28]: alt
+              - generic [ref=f3e29]: +
+              - generic [ref=f3e30]: C
+      - listitem [ref=f3e31]:
+        - link "Home, shift, alt, h" [ref=f3e32] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [aria-hidden] [ref=f3e33]:
+            - generic [ref=f3e34]: Home
+            - generic [ref=f3e35]:
+              - generic [ref=f3e36]: shift
+              - generic [ref=f3e37]: +
+              - generic [ref=f3e38]: alt
+              - generic [ref=f3e39]: +
+              - generic [ref=f3e40]: H
+      - listitem [ref=f3e41]:
+        - link "Your orders, shift, alt, o" [ref=f3e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [aria-hidden] [ref=f3e43]:
+            - generic [ref=f3e44]: Orders
+            - generic [ref=f3e45]:
+              - generic [ref=f3e46]: shift
+              - generic [ref=f3e47]: +
+              - generic [ref=f3e48]: alt
+              - generic [ref=f3e49]: +
+              - generic [ref=f3e50]: O
+      - listitem [ref=f3e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f3e52] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f3e53]:
+            - generic [ref=f3e54]: Show/Hide shortcuts
+            - generic [ref=f3e55]:
+              - generic [ref=f3e56]: shift
+              - generic [ref=f3e57]: +
+              - generic [ref=f3e58]: alt
+              - generic [ref=f3e59]: +
+              - generic [ref=f3e60]: Z
+    - generic [ref=f3e61]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f3e67]:
+    - navigation "Primary" [ref=f3e68]:
+      - generic [ref=f3e69]:
+        - generic [ref=f3e70]:
+          - link "Amazon.in" [ref=f3e72] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Vijayawada 520012 Update location" [ref=f3e75] [cursor=pointer]:
+            - generic [ref=f3e77]:
+              - generic [ref=f3e78]: Delivering to Vijayawada 520012
+              - generic [ref=f3e79]: Update location
+        - search [ref=f3e82]:
+          - generic [ref=f3e85]:
+            - generic [ref=f3e86]: All
+            - combobox "Select the department you want to search in" [ref=f3e89] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=f3e92]: dresses for women western
+          - generic "Go" [ref=f3e95] [cursor=pointer]:
+            - button "Go" [ref=f3e96]
+        - generic [ref=f3e98]:
+          - generic [ref=f3e99]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f3e100] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=f3e103]:
+                - img "India" [ref=f3e104]
+                - generic [ref=f3e105]: EN
+            - button "Expand to Change Language or Country" [ref=f3e106] [cursor=pointer]
+          - generic [ref=f3e107]:
+            - link "Hello, sign in Account & Lists" [ref=f3e108] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3Ddresses%2Bfor%2Bwomen%2Bwestern%26crid%3DCSIVW4NLTG2W%26sprefix%3Ddress%252Caps%252C886%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f3e109]: Hello, sign in
+              - generic [ref=f3e111]: Account & Lists
+            - button "Expand Account and Lists" [ref=f3e112] [cursor=pointer]
+          - link "Returns & Orders" [ref=f3e113] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f3e114]: Returns
+            - generic [ref=f3e115]: "& Orders"
+          - link "0 items in cart" [ref=f3e116] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [aria-hidden] [ref=f3e118]: "0"
+            - generic [aria-hidden] [ref=f3e121]: Cart
+      - generic [ref=f3e122]:
+        - button "Open All Categories Menu" [ref=f3e124] [cursor=pointer]:
+          - generic [ref=f3e126]: All
+        - list [ref=f3e130]:
+          - listitem [ref=f3e131]:
+            - link "Amazon Pay" [ref=f3e133] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=f3e134]:
+            - link "Mobiles" [ref=f3e136] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=f3e137]:
+            - link "Flights" [ref=f3e139] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+          - listitem [ref=f3e140]:
+            - link "Today's Deals" [ref=f3e142] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=f3e143]:
+            - link "Coupons" [ref=f3e145] [cursor=pointer]:
+              - /url: /coupons?ref_=nav_cs_coupons
+          - listitem [ref=f3e146]:
+            - link "New Releases" [ref=f3e148] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=f3e149]:
+            - link "Bestsellers" [ref=f3e151] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=f3e152]:
+            - link "Electronics" [ref=f3e154] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=f3e155]:
+            - link "Fashion" [ref=f3e157] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=f3e158]:
+            - link "Computers" [ref=f3e160] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=f3e161]:
+            - link "Sports, Fitness & Outdoors" [ref=f3e163] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=f3e164]:
+            - link "Pet Supplies" [ref=f3e166] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=f3e167]:
+            - link "Custom Products" [ref=f3e169] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=f3e170]:
+            - link "Books" [ref=f3e172] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=f3e173]:
+            - link "Kindle eBooks" [ref=f3e175] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=f3e176]:
+            - link "Home & Kitchen" [ref=f3e178] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=f3e179]:
+            - link "Video Games" [ref=f3e181] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=f3e182]:
+            - link "Baby" [ref=f3e184] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=f3e185]:
+            - link "Car & Motorbike" [ref=f3e187] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=f3e188]:
+            - generic [ref=f3e189]:
+              - link "Fresh" [ref=f3e190] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=f3e191] [cursor=pointer]
+          - listitem [ref=f3e192]:
+            - link "Grocery & Gourmet Foods" [ref=f3e194] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=f3e195]:
+            - link "Toys & Games" [ref=f3e197] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=f3e198]:
+            - link "Customer Service" [ref=f3e200] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=f3e201]:
+            - link "Gift Cards" [ref=f3e203] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=f3e204]:
+            - link "Home Improvement" [ref=f3e206] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=f3e207]:
+            - link "Audible" [ref=f3e209] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=f3e210]:
+            - link "Beauty & Personal Care" [ref=f3e212] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=f3e213]:
+            - generic [ref=f3e214]:
+              - link "Prime" [ref=f3e215] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=f3e216] [cursor=pointer]
+          - listitem [ref=f3e217]:
+            - link "Subscribe & Save" [ref=f3e219] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=f3e220]:
+            - link "AmazonBasics" [ref=f3e222] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+      - dialog [ref=f3e225]
+  - generic [ref=f3e227]:
+    - heading [level=1] [ref=f3e230]:
+      - generic [ref=f3e231]:
+        - heading "1-48 of over 30,000 results for \"dresses for women western\"" [level=2] [ref=f3e236]
+        - generic [ref=f3e241]:
+          - generic [aria-hidden] [ref=f3e242]: "Sort by:"
+          - combobox "Sort by:" [ref=f3e243]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [aria-hidden] [ref=f3e246] [cursor=pointer]: Sort by:Featured
+    - generic [ref=f3e248]:
+      - generic [ref=f3e250]:
+        - generic [ref=f3e252]:
+          - generic [ref=f3e256]:
+            - link "Sponsored ad from NUEVOSDAMAS. \"NUEVOSDAMAS Women Kurtis and Ski.\" Shop NUEVOSDAMAS." [ref=f3e257] [cursor=pointer]:
+              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AUhdVWQAkgUBYtyo5IzaLqJB7_xE2RVc3Ybuo2dRI7aYg3lmtPHCup7cxMSNpFXgCx5QGQeA82vAO8A-zYg9IiJBaczT3SPVdX5yuE29_fffj6sPgMibB35vT7tnzevCxvwP2dEUmTpR_VcPOm1jRmSmc2RIl6tCNNPW8YLWdouZgM1VZ8OesPnYXzRJTrVbleFQ-rgrfp4qttZPZOTcdyi7uFRxFhE57lxad92zH1dtO2PNMovd8obK83fsBHxcfBdXCbpdUkLb1kV2CeJqOERICRgIZjkAcxAbD8gKS-Ze-L7ArwMbkmEQiz6ZSEPMlS8OcJCAMaMZAHScoJBWGWcpJy8RV2kG34ervVMvWe1bZd3-0g57xl-obpnvfanfJxYUN48fnntx-_vhil3WDOM8DygE6mBIxZADjhNGHl56IgQKiqkiIqdShDccuynaMtvaPvt4uvDYz0_MQCKlrh2b1itMLduX3LZPSvVjhe4e4KozsTl17osblsnr0NUWKYcyxr4qfNwsfNMec5O6rVFotF9S-kGuMZJay2BlNDkiHhhoKAqponQBahCA7rDQgkwWhARZZMRWgc3x34lIw0F_tIEFUByjIcNE_trooHumm7AAlqXZKgCjsdWzmTB63O8LJVySOfRn4-HUdU45UxC_yQ-kmkCZVp7gcsSZmGhQaGby48yTu4t4PuhXuABd2R5bpnw3VyNif0RosoYYywPVEYZXRPFBbZNUnXkzBOaLoOsmnGtf_QryRakLNKsK7RjCdjrljxjf4bhuziCQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FA3D3B95A-77EF-4212-8691-30D91543E509%3Fstore_ref%3DSB_A02701441WGHNQ7BWCENS-A07633171PPN5J4WLPYVL%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09B1XMZ3Z%2CB09B1XWQMS%2CB0CR446ZN1%26lp_query%3Ddresses%2520for%2520women%2520western%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+            - generic [ref=f3e258]:
+              - generic [ref=f3e260]:
+                - link "NUEVOSDAMAS" [ref=f3e262] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AUhdVWQAkgUBYtyo5IzaLqJB7_xE2RVc3Ybuo2dRI7aYg3lmtPHCup7cxMSNpFXgCx5QGQeA82vAO8A-zYg9IiJBaczT3SPVdX5yuE29_fffj6sPgMibB35vT7tnzevCxvwP2dEUmTpR_VcPOm1jRmSmc2RIl6tCNNPW8YLWdouZgM1VZ8OesPnYXzRJTrVbleFQ-rgrfp4qttZPZOTcdyi7uFRxFhE57lxad92zH1dtO2PNMovd8obK83fsBHxcfBdXCbpdUkLb1kV2CeJqOERICRgIZjkAcxAbD8gKS-Ze-L7ArwMbkmEQiz6ZSEPMlS8OcJCAMaMZAHScoJBWGWcpJy8RV2kG34ervVMvWe1bZd3-0g57xl-obpnvfanfJxYUN48fnntx-_vhil3WDOM8DygE6mBIxZADjhNGHl56IgQKiqkiIqdShDccuynaMtvaPvt4uvDYz0_MQCKlrh2b1itMLduX3LZPSvVjhe4e4KozsTl17osblsnr0NUWKYcyxr4qfNwsfNMec5O6rVFotF9S-kGuMZJay2BlNDkiHhhoKAqponQBahCA7rDQgkwWhARZZMRWgc3x34lIw0F_tIEFUByjIcNE_trooHumm7AAlqXZKgCjsdWzmTB63O8LJVySOfRn4-HUdU45UxC_yQ-kmkCZVp7gcsSZmGhQaGby48yTu4t4PuhXuABd2R5bpnw3VyNif0RosoYYywPVEYZXRPFBbZNUnXkzBOaLoOsmnGtf_QryRakLNKsK7RjCdjrljxjf4bhuziCQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FA3D3B95A-77EF-4212-8691-30D91543E509%3Fstore_ref%3DSB_A02701441WGHNQ7BWCENS-A07633171PPN5J4WLPYVL%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09B1XMZ3Z%2CB09B1XWQMS%2CB0CR446ZN1%26lp_query%3Ddresses%2520for%2520women%2520western%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                  - img "NUEVOSDAMAS" [ref=f3e264]
+                - generic [ref=f3e266]:
+                  - link "NUEVOSDAMAS Women Kurtis and Ski" [ref=f3e267] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AUhdVWQAkgUBYtyo5IzaLqJB7_xE2RVc3Ybuo2dRI7aYg3lmtPHCup7cxMSNpFXgCx5QGQeA82vAO8A-zYg9IiJBaczT3SPVdX5yuE29_fffj6sPgMibB35vT7tnzevCxvwP2dEUmTpR_VcPOm1jRmSmc2RIl6tCNNPW8YLWdouZgM1VZ8OesPnYXzRJTrVbleFQ-rgrfp4qttZPZOTcdyi7uFRxFhE57lxad92zH1dtO2PNMovd8obK83fsBHxcfBdXCbpdUkLb1kV2CeJqOERICRgIZjkAcxAbD8gKS-Ze-L7ArwMbkmEQiz6ZSEPMlS8OcJCAMaMZAHScoJBWGWcpJy8RV2kG34ervVMvWe1bZd3-0g57xl-obpnvfanfJxYUN48fnntx-_vhil3WDOM8DygE6mBIxZADjhNGHl56IgQKiqkiIqdShDccuynaMtvaPvt4uvDYz0_MQCKlrh2b1itMLduX3LZPSvVjhe4e4KozsTl17osblsnr0NUWKYcyxr4qfNwsfNMec5O6rVFotF9S-kGuMZJay2BlNDkiHhhoKAqponQBahCA7rDQgkwWhARZZMRWgc3x34lIw0F_tIEFUByjIcNE_trooHumm7AAlqXZKgCjsdWzmTB63O8LJVySOfRn4-HUdU45UxC_yQ-kmkCZVp7gcsSZmGhQaGby48yTu4t4PuhXuABd2R5bpnw3VyNif0RosoYYywPVEYZXRPFBbZNUnXkzBOaLoOsmnGtf_QryRakLNKsK7RjCdjrljxjf4bhuziCQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FA3D3B95A-77EF-4212-8691-30D91543E509%3Fstore_ref%3DSB_A02701441WGHNQ7BWCENS-A07633171PPN5J4WLPYVL%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09B1XMZ3Z%2CB09B1XWQMS%2CB0CR446ZN1%26lp_query%3Ddresses%2520for%2520women%2520western%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                    - generic [ref=f3e268]:
+                      - generic [ref=f3e269]: NUEVOSDAMAS Women Kurtis and Ski
+                      - generic [aria-hidden] [ref=f3e270]: NUEVOSDAMAS Women Kurtis and Ski
+                  - generic [ref=f3e271]:
+                    - button "Leave feedback on Sponsored ad" [ref=f3e275] [cursor=pointer]: Sponsored
+                    - generic [ref=f3e277]: "|"
+                    - link "Shop NUEVOSDAMAS" [ref=f3e279] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AUhdVWQAkgUBYtyo5IzaLqJB7_xE2RVc3Ybuo2dRI7aYg3lmtPHCup7cxMSNpFXgCx5QGQeA82vAO8A-zYg9IiJBaczT3SPVdX5yuE29_fffj6sPgMibB35vT7tnzevCxvwP2dEUmTpR_VcPOm1jRmSmc2RIl6tCNNPW8YLWdouZgM1VZ8OesPnYXzRJTrVbleFQ-rgrfp4qttZPZOTcdyi7uFRxFhE57lxad92zH1dtO2PNMovd8obK83fsBHxcfBdXCbpdUkLb1kV2CeJqOERICRgIZjkAcxAbD8gKS-Ze-L7ArwMbkmEQiz6ZSEPMlS8OcJCAMaMZAHScoJBWGWcpJy8RV2kG34ervVMvWe1bZd3-0g57xl-obpnvfanfJxYUN48fnntx-_vhil3WDOM8DygE6mBIxZADjhNGHl56IgQKiqkiIqdShDccuynaMtvaPvt4uvDYz0_MQCKlrh2b1itMLduX3LZPSvVjhe4e4KozsTl17osblsnr0NUWKYcyxr4qfNwsfNMec5O6rVFotF9S-kGuMZJay2BlNDkiHhhoKAqponQBahCA7rDQgkwWhARZZMRWgc3x34lIw0F_tIEFUByjIcNE_trooHumm7AAlqXZKgCjsdWzmTB63O8LJVySOfRn4-HUdU45UxC_yQ-kmkCZVp7gcsSZmGhQaGby48yTu4t4PuhXuABd2R5bpnw3VyNif0RosoYYywPVEYZXRPFBbZNUnXkzBOaLoOsmnGtf_QryRakLNKsK7RjCdjrljxjf4bhuziCQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FA3D3B95A-77EF-4212-8691-30D91543E509%3Fstore_ref%3DSB_A02701441WGHNQ7BWCENS-A07633171PPN5J4WLPYVL%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09B1XMZ3Z%2CB09B1XWQMS%2CB0CR446ZN1%26lp_query%3Ddresses%2520for%2520women%2520western%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                      - generic [ref=f3e282]:
+                        - text: Shop
+                        - generic [ref=f3e283]: NUEVOSDAMAS
+              - group [ref=f3e286]:
+                - generic [ref=f3e288]:
+                  - group [ref=f3e290]:
+                    - list [ref=f3e291]:
+                      - listitem [ref=f3e292]:
+                        - generic [ref=f3e294]:
+                          - link [aria-hidden] [ref=f3e295] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                          - link [ref=f3e297] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - img "NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt" [ref=f3e300]
+                          - generic [ref=f3e302]:
+                            - link [aria-hidden] [ref=f3e303] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - link "NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt" [ref=f3e306] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e307]:
+                                - generic [ref=f3e308]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                                - generic [aria-hidden] [ref=f3e309]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                            - link "Rated 4.1 out of 5 stars by 2159 reviews. Go to review section." [ref=f3e310] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5#customerReviews
+                              - generic [ref=f3e311]:
+                                - generic [ref=f3e312]: "4.1"
+                                - generic [ref=f3e313]: 4.1 out of 5 stars.
+                                - generic [ref=f3e315]: (2.1k)
+                            - link "Limited time deal" [ref=f3e317] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_badge&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - link "-83% ₹347.00" [ref=f3e322] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAc2nPoRTDNpDdrB1KYApPApjntObQNTG_nIMwseAHjymSex43voO-gO_caLzHxW_3Jt_iTrx4df3139_lB46mO4OzCn889aehctWqwc7qiWboPiGA4N4JjlfKkXOipOjjtbZbLBdmX-n63Xqij-KqcL_yd_xhJSldSuuhlV1zemxrhsW7P3ti-O22c1R8SytY8LxpP5p5vm2PHc5e21Xxfqx__MgHmq8YjfI1v86ybZs3nLATbLF2llABGcRUloMAxBbB1n2aB63UQCwFP6DUlIMo3GxrxNM_A3xMQ4YowUOA047QCUZ5xmnH0wvB1zwrM8WhkmzN37E2D6UT3hyM7sOzpcDaetM7rNfHk4_cv3358sppneMtzwApcrTcUJAwDTnmVstYzJIoQqmpPRrICJYiOXM8fHJkTszNuvLIM3Sxeu0DVD0b5h1g_GJdb75ZJ-v8cjPhgXB4M_feImydmbO-di7eRnlr21pA0dFerf6glnBdsIAi73a77L5IQFwLeCUQwRNOXJGXpwfOCBBUJik1CKo23E4aDqApSoontMiUaVPuyjCRRVdqs0iDogb4EaUjlPiBIDoHUJyIIEZQARFEkh4oS9cVVO9Vwwdq4oivNidcJl934xvwJELuykw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0CR446ZN1%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e323]:
+                                - generic [ref=f3e324]: "-83%"
+                                - generic [ref=f3e325]:
+                                  - generic [ref=f3e326]: ₹347.00
+                                  - generic [aria-hidden] [ref=f3e327]:
+                                    - text: ₹
+                                    - generic [ref=f3e328]:
+                                      - text: "347"
+                                      - generic [ref=f3e329]: .
+                                    - text: "00"
+                            - generic [ref=f3e330]: "M.R.P: ₹1,999.00"
+                      - listitem [ref=f3e333]:
+                        - generic [ref=f3e335]:
+                          - link [aria-hidden] [ref=f3e336] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                          - link [ref=f3e338] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - img "NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt" [ref=f3e341]
+                          - generic [ref=f3e343]:
+                            - link [aria-hidden] [ref=f3e344] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - link "NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt" [ref=f3e347] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e348]:
+                                - generic [ref=f3e349]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                                - generic [aria-hidden] [ref=f3e350]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                            - link "Rated 4.1 out of 5 stars by 2159 reviews. Go to review section." [ref=f3e351] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_rating&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5#customerReviews
+                              - generic [ref=f3e352]:
+                                - generic [ref=f3e353]: "4.1"
+                                - generic [ref=f3e354]: 4.1 out of 5 stars.
+                                - generic [ref=f3e356]: (2.1k)
+                            - link "Limited time deal" [ref=f3e358] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_badge&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - link "-63% ₹446.00" [ref=f3e363] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbdUWNGw67hpscOJAM7cz2w2KaTb_ELligwLpwaaadoW1g29IZhN0Df8B4Mtnf48X_oP9Bb941fsTE5_Qmz-FNnmp0-PXd7ed7tccGgpNzfzr1pF73olGBreMFzdJdQASzey107bU8XM-MVO0cn67m8xnZrY3ddjlT-_HFejrzt_5DJCltSWmj521xfmdshoeGM3nl-O64dlK9Tyhb8ryoPZp6vmMNup47d-z6-0r18JcJMF_UHuArfJNn7TSrP2Uh2GTpIqUEMIrLKAEFjimAjbs0C1yvhVgIeEKvKAFRvlrRiKd5Bv6egAiXhIECpxmnJYjyjNOMo2emb3h2YA36fceauANvHIyHht_rO4HtjHuTwbBxVq2IRx-_f_n245NdP8EbngNW4HK5oiBhGHDKy5Q1niBRhFBVT2UkK1CC6MD1_M6BNbRag9oL2zSs4qULVGNvrv8QG3tztPFumGT8z96M9-Zobxq_R1w_smJn1z1_Gxmp7WxMSUe3leqHSsJ5wTqCsN1u2_8iCXEh4K1ABFPUTHj5ZvR6fFaQoCRBsUpIqfNmwnAQlUFKdLG5TokOVU2WkSSqSpOVOgQIaBKkIZU1QJAcAkkjIggRlABEUSSHihJp4qKZ6rhgTVzShd6NlwmX3fja-gkrqrLS&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XWQMS%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e364]:
+                                - generic [ref=f3e365]: "-63%"
+                                - generic [ref=f3e366]:
+                                  - generic [ref=f3e367]: ₹446.00
+                                  - generic [aria-hidden] [ref=f3e368]:
+                                    - text: ₹
+                                    - generic [ref=f3e369]:
+                                      - text: "446"
+                                      - generic [ref=f3e370]: .
+                                    - text: "00"
+                            - generic [ref=f3e371]: "M.R.P: ₹1,199.00"
+                      - listitem [aria-hidden] [ref=f3e374]:
+                        - generic [ref=f3e376]:
+                          - link [aria-hidden] [ref=f3e377] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                          - link [ref=f3e379] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                          - generic [ref=f3e384]:
+                            - link [aria-hidden] [ref=f3e385] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                            - link [ref=f3e388] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e389]:
+                                - generic [ref=f3e390]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                                - generic [aria-hidden] [ref=f3e391]: NUEVOSDAMAS Floral Printed Pleated Navy/Multi Skirt
+                            - link [ref=f3e392] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5#customerReviews
+                              - generic [ref=f3e393]:
+                                - generic [ref=f3e394]: "4.1"
+                                - generic [ref=f3e395]: 4.1 out of 5 stars.
+                                - generic [ref=f3e397]: (2.1k)
+                            - link [ref=f3e399] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMbFVHjhsOu4SYHDiRDO0NLBdNs-iV2wcIW2EgvzbQztA1saTuDZffAHzCeTPb3ePE_6H_Qm3eNHzHxOb3Jc3iTpxZWv767_Xyv_lhDcH7uLhaONBpeNiuwfbKiabL3iaAPr4WhmcvTfKklyuCku_G8Jdnn2r5cL5VxdJkvlm7pPkRSryP1Ouh5R_TuzPSgqlnzV5Zrz-qntfuEsjXfZvVHC8e1jMnQsT3LbLyv1Kq_jI_5qv4AX-GbbdpJ0sZTFoBdmqwSSgCjuAhjkOGIAti8S1PfdtqIBYDH9IoSEG43GxryZJuCvycgxAVhIMNJymkBwm3KacrRM93VHNM3JuOxZcztiTPzZ1PNHY0t37Rmo_lk2jyrVcTjj9-_fPvxyWyc4h3fApbhYr2hIGYYcMqLhDWfIFGEUFG6MpJ7UILoyHbcwZExNdqT-gtT14zspQ0U7aDnf4i0g36xc26YpP3PQY8O-sVB136PqHFsRNZ-eP421BLT2umSim4rtQ-VmPOMDQShLMvOv0hClAm4FIigi30dvnntdb2zjPgF8bNNTAqVt2KG_bDwE6KKrTwhKlT6sowkUem1WKFCAEFfgjSgch8QJAdA6hMRBAhKAKIwlINeL-yLq1ai4oy1cEFX6jBax1y2o2vjJyLYsr0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09B1XMZ3Z%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1795524076%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DGgkht5IgyC&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=vl8zg&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=2fsQg&pd_rd_r=2dfab1e3-7faf-4b07-bca5-02504ef964d5
+                              - generic [ref=f3e401]:
+                                - generic [ref=f3e402]: ₹450.00
+                                - generic [aria-hidden] [ref=f3e403]:
+                                  - text: ₹
+                                  - generic [ref=f3e404]:
+                                    - text: "450"
+                                    - generic [ref=f3e405]: .
+                                  - text: "00"
+                            - generic [ref=f3e406]: "M.R.P: ₹1,199.00"
+                  - button "Next page" [ref=f3e410] [cursor=pointer]
+          - generic [ref=f3e415]:
+            - generic [ref=f3e418]:
+              - heading "Results" [level=2] [ref=f3e419]
+              - generic [ref=f3e420]: Check each product page for other buying options. Price and other details may vary based on product size and colour.
+            - generic:
+              - list:
+                - listitem [ref=f3e421]:
+                  - generic [ref=f3e428]:
+                    - link [aria-hidden] [ref=f3e432] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDYzNTMyOjowOjo&url=%2FShasmi-Elegant-Summer-Outfit-244%2Fdp%2FB0FLDZ6P32%2Fref%3Dsr_1_1_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-1-spons%26aref%3DsDr8X66p2E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=sDr8X66p2E&sp_cr=ZAZ
+                    - generic [ref=f3e435]:
+                      - group "colours available" [ref=f3e437]:
+                        - list
+                        - link "+8 other colors/patterns" [ref=f3e439] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDYzNTMyOjowOjo&url=%2FShasmi-Elegant-Summer-Outfit-244%2Fdp%2FB0FLDZ6P32%2Fref%3Dsr_1_1_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-1-spons%26aref%3DsDr8X66p2E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=sDr8X66p2E&sp_cr=ZAZ
+                      - generic [ref=f3e440]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e443] [cursor=pointer]:
+                          - generic [ref=f3e444]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e447]
+                        - link [ref=f3e448] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDYzNTMyOjowOjo&url=%2FShasmi-Elegant-Summer-Outfit-244%2Fdp%2FB0FLDZ6P32%2Fref%3Dsr_1_1_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-1-spons%26aref%3DsDr8X66p2E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=sDr8X66p2E&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Girl's & Women's Pleated Midi Dress with Flutter Sleeves | V-Neck Western Dress for Women | Elegant A-Line Summer Outfit | Office & Casual Wear (Dress 244)" [level=2] [ref=f3e449]: Girl's & Women's Pleated Midi Dress with Flutter Sleeves | V-Neck Western Dress for Women | Elegant A-Line Summer Outfit | Office & Casual Wear (Dress 244)
+                      - generic [ref=f3e451]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=f3e453] [cursor=pointer]:
+                          - generic [ref=f3e455]: 3.9 out of 5 stars
+                        - link "304 ratings" [ref=f3e457] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDYzNTMyOjowOjo&url=%2FShasmi-Elegant-Summer-Outfit-244%2Fdp%2FB0FLDZ6P32%2Fref%3Dsr_1_1_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-1-spons%26aref%3DsDr8X66p2E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=sDr8X66p2E&sp_cr=ZAZ#customerReviews
+                          - text: (304)
+                      - generic [ref=f3e458]:
+                        - link "Limited time deal" [ref=f3e460] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e466]:
+                          - generic [ref=f3e467]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,099 ₹2,099" [ref=f3e468] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDYzNTMyOjowOjo&url=%2FShasmi-Elegant-Summer-Outfit-244%2Fdp%2FB0FLDZ6P32%2Fref%3Dsr_1_1_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-1-spons%26aref%3DsDr8X66p2E%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=sDr8X66p2E&sp_cr=ZAZ
+                            - generic [ref=f3e469]:
+                              - generic [ref=f3e470]: ₹598
+                              - generic [aria-hidden] [ref=f3e471]: ₹598
+                            - generic [ref=f3e472]: "M.R.P: ₹2,099"
+                            - generic [ref=f3e474]:
+                              - generic [ref=f3e475]: ₹2,099
+                              - text: ₹2,099
+                          - text: (72% off)
+                        - generic [ref=f3e479]:
+                          - generic [ref=f3e480]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e481]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e484]:
+                        - generic [ref=f3e485]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e487]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e499] [cursor=pointer]
+                - listitem [ref=f3e500]:
+                  - generic [ref=f3e507]:
+                    - group "Best sellerin Women's Dresses" [ref=f3e512]:
+                      - generic "Best seller" [ref=f3e514]
+                    - link [aria-hidden] [ref=f3e518] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDU4NDMyOjowOjo&url=%2FShasmi-Cinched-Western-Elegant-246%2Fdp%2FB0FLK7M7PK%2Fref%3Dsr_1_2_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-2-spons%26aref%3DewRJY4SHdQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ewRJY4SHdQ&sp_cr=ZAZ
+                    - generic [ref=f3e521]:
+                      - group "colours available" [ref=f3e523]:
+                        - list
+                        - link "+8 other colors/patterns" [ref=f3e525] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDU4NDMyOjowOjo&url=%2FShasmi-Cinched-Western-Elegant-246%2Fdp%2FB0FLK7M7PK%2Fref%3Dsr_1_2_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-2-spons%26aref%3DewRJY4SHdQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ewRJY4SHdQ&sp_cr=ZAZ
+                      - generic [ref=f3e526]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e529] [cursor=pointer]:
+                          - generic [ref=f3e530]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e533]
+                        - link [ref=f3e534] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDU4NDMyOjowOjo&url=%2FShasmi-Cinched-Western-Elegant-246%2Fdp%2FB0FLK7M7PK%2Fref%3Dsr_1_2_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-2-spons%26aref%3DewRJY4SHdQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ewRJY4SHdQ&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Girl's & Women's Solid Color V-Neck A-Line Maxi Dress for Women | New Year Party Outfit | Waist Cinched Puff Sleeve Western | Elegant Casual Wear (Dress 246)" [level=2] [ref=f3e535]: Girl's & Women's Solid Color V-Neck A-Line Maxi Dress for Women | New Year Party Outfit | Waist Cinched Puff Sleeve Western | Elegant Casual Wear (Dress 246)
+                      - generic [ref=f3e536]:
+                        - generic [ref=f3e537]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f3e539] [cursor=pointer]:
+                            - generic [ref=f3e541]: 4.4 out of 5 stars
+                          - link "2,817 ratings" [ref=f3e543] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDU4NDMyOjowOjo&url=%2FShasmi-Cinched-Western-Elegant-246%2Fdp%2FB0FLK7M7PK%2Fref%3Dsr_1_2_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-2-spons%26aref%3DewRJY4SHdQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ewRJY4SHdQ&sp_cr=ZAZ#customerReviews
+                            - text: (2.8K)
+                        - generic [ref=f3e544]: 100+ bought in past month
+                      - generic [ref=f3e545]:
+                        - link "Limited time deal" [ref=f3e547] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e553]:
+                          - generic [ref=f3e554]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,099 ₹2,099" [ref=f3e555] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDU4NDMyOjowOjo&url=%2FShasmi-Cinched-Western-Elegant-246%2Fdp%2FB0FLK7M7PK%2Fref%3Dsr_1_2_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-2-spons%26aref%3DewRJY4SHdQ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ewRJY4SHdQ&sp_cr=ZAZ
+                            - generic [ref=f3e556]:
+                              - generic [ref=f3e557]: ₹598
+                              - generic [aria-hidden] [ref=f3e558]: ₹598
+                            - generic [ref=f3e559]: "M.R.P: ₹2,099"
+                            - generic [ref=f3e561]:
+                              - generic [ref=f3e562]: ₹2,099
+                              - text: ₹2,099
+                          - text: (72% off)
+                        - generic [ref=f3e566]:
+                          - generic [ref=f3e567]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e568]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e571]:
+                        - generic [ref=f3e572]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e574]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e586] [cursor=pointer]
+                - listitem [ref=f3e587]:
+                  - generic [ref=f3e594]:
+                    - link [aria-hidden] [ref=f3e598] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDY2MDMyOjowOjo&url=%2FShasmi-Brown-Applique-Collared-211%2Fdp%2FB0FMYKLW44%2Fref%3Dsr_1_3_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-3-spons%26aref%3DXcSLJXiAa4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XcSLJXiAa4&sp_cr=ZAZ
+                    - generic [ref=f3e601]:
+                      - group "colours available" [ref=f3e603]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=f3e605] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDY2MDMyOjowOjo&url=%2FShasmi-Brown-Applique-Collared-211%2Fdp%2FB0FMYKLW44%2Fref%3Dsr_1_3_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-3-spons%26aref%3DXcSLJXiAa4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XcSLJXiAa4&sp_cr=ZAZ
+                      - generic [ref=f3e606]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e609] [cursor=pointer]:
+                          - generic [ref=f3e610]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e613]
+                        - link [ref=f3e614] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDY2MDMyOjowOjo&url=%2FShasmi-Brown-Applique-Collared-211%2Fdp%2FB0FMYKLW44%2Fref%3Dsr_1_3_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-3-spons%26aref%3DXcSLJXiAa4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XcSLJXiAa4&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women’s Solid Color Applique Lace-Up Collared Short Sleeve, Side-Tie Waist Long Casual Maxi Women Dress Outfit Long Evening Midi Western Party Dress for Women (Dress 211)" [level=2] [ref=f3e615]: Women’s Solid Color Applique Lace-Up Collared Short Sleeve, Side-Tie Waist Long Casual Maxi Women Dress Outfit Long Evening Midi Western Party Dress for Women (Dress 211)
+                      - generic [ref=f3e616]:
+                        - generic [ref=f3e617]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e619] [cursor=pointer]:
+                            - generic [ref=f3e621]: 4.2 out of 5 stars
+                          - link "882 ratings" [ref=f3e623] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDY2MDMyOjowOjo&url=%2FShasmi-Brown-Applique-Collared-211%2Fdp%2FB0FMYKLW44%2Fref%3Dsr_1_3_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-3-spons%26aref%3DXcSLJXiAa4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XcSLJXiAa4&sp_cr=ZAZ#customerReviews
+                            - text: (882)
+                        - generic [ref=f3e624]: 50+ bought in past month
+                      - generic [ref=f3e625]:
+                        - link "Limited time deal" [ref=f3e627] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e633]:
+                          - generic [ref=f3e634]: Price, product page
+                          - 'link "₹648 M.R.P: ₹2,299 ₹2,299" [ref=f3e635] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxMTY4MTk0NDY2MDMyOjowOjo&url=%2FShasmi-Brown-Applique-Collared-211%2Fdp%2FB0FMYKLW44%2Fref%3Dsr_1_3_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-3-spons%26aref%3DXcSLJXiAa4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XcSLJXiAa4&sp_cr=ZAZ
+                            - generic [ref=f3e636]:
+                              - generic [ref=f3e637]: ₹648
+                              - generic [aria-hidden] [ref=f3e638]: ₹648
+                            - generic [ref=f3e639]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e641]:
+                              - generic [ref=f3e642]: ₹2,299
+                              - text: ₹2,299
+                          - text: (72% off)
+                        - generic [ref=f3e646]:
+                          - generic [ref=f3e647]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e648]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e651]:
+                        - generic [ref=f3e652]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e654]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e666] [cursor=pointer]
+                - listitem [ref=f3e667]:
+                  - generic [ref=f3e674]:
+                    - link [aria-hidden] [ref=f3e678] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxNTM4NzU5NzAwNzMyOjowOjo&url=%2FLeriya-Fashion-Western-Sleeveless-Outifits%2Fdp%2FB0HL6972SW%2Fref%3Dsr_1_4_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-4-spons%26aref%3DDUZm8QTMgx%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=DUZm8QTMgx&sp_cr=ZAZ
+                    - generic [ref=f3e681]:
+                      - group "colours available" [ref=f3e683]:
+                        - list
+                        - link "+1 other color/pattern" [ref=f3e685] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxNTM4NzU5NzAwNzMyOjowOjo&url=%2FLeriya-Fashion-Western-Sleeveless-Outifits%2Fdp%2FB0HL6972SW%2Fref%3Dsr_1_4_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-4-spons%26aref%3DDUZm8QTMgx%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=DUZm8QTMgx&sp_cr=ZAZ
+                      - generic [ref=f3e686]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e689] [cursor=pointer]:
+                          - generic [ref=f3e690]: Sponsored
+                        - heading "Leriya Fashion" [level=2] [ref=f3e693]
+                        - link [ref=f3e694] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxNTM4NzU5NzAwNzMyOjowOjo&url=%2FLeriya-Fashion-Western-Sleeveless-Outifits%2Fdp%2FB0HL6972SW%2Fref%3Dsr_1_4_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-4-spons%26aref%3DDUZm8QTMgx%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=DUZm8QTMgx&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Dress for Women | Western Floral Printed One Piece Dress for Women midi | Casual Sleeveless Summer Dresses for Beach & Stylish Party Outifits" [level=2] [ref=f3e695]: Dress for Women | Western Floral Printed One Piece Dress for Women midi | Casual Sleeveless Summer Dresses for Beach & Stylish Party Outifits
+                      - generic [ref=f3e697]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e699] [cursor=pointer]:
+                          - generic [ref=f3e701]: 3.8 out of 5 stars
+                        - link "219 ratings" [ref=f3e703] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxNTM4NzU5NzAwNzMyOjowOjo&url=%2FLeriya-Fashion-Western-Sleeveless-Outifits%2Fdp%2FB0HL6972SW%2Fref%3Dsr_1_4_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-4-spons%26aref%3DDUZm8QTMgx%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=DUZm8QTMgx&sp_cr=ZAZ#customerReviews
+                          - text: (219)
+                      - generic [ref=f3e704]:
+                        - generic [ref=f3e706]:
+                          - generic [ref=f3e707]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e708] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAxNTM4NzU5NzAwNzMyOjowOjo&url=%2FLeriya-Fashion-Western-Sleeveless-Outifits%2Fdp%2FB0HL6972SW%2Fref%3Dsr_1_4_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-4-spons%26aref%3DDUZm8QTMgx%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=DUZm8QTMgx&sp_cr=ZAZ
+                            - generic [ref=f3e709]:
+                              - generic [ref=f3e710]: ₹499
+                              - generic [aria-hidden] [ref=f3e711]: ₹499
+                            - generic [ref=f3e712]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e714]:
+                              - generic [ref=f3e715]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e719]:
+                          - generic [ref=f3e720]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e721]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e722]:
+                        - generic [ref=f3e723]: FREE delivery Sun, 29 Nov
+                        - generic "Only 1 left in stock." [ref=f3e728]
+                      - button "Add to cart" [ref=f3e739] [cursor=pointer]
+                - listitem [ref=f3e740]:
+                  - generic [ref=f3e747]:
+                    - link [aria-hidden] [ref=f3e751] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAwODE1Nzk3NzYyMTMyOjowOjo&url=%2FTASHVIKAS-Flutter-Sleeves-Elegant-Silhouette%2Fdp%2FB0CVBBQ5CL%2Fref%3Dsr_1_5_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-5-spons%26aref%3DQhJ5avTvgd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=QhJ5avTvgd&sp_cr=ZAZ
+                    - generic [ref=f3e754]:
+                      - group "colours available" [ref=f3e756]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e758] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAwODE1Nzk3NzYyMTMyOjowOjo&url=%2FTASHVIKAS-Flutter-Sleeves-Elegant-Silhouette%2Fdp%2FB0CVBBQ5CL%2Fref%3Dsr_1_5_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-5-spons%26aref%3DQhJ5avTvgd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=QhJ5avTvgd&sp_cr=ZAZ
+                      - generic [ref=f3e759]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e762] [cursor=pointer]:
+                          - generic [ref=f3e763]: Sponsored
+                        - link [ref=f3e765] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAwODE1Nzk3NzYyMTMyOjowOjo&url=%2FTASHVIKAS-Flutter-Sleeves-Elegant-Silhouette%2Fdp%2FB0CVBBQ5CL%2Fref%3Dsr_1_5_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-5-spons%26aref%3DQhJ5avTvgd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=QhJ5avTvgd&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women’s Fit & Flare Midi Dress" [level=2] [ref=f3e766]: Women’s Fit & Flare Midi Dress
+                      - generic [ref=f3e768]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e770] [cursor=pointer]:
+                          - generic [ref=f3e772]: 3.8 out of 5 stars
+                        - link "173 ratings" [ref=f3e774] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAwODE1Nzk3NzYyMTMyOjowOjo&url=%2FTASHVIKAS-Flutter-Sleeves-Elegant-Silhouette%2Fdp%2FB0CVBBQ5CL%2Fref%3Dsr_1_5_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-5-spons%26aref%3DQhJ5avTvgd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=QhJ5avTvgd&sp_cr=ZAZ#customerReviews
+                          - text: (173)
+                      - generic [ref=f3e777]:
+                        - generic [ref=f3e778]: Price, product page
+                        - 'link "₹999 M.R.P: ₹2,999 ₹2,999" [ref=f3e779] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9hdGY6MzAwODE1Nzk3NzYyMTMyOjowOjo&url=%2FTASHVIKAS-Flutter-Sleeves-Elegant-Silhouette%2Fdp%2FB0CVBBQ5CL%2Fref%3Dsr_1_5_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-5-spons%26aref%3DQhJ5avTvgd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=QhJ5avTvgd&sp_cr=ZAZ
+                          - generic [ref=f3e780]:
+                            - generic [ref=f3e781]: ₹999
+                            - generic [aria-hidden] [ref=f3e782]: ₹999
+                          - generic [ref=f3e783]: "M.R.P: ₹2,999"
+                          - generic [ref=f3e785]:
+                            - generic [ref=f3e786]: ₹2,999
+                            - text: ₹2,999
+                        - text: (67% off)
+                      - generic [ref=f3e787]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e802] [cursor=pointer]
+                - listitem [ref=f3e803]:
+                  - generic [ref=f3e808]:
+                    - generic "Amazon's Choice" [ref=f3e810]:
+                      - group "Amazon's Choice for \"dresses for women western\"" [ref=f3e813]:
+                        - generic [ref=f3e815]: Amazon's Choice
+                    - link [aria-hidden] [ref=f3e819] [cursor=pointer]:
+                      - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=sr_1_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                    - generic [ref=f3e822]:
+                      - group "colours available" [ref=f3e824]:
+                        - list [ref=f3e825]:
+                          - generic [ref=f3e826]:
+                            - listitem:
+                              - link "White":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e827] [cursor=pointer]
+                          - generic [ref=f3e829]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0H8T579Q9/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e830] [cursor=pointer]
+                          - generic [ref=f3e832]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD18L5QN/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e833] [cursor=pointer]
+                          - generic [ref=f3e835]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e836] [cursor=pointer]
+                          - generic [ref=f3e838]:
+                            - listitem:
+                              - link "Coffee Brown":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0H8T5T6XR/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e839] [cursor=pointer]
+                          - generic [ref=f3e841]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1KPS4S/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                                - generic [ref=f3e842] [cursor=pointer]
+                        - link "+4 other colors/patterns" [ref=f3e845] [cursor=pointer]:
+                          - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                          - text: "+4"
+                      - generic [ref=f3e846]:
+                        - heading "KZULLY" [level=2] [ref=f3e848]
+                        - link [ref=f3e849] [cursor=pointer]:
+                          - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=sr_1_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                          - heading "Dress for Women Western Maxi Style, Ethnic Look Outfit for Women, A Line Flared Pattern, Indo Western Dresses, One Piece Long Gown" [level=2] [ref=f3e850]
+                      - generic [ref=f3e851]:
+                        - generic [ref=f3e852]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e854] [cursor=pointer]:
+                            - generic [ref=f3e856]: 4.2 out of 5 stars
+                          - link "466 ratings" [ref=f3e858] [cursor=pointer]:
+                            - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=sr_1_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6#customerReviews
+                            - text: (466)
+                        - generic [ref=f3e859]: 400+ bought in past month
+                      - generic [ref=f3e860]:
+                        - link "Limited time deal" [ref=f3e862] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e868]:
+                          - generic [ref=f3e869]: Price, product page
+                          - 'link "₹399 M.R.P: ₹1,999 ₹1,999" [ref=f3e870] [cursor=pointer]':
+                            - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1K8PJ4/ref=sr_1_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-6
+                            - generic [ref=f3e871]:
+                              - generic [ref=f3e872]: ₹399
+                              - generic [aria-hidden] [ref=f3e873]: ₹399
+                            - generic [ref=f3e874]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e876]:
+                              - generic [ref=f3e877]: ₹1,999
+                              - text: ₹1,999
+                          - text: (80% off)
+                        - generic [ref=f3e881]:
+                          - generic [ref=f3e882]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e883]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e886]:
+                        - generic [ref=f3e887]: FREE delivery Fri, 27 Nov on ₹499 of items fulfilled by Amazon
+                        - generic [ref=f3e889]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e901] [cursor=pointer]
+                - listitem [ref=f3e902]:
+                  - generic [ref=f3e907]:
+                    - group "Best sellerin Women's Dresses" [ref=f3e912]:
+                      - generic "Best seller" [ref=f3e914]
+                    - link [aria-hidden] [ref=f3e918] [cursor=pointer]:
+                      - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=sr_1_7?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                    - generic [ref=f3e921]:
+                      - group "colours available" [ref=f3e923]:
+                        - list [ref=f3e924]:
+                          - generic [ref=f3e925]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e926] [cursor=pointer]
+                          - generic [ref=f3e928]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0FLKCXMW1/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e929] [cursor=pointer]
+                          - generic [ref=f3e931]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0FLKDK1R5/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e932] [cursor=pointer]
+                          - generic [ref=f3e934]:
+                            - listitem:
+                              - link "Hot Pink":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WQYQ7P/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e935] [cursor=pointer]
+                          - generic [ref=f3e937]:
+                            - listitem:
+                              - link "Indigo Blue":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0FLK69GFP/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e938] [cursor=pointer]
+                          - generic [ref=f3e940]:
+                            - listitem:
+                              - link "Magenta":
+                                - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0FLK9NLWP/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                                - generic [ref=f3e941] [cursor=pointer]
+                        - link "+3 other colors/patterns" [ref=f3e944] [cursor=pointer]:
+                          - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                          - text: "+3"
+                      - generic [ref=f3e945]:
+                        - heading "Shasmi" [level=2] [ref=f3e947]
+                        - link [ref=f3e948] [cursor=pointer]:
+                          - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=sr_1_7?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                          - heading "Girl's & Women's Solid Color V-Neck A-Line Maxi Dress for Women | New Year Party Outfit | Waist Cinched Puff Sleeve Western | Elegant Casual Wear (Dress 246)" [level=2] [ref=f3e949]
+                      - generic [ref=f3e950]:
+                        - generic [ref=f3e951]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f3e953] [cursor=pointer]:
+                            - generic [ref=f3e955]: 4.4 out of 5 stars
+                          - link "2,817 ratings" [ref=f3e957] [cursor=pointer]:
+                            - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=sr_1_7?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7#customerReviews
+                            - text: (2.8K)
+                        - generic [ref=f3e958]: 600+ bought in past month
+                      - generic [ref=f3e959]:
+                        - link "Limited time deal" [ref=f3e961] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e967]:
+                          - generic [ref=f3e968]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,099 ₹2,099" [ref=f3e969] [cursor=pointer]':
+                            - /url: /Shasmi-Cinched-Western-Elegant-246/dp/B0G6WMRQNN/ref=sr_1_7?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-7
+                            - generic [ref=f3e970]:
+                              - generic [ref=f3e971]: ₹598
+                              - generic [aria-hidden] [ref=f3e972]: ₹598
+                            - generic [ref=f3e973]: "M.R.P: ₹2,099"
+                            - generic [ref=f3e975]:
+                              - generic [ref=f3e976]: ₹2,099
+                              - text: ₹2,099
+                          - text: (72% off)
+                        - generic [ref=f3e980]:
+                          - generic [ref=f3e981]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e982]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e983]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e998] [cursor=pointer]
+                - listitem [ref=f3e999]:
+                  - generic [ref=f3e1004]:
+                    - group "Best sellerin Women's Dresses" [ref=f3e1009]:
+                      - generic "Best seller" [ref=f3e1011]
+                    - link [aria-hidden] [ref=f3e1015] [cursor=pointer]:
+                      - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=sr_1_8?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                    - generic [ref=f3e1018]:
+                      - group "colours available" [ref=f3e1020]:
+                        - list [ref=f3e1021]:
+                          - generic [ref=f3e1022]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1023] [cursor=pointer]
+                          - generic [ref=f3e1025]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK7Q92R/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1026] [cursor=pointer]
+                          - generic [ref=f3e1028]:
+                            - listitem:
+                              - link "Hot Pink":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0G6X5XZW8/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1029] [cursor=pointer]
+                          - generic [ref=f3e1031]:
+                            - listitem:
+                              - link "Indigo Blue":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK9JC44/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1032] [cursor=pointer]
+                          - generic [ref=f3e1034]:
+                            - listitem:
+                              - link "Magenta":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK7G8H2/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1035] [cursor=pointer]
+                          - generic [ref=f3e1037]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0G6WZD146/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                                - generic [ref=f3e1038] [cursor=pointer]
+                        - link "+3 other colors/patterns" [ref=f3e1041] [cursor=pointer]:
+                          - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                          - text: "+3"
+                      - generic [ref=f3e1042]:
+                        - heading "Shasmi" [level=2] [ref=f3e1044]
+                        - link [ref=f3e1045] [cursor=pointer]:
+                          - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=sr_1_8?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                          - heading "Girl's & Women's Solid Color V-Neck A-Line Maxi Dress for Women | New Year Party Outfit | Waist Cinched Puff Sleeve Western | Elegant Casual Wear (Dress 246)" [level=2] [ref=f3e1046]
+                      - generic [ref=f3e1047]:
+                        - generic [ref=f3e1048]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f3e1050] [cursor=pointer]:
+                            - generic [ref=f3e1052]: 4.4 out of 5 stars
+                          - link "2,817 ratings" [ref=f3e1054] [cursor=pointer]:
+                            - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=sr_1_8?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8#customerReviews
+                            - text: (2.8K)
+                        - generic [ref=f3e1055]: 700+ bought in past month
+                      - generic [ref=f3e1056]:
+                        - link "Limited time deal" [ref=f3e1058] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e1064]:
+                          - generic [ref=f3e1065]: Price, product page
+                          - 'link "₹599 M.R.P: ₹2,099 ₹2,099" [ref=f3e1066] [cursor=pointer]':
+                            - /url: /Shasmi-Cinched-Western-246-Brown-XL/dp/B0FLK6Q7NV/ref=sr_1_8?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-8
+                            - generic [ref=f3e1067]:
+                              - generic [ref=f3e1068]: ₹599
+                              - generic [aria-hidden] [ref=f3e1069]: ₹599
+                            - generic [ref=f3e1070]: "M.R.P: ₹2,099"
+                            - generic [ref=f3e1072]:
+                              - generic [ref=f3e1073]: ₹2,099
+                              - text: ₹2,099
+                          - text: (71% off)
+                        - generic [ref=f3e1077]:
+                          - generic [ref=f3e1078]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1079]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1082]:
+                        - generic [ref=f3e1083]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e1085]: Or fastest delivery Tomorrow 7 am - 12 pm
+                      - button "Add to cart" [ref=f3e1097] [cursor=pointer]
+          - generic [ref=f3e1101]:
+            - generic [ref=f3e1106]:
+              - heading "Trending now" [level=2] [ref=f3e1108]
+              - button "View Sponsored information or leave ad feedback" [ref=f3e1111] [cursor=pointer]: Sponsored
+            - region "Trending now" [ref=f3e1113]:
+              - list [ref=f3e1119]:
+                - listitem "1 of 5" [ref=f3e1120]:
+                  - generic [ref=f3e1127]:
+                    - link [aria-hidden] [ref=f3e1131] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxODk1NTczMzYzMjo6MDo6&url=%2FLeriya-Fashion-Bodycon-Western-Sequins%2Fdp%2FB0G92M9PXC%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G92M9PXC%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3Dpz5i5SAf6r%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pz5i5SAf6r&sp_cr=ZAZ
+                    - generic [ref=f3e1134]:
+                      - group "colours available" [ref=f3e1136]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e1138] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxODk1NTczMzYzMjo6MDo6&url=%2FLeriya-Fashion-Bodycon-Western-Sequins%2Fdp%2FB0G92M9PXC%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G92M9PXC%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3Dpz5i5SAf6r%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pz5i5SAf6r&sp_cr=ZAZ
+                      - generic [ref=f3e1139]:
+                        - heading "Leriya Fashion" [level=2] [ref=f3e1141]
+                        - link [ref=f3e1142] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxODk1NTczMzYzMjo6MDo6&url=%2FLeriya-Fashion-Bodycon-Western-Sequins%2Fdp%2FB0G92M9PXC%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G92M9PXC%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3Dpz5i5SAf6r%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pz5i5SAf6r&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Dress for Woman | Western Premium Sequence Dress for Women | Square Neck Bodycon Dresses with Zipper Closure | One Piece Dresses for Festive & Cocktail Party Outfit" [level=2] [ref=f3e1143]: Dress for Woman | Western Premium Sequence Dress for Women | Square Neck Bodycon Dresses with Zipper Closure | One Piece Dresses for Festive & Cocktail Party Outfit
+                      - generic [ref=f3e1144]:
+                        - generic [ref=f3e1145]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e1147] [cursor=pointer]:
+                            - generic [ref=f3e1149]: 4.2 out of 5 stars
+                          - link "230 ratings" [ref=f3e1151] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxODk1NTczMzYzMjo6MDo6&url=%2FLeriya-Fashion-Bodycon-Western-Sequins%2Fdp%2FB0G92M9PXC%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G92M9PXC%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3Dpz5i5SAf6r%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pz5i5SAf6r&sp_cr=ZAZ#customerReviews
+                            - text: (230)
+                        - generic [ref=f3e1152]: 100+ bought in past month
+                      - generic [ref=f3e1153]:
+                        - generic [ref=f3e1155]:
+                          - generic [ref=f3e1156]: Price, product page
+                          - 'link "₹699 M.R.P: ₹1,999 ₹1,999" [ref=f3e1157] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxODk1NTczMzYzMjo6MDo6&url=%2FLeriya-Fashion-Bodycon-Western-Sequins%2Fdp%2FB0G92M9PXC%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G92M9PXC%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3Dpz5i5SAf6r%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pz5i5SAf6r&sp_cr=ZAZ
+                            - generic [ref=f3e1158]:
+                              - generic [ref=f3e1159]: ₹699
+                              - generic [aria-hidden] [ref=f3e1160]: ₹699
+                            - generic [ref=f3e1161]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e1163]:
+                              - generic [ref=f3e1164]: ₹1,999
+                              - text: ₹1,999
+                          - text: (65% off)
+                        - generic [ref=f3e1168]:
+                          - generic [ref=f3e1169]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1170]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1171]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e1186] [cursor=pointer]
+                - listitem "2 of 5" [ref=f3e1187]:
+                  - generic [ref=f3e1194]:
+                    - link [aria-hidden] [ref=f3e1198] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDg3NTUxNDM4NzUzMjo6MTo6&url=%2FMiss-Chase-Self-Designed-Wrap-Styled-APSS21D14-67-926-08%2Fdp%2FB0G5835X3J%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G5835X3J%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3D9WLavf0mDw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9WLavf0mDw&sp_cr=ZAZ
+                    - generic [ref=f3e1201]:
+                      - group "colours available" [ref=f3e1203]:
+                        - list
+                        - link "+35 other colors/patterns" [ref=f3e1205] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDg3NTUxNDM4NzUzMjo6MTo6&url=%2FMiss-Chase-Self-Designed-Wrap-Styled-APSS21D14-67-926-08%2Fdp%2FB0G5835X3J%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G5835X3J%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3D9WLavf0mDw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9WLavf0mDw&sp_cr=ZAZ
+                      - generic [ref=f3e1206]:
+                        - heading "Miss Chase A+" [level=2] [ref=f3e1208]
+                        - link [ref=f3e1209] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDg3NTUxNDM4NzUzMjo6MTo6&url=%2FMiss-Chase-Self-Designed-Wrap-Styled-APSS21D14-67-926-08%2Fdp%2FB0G5835X3J%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G5835X3J%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3D9WLavf0mDw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9WLavf0mDw&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Floral Printed Relaxed Fit V -Neck 3/4Th Sleeve Georgette Maxi Dress" [level=2] [ref=f3e1210]: Women's Floral Printed Relaxed Fit V -Neck 3/4Th Sleeve Georgette Maxi Dress
+                      - generic [ref=f3e1212]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f3e1214] [cursor=pointer]:
+                          - generic [ref=f3e1216]: 4.0 out of 5 stars
+                        - link "182 ratings" [ref=f3e1218] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDg3NTUxNDM4NzUzMjo6MTo6&url=%2FMiss-Chase-Self-Designed-Wrap-Styled-APSS21D14-67-926-08%2Fdp%2FB0G5835X3J%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G5835X3J%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3D9WLavf0mDw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9WLavf0mDw&sp_cr=ZAZ#customerReviews
+                          - text: (182)
+                      - generic [ref=f3e1219]:
+                        - generic [ref=f3e1221]:
+                          - generic [ref=f3e1222]: Price, product page
+                          - 'link "₹1,299 M.R.P: ₹3,389 ₹3,389" [ref=f3e1223] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDg3NTUxNDM4NzUzMjo6MTo6&url=%2FMiss-Chase-Self-Designed-Wrap-Styled-APSS21D14-67-926-08%2Fdp%2FB0G5835X3J%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0G5835X3J%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3D9WLavf0mDw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9WLavf0mDw&sp_cr=ZAZ
+                            - generic [ref=f3e1224]:
+                              - generic [ref=f3e1225]: ₹1,299
+                              - generic [aria-hidden] [ref=f3e1226]: ₹1,299
+                            - generic [ref=f3e1227]: "M.R.P: ₹3,389"
+                            - generic [ref=f3e1229]:
+                              - generic [ref=f3e1230]: ₹3,389
+                              - text: ₹3,389
+                          - text: (62% off)
+                        - generic [ref=f3e1234]:
+                          - generic [ref=f3e1235]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1236]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1239]:
+                        - generic [ref=f3e1240]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e1242]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e1254] [cursor=pointer]
+                - listitem "3 of 5" [ref=f3e1255]:
+                  - generic [ref=f3e1262]:
+                    - link [aria-hidden] [ref=f3e1266] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTE2ODE5NDQ2MzYzMjo6Mjo6&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F9TDYRH8%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0F9TDYRH8%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DCCxeZslFuW%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=CCxeZslFuW&sp_cr=ZAZ
+                    - generic [ref=f3e1269]:
+                      - group "colours available" [ref=f3e1271]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=f3e1273] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTE2ODE5NDQ2MzYzMjo6Mjo6&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F9TDYRH8%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0F9TDYRH8%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DCCxeZslFuW%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=CCxeZslFuW&sp_cr=ZAZ
+                      - generic [ref=f3e1274]:
+                        - heading "Shasmi" [level=2] [ref=f3e1276]
+                        - link [ref=f3e1277] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTE2ODE5NDQ2MzYzMjo6Mjo6&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F9TDYRH8%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0F9TDYRH8%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DCCxeZslFuW%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=CCxeZslFuW&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Girl's & Women's Solid A-Line Ruched Puff Sleeve Maxi Long Evening One Piece Long Dress for Women Stylish (Dress 131)" [level=2] [ref=f3e1278]: Girl's & Women's Solid A-Line Ruched Puff Sleeve Maxi Long Evening One Piece Long Dress for Women Stylish (Dress 131)
+                      - generic [ref=f3e1279]:
+                        - generic [ref=f3e1280]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f3e1282] [cursor=pointer]:
+                            - generic [ref=f3e1284]: 4.1 out of 5 stars
+                          - link "1,386 ratings" [ref=f3e1286] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTE2ODE5NDQ2MzYzMjo6Mjo6&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F9TDYRH8%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0F9TDYRH8%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DCCxeZslFuW%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=CCxeZslFuW&sp_cr=ZAZ#customerReviews
+                            - text: (1.3K)
+                        - generic [ref=f3e1287]: 50+ bought in past month
+                      - generic [ref=f3e1288]:
+                        - link "Limited time deal" [ref=f3e1290] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e1296]:
+                          - generic [ref=f3e1297]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,299 ₹2,299" [ref=f3e1298] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTE2ODE5NDQ2MzYzMjo6Mjo6&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F9TDYRH8%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0F9TDYRH8%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DCCxeZslFuW%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=CCxeZslFuW&sp_cr=ZAZ
+                            - generic [ref=f3e1299]:
+                              - generic [ref=f3e1300]: ₹598
+                              - generic [aria-hidden] [ref=f3e1301]: ₹598
+                            - generic [ref=f3e1302]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e1304]:
+                              - generic [ref=f3e1305]: ₹2,299
+                              - text: ₹2,299
+                          - text: (74% off)
+                        - generic [ref=f3e1309]:
+                          - generic [ref=f3e1310]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1311]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1312]: FREE delivery Fri, 27 Nov
+                      - button "Add to cart" [ref=f3e1327] [cursor=pointer]
+                - listitem "4 of 5" [ref=f3e1328]:
+                  - generic [ref=f3e1335]:
+                    - link [aria-hidden] [ref=f3e1339] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTUzNzQ3ODEyMjQzMjo6Mzo6&url=%2FLAMA-STORE-Womens-Oversized-T-Shirt%2Fdp%2FB0FH1YW485%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FH1YW485%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DVXnaoUXis2%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VXnaoUXis2&sp_cr=ZAZ
+                    - generic [ref=f3e1342]:
+                      - group "colours available" [ref=f3e1344]:
+                        - list
+                        - link "+35 other colors/patterns" [ref=f3e1346] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTUzNzQ3ODEyMjQzMjo6Mzo6&url=%2FLAMA-STORE-Womens-Oversized-T-Shirt%2Fdp%2FB0FH1YW485%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FH1YW485%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DVXnaoUXis2%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VXnaoUXis2&sp_cr=ZAZ
+                      - generic [ref=f3e1347]:
+                        - heading "LAMA STORE" [level=2] [ref=f3e1349]
+                        - link [ref=f3e1350] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTUzNzQ3ODEyMjQzMjo6Mzo6&url=%2FLAMA-STORE-Womens-Oversized-T-Shirt%2Fdp%2FB0FH1YW485%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FH1YW485%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DVXnaoUXis2%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VXnaoUXis2&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Printed Oversized T-Shirt Dress, Cotton, 3/4 Sleeve Length, Casual Loose Fit, Comfort Wear Extra Comfy Oversized Printed Pocket T-Shirt Dress" [level=2] [ref=f3e1351]: Women's Printed Oversized T-Shirt Dress, Cotton, 3/4 Sleeve Length, Casual Loose Fit, Comfort Wear Extra Comfy Oversized Printed Pocket T-Shirt Dress
+                      - generic [ref=f3e1353]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=f3e1355] [cursor=pointer]:
+                          - generic [ref=f3e1357]: 4.2 out of 5 stars
+                        - link "46 ratings" [ref=f3e1359] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTUzNzQ3ODEyMjQzMjo6Mzo6&url=%2FLAMA-STORE-Womens-Oversized-T-Shirt%2Fdp%2FB0FH1YW485%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FH1YW485%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DVXnaoUXis2%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VXnaoUXis2&sp_cr=ZAZ#customerReviews
+                          - text: (46)
+                      - generic [ref=f3e1360]:
+                        - generic [ref=f3e1362]:
+                          - generic [ref=f3e1363]: Price, product page
+                          - 'link "₹1,999 M.R.P: ₹3,000 ₹3,000" [ref=f3e1364] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTUzNzQ3ODEyMjQzMjo6Mzo6&url=%2FLAMA-STORE-Womens-Oversized-T-Shirt%2Fdp%2FB0FH1YW485%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FH1YW485%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DVXnaoUXis2%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=VXnaoUXis2&sp_cr=ZAZ
+                            - generic [ref=f3e1365]:
+                              - generic [ref=f3e1366]: ₹1,999
+                              - generic [aria-hidden] [ref=f3e1367]: ₹1,999
+                            - generic [ref=f3e1368]: "M.R.P: ₹3,000"
+                            - generic [ref=f3e1370]:
+                              - generic [ref=f3e1371]: ₹3,000
+                              - text: ₹3,000
+                          - text: (33% off)
+                        - generic [ref=f3e1375]:
+                          - generic [ref=f3e1376]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1377]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1378]: FREE delivery Mon, 30 Nov
+                      - generic [ref=f3e1396] [cursor=pointer]:
+                        - button "Add to cart" [ref=f3e1397]
+                        - generic [aria-hidden] [ref=f3e1398]: Add to cart
+                - listitem "5 of 5" [ref=f3e1399]:
+                  - generic [ref=f3e1406]:
+                    - link [aria-hidden] [ref=f3e1410] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTA4MzY2NDQ4NTczMjo6NDo6&url=%2FLabel-Aarna-Digital-Adjustable-Vacation%2Fdp%2FB0DHY5STGX%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DHY5STGX%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DgqEvjFyFbb%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=gqEvjFyFbb&sp_cr=ZAZ
+                    - generic [ref=f3e1413]:
+                      - generic [ref=f3e1414]:
+                        - heading "Label Aarna" [level=2] [ref=f3e1416]
+                        - link [ref=f3e1417] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTA4MzY2NDQ4NTczMjo6NDo6&url=%2FLabel-Aarna-Digital-Adjustable-Vacation%2Fdp%2FB0DHY5STGX%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DHY5STGX%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DgqEvjFyFbb%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=gqEvjFyFbb&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Premium Soft Satin Kaftan Dress for Women | Digital Print | Free Size (M-3XL) | Hidden Adjustable Belt |Maxi | Stylish Beach Wear Purple" [level=2] [ref=f3e1418]: Premium Soft Satin Kaftan Dress for Women | Digital Print | Free Size (M-3XL) | Hidden Adjustable Belt |Maxi | Stylish Beach Wear Purple
+                      - generic [ref=f3e1420]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=f3e1422] [cursor=pointer]:
+                          - generic [ref=f3e1424]: 4.1 out of 5 stars
+                        - link "45 ratings" [ref=f3e1426] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTA4MzY2NDQ4NTczMjo6NDo6&url=%2FLabel-Aarna-Digital-Adjustable-Vacation%2Fdp%2FB0DHY5STGX%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DHY5STGX%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DgqEvjFyFbb%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=gqEvjFyFbb&sp_cr=ZAZ#customerReviews
+                          - text: (45)
+                      - generic [ref=f3e1427]:
+                        - generic [ref=f3e1429]:
+                          - generic [ref=f3e1430]: Price, product page
+                          - 'link "₹1,199 M.R.P: ₹3,332 ₹3,332" [ref=f3e1431] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo1MzExODU2Njg1MzY4NzM2OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTA4MzY2NDQ4NTczMjo6NDo6&url=%2FLabel-Aarna-Digital-Adjustable-Vacation%2Fdp%2FB0DHY5STGX%2Fref%3Dsxin_13_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%253Aamzn1.sym.e56084ea-0096-4303-b5e6-9e157bd6cb3b%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DHY5STGX%26pd_rd_r%3D2c0e4dbf-a31a-416f-9733-c4a033d2e477%26pd_rd_w%3Dzmzb4%26pd_rd_wg%3DJXOfd%26pf_rd_p%3De56084ea-0096-4303-b5e6-9e157bd6cb3b%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-883a54c7-f466-4d42-997c-6d482a360a1a-spons%26aref%3DgqEvjFyFbb%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=gqEvjFyFbb&sp_cr=ZAZ
+                            - generic [ref=f3e1432]:
+                              - generic [ref=f3e1433]: ₹1,199
+                              - generic [aria-hidden] [ref=f3e1434]: ₹1,199
+                            - generic [ref=f3e1435]: "M.R.P: ₹3,332"
+                            - generic [ref=f3e1437]:
+                              - generic [ref=f3e1438]: ₹3,332
+                              - text: ₹3,332
+                          - text: (64% off)
+                        - generic [ref=f3e1442]:
+                          - generic [ref=f3e1443]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1444]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1445]: FREE delivery Mon, 30 Nov
+                      - generic [ref=f3e1465] [cursor=pointer]:
+                        - button "Add to cart" [ref=f3e1466]
+                        - generic [aria-hidden] [ref=f3e1467]: Add to cart
+          - generic [ref=f3e1469]:
+            - heading "More results" [level=2] [ref=f3e1473]
+            - generic:
+              - list:
+                - listitem [ref=f3e1474]:
+                  - generic [ref=f3e1479]:
+                    - link [aria-hidden] [ref=f3e1483] [cursor=pointer]:
+                      - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5CR73BV/ref=sr_1_9?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9
+                    - generic [ref=f3e1486]:
+                      - group "colours available" [ref=f3e1488]:
+                        - list [ref=f3e1489]:
+                          - generic [ref=f3e1490]:
+                            - listitem:
+                              - link "Grey":
+                                - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5CR73BV/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9
+                                - generic [ref=f3e1491] [cursor=pointer]
+                          - generic [ref=f3e1493]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5D1DQ8D/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9
+                                - generic [ref=f3e1494] [cursor=pointer]
+                      - generic [ref=f3e1496]:
+                        - heading "LITZO" [level=2] [ref=f3e1498]
+                        - link [ref=f3e1499] [cursor=pointer]:
+                          - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5CR73BV/ref=sr_1_9?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9
+                          - heading "Women’s One Piece Dress - Georgette Solid Color Western Gown | Long Sleeve Round Neck Fit & Flare Flared Hem Design | A-Line Maxi Dress for Women | New Year Party Outfit (NO-17-18)" [level=2] [ref=f3e1500]
+                      - generic [ref=f3e1501]:
+                        - generic [ref=f3e1502]:
+                          - text: "3.0"
+                          - button "3.0 out of 5 stars, rating details" [ref=f3e1504] [cursor=pointer]:
+                            - generic [ref=f3e1506]: 3.0 out of 5 stars
+                          - link "88 ratings" [ref=f3e1508] [cursor=pointer]:
+                            - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5CR73BV/ref=sr_1_9?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9#customerReviews
+                            - text: (88)
+                        - generic [ref=f3e1509]: 300+ bought in past month
+                      - generic [ref=f3e1510]:
+                        - generic [ref=f3e1512]:
+                          - generic [ref=f3e1513]: Price, product page
+                          - 'link "₹629 M.R.P: ₹3,999 ₹3,999" [ref=f3e1514] [cursor=pointer]':
+                            - /url: /LITZO-Womens-Piece-Dress-Line/dp/B0H5CR73BV/ref=sr_1_9?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-9
+                            - generic [ref=f3e1515]:
+                              - generic [ref=f3e1516]: ₹629
+                              - generic [aria-hidden] [ref=f3e1517]: ₹629
+                            - generic [ref=f3e1518]: "M.R.P: ₹3,999"
+                            - generic [ref=f3e1520]:
+                              - generic [ref=f3e1521]: ₹3,999
+                              - text: ₹3,999
+                          - text: (84% off)
+                        - generic [ref=f3e1525]:
+                          - generic [ref=f3e1526]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1527]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1530]:
+                        - generic [ref=f3e1531]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e1533]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e1545] [cursor=pointer]
+                - listitem [ref=f3e1546]:
+                  - generic [ref=f3e1551]:
+                    - link [aria-hidden] [ref=f3e1555] [cursor=pointer]:
+                      - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=sr_1_10?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                    - generic [ref=f3e1558]:
+                      - group "colours available" [ref=f3e1560]:
+                        - list [ref=f3e1561]:
+                          - generic [ref=f3e1562]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1563] [cursor=pointer]
+                          - generic [ref=f3e1565]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0H8T579Q9/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1566] [cursor=pointer]
+                          - generic [ref=f3e1568]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD18L5QN/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1569] [cursor=pointer]
+                          - generic [ref=f3e1571]:
+                            - listitem:
+                              - link "Coffee Brown":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0H8T5T6XR/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1572] [cursor=pointer]
+                          - generic [ref=f3e1574]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD1KPS4S/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1575] [cursor=pointer]
+                          - generic [ref=f3e1577]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0H8SZ79KG/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                                - generic [ref=f3e1578] [cursor=pointer]
+                        - link "+4 other colors/patterns" [ref=f3e1581] [cursor=pointer]:
+                          - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                          - text: "+4"
+                      - generic [ref=f3e1582]:
+                        - heading "KZULLY" [level=2] [ref=f3e1584]
+                        - link [ref=f3e1585] [cursor=pointer]:
+                          - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=sr_1_10?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                          - heading "Dress for Women Western Maxi Style, Ethnic Look Outfit for Women, A Line Flared Pattern, Indo Western Dresses, One Piece Long Gown" [level=2] [ref=f3e1586]
+                      - generic [ref=f3e1587]:
+                        - generic [ref=f3e1588]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e1590] [cursor=pointer]:
+                            - generic [ref=f3e1592]: 4.2 out of 5 stars
+                          - link "466 ratings" [ref=f3e1594] [cursor=pointer]:
+                            - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=sr_1_10?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10#customerReviews
+                            - text: (466)
+                        - generic [ref=f3e1595]: 300+ bought in past month
+                      - generic [ref=f3e1596]:
+                        - generic [ref=f3e1598]:
+                          - generic [ref=f3e1599]: Price, product page
+                          - 'link "₹399 M.R.P: ₹1,999 ₹1,999" [ref=f3e1600] [cursor=pointer]':
+                            - /url: /KZULLY-Feminine-Detail-Stylish-Allover/dp/B0GD183PJH/ref=sr_1_10?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-10
+                            - generic [ref=f3e1601]:
+                              - generic [ref=f3e1602]: ₹399
+                              - generic [aria-hidden] [ref=f3e1603]: ₹399
+                            - generic [ref=f3e1604]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e1606]:
+                              - generic [ref=f3e1607]: ₹1,999
+                              - text: ₹1,999
+                          - text: (80% off)
+                        - generic [ref=f3e1611]:
+                          - generic [ref=f3e1612]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1613]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1614]: FREE delivery Sun, 29 Nov on ₹499 of items fulfilled by Amazon
+                      - button "Add to cart" [ref=f3e1629] [cursor=pointer]
+                - listitem [ref=f3e1630]:
+                  - generic [ref=f3e1637]:
+                    - link [aria-hidden] [ref=f3e1641] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDA5NzQ2OTM5MTMyOjowOjo&url=%2FLeriya-Fashion-Viscose-Western-LF-WD1272_Black%2Fdp%2FB0DY82DDH5%2Fref%3Dsr_1_11_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-11-spons%26aref%3D2Ad5q98bxU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=2Ad5q98bxU&sp_cr=ZAZ
+                    - generic [ref=f3e1644]:
+                      - group "colours available" [ref=f3e1646]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=f3e1648] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDA5NzQ2OTM5MTMyOjowOjo&url=%2FLeriya-Fashion-Viscose-Western-LF-WD1272_Black%2Fdp%2FB0DY82DDH5%2Fref%3Dsr_1_11_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-11-spons%26aref%3D2Ad5q98bxU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=2Ad5q98bxU&sp_cr=ZAZ
+                      - generic [ref=f3e1649]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e1652] [cursor=pointer]:
+                          - generic [ref=f3e1653]: Sponsored
+                        - heading "Leriya Fashion" [level=2] [ref=f3e1656]
+                        - link [ref=f3e1657] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDA5NzQ2OTM5MTMyOjowOjo&url=%2FLeriya-Fashion-Viscose-Western-LF-WD1272_Black%2Fdp%2FB0DY82DDH5%2Fref%3Dsr_1_11_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-11-spons%26aref%3D2Ad5q98bxU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=2Ad5q98bxU&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women Women’s Floral Printed V-Neck Long Sleeve Fit & Flare Mini Dress – Casual Western One Piece Dress" [level=2] [ref=f3e1658]: Women Women’s Floral Printed V-Neck Long Sleeve Fit & Flare Mini Dress – Casual Western One Piece Dress
+                      - generic [ref=f3e1660]:
+                        - text: "3.3"
+                        - button "3.3 out of 5 stars, rating details" [ref=f3e1662] [cursor=pointer]:
+                          - generic [ref=f3e1664]: 3.3 out of 5 stars
+                        - link "143 ratings" [ref=f3e1666] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDA5NzQ2OTM5MTMyOjowOjo&url=%2FLeriya-Fashion-Viscose-Western-LF-WD1272_Black%2Fdp%2FB0DY82DDH5%2Fref%3Dsr_1_11_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-11-spons%26aref%3D2Ad5q98bxU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=2Ad5q98bxU&sp_cr=ZAZ#customerReviews
+                          - text: (143)
+                      - generic [ref=f3e1669]:
+                        - generic [ref=f3e1670]: Price, product page
+                        - 'link "₹492 M.R.P: ₹1,999 ₹1,999" [ref=f3e1671] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDA5NzQ2OTM5MTMyOjowOjo&url=%2FLeriya-Fashion-Viscose-Western-LF-WD1272_Black%2Fdp%2FB0DY82DDH5%2Fref%3Dsr_1_11_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-11-spons%26aref%3D2Ad5q98bxU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=2Ad5q98bxU&sp_cr=ZAZ
+                          - generic [ref=f3e1672]:
+                            - generic [ref=f3e1673]: ₹492
+                            - generic [aria-hidden] [ref=f3e1674]: ₹492
+                          - generic [ref=f3e1675]: "M.R.P: ₹1,999"
+                          - generic [ref=f3e1677]:
+                            - generic [ref=f3e1678]: ₹1,999
+                            - text: ₹1,999
+                        - text: (75% off)
+                      - generic [ref=f3e1681]:
+                        - generic [ref=f3e1682]: FREE delivery Fri, 27 Nov on ₹499 of items fulfilled by Amazon
+                        - generic [ref=f3e1684]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e1696] [cursor=pointer]
+                - listitem [ref=f3e1697]:
+                  - generic [ref=f3e1704]:
+                    - link [aria-hidden] [ref=f3e1708] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDEwMDM0NDI1NDMyOjowOjo&url=%2FLeriya-Fashion-Womens-Western-LF-WD-1020_Blue%2Fdp%2FB0F78Y7N4L%2Fref%3Dsr_1_12_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-12-spons%26aref%3DcdmPmLZNkN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=cdmPmLZNkN&sp_cr=ZAZ
+                    - generic [ref=f3e1711]:
+                      - group "colours available" [ref=f3e1713]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=f3e1715] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDEwMDM0NDI1NDMyOjowOjo&url=%2FLeriya-Fashion-Womens-Western-LF-WD-1020_Blue%2Fdp%2FB0F78Y7N4L%2Fref%3Dsr_1_12_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-12-spons%26aref%3DcdmPmLZNkN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=cdmPmLZNkN&sp_cr=ZAZ
+                      - generic [ref=f3e1716]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e1719] [cursor=pointer]:
+                          - generic [ref=f3e1720]: Sponsored
+                        - heading "Leriya Fashion" [level=2] [ref=f3e1723]
+                        - link [ref=f3e1724] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDEwMDM0NDI1NDMyOjowOjo&url=%2FLeriya-Fashion-Womens-Western-LF-WD-1020_Blue%2Fdp%2FB0F78Y7N4L%2Fref%3Dsr_1_12_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-12-spons%26aref%3DcdmPmLZNkN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=cdmPmLZNkN&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Jumpsuit for Women Stylish Western| Casual Jumpsuit for Girls |One Piece Western Dress for Womens |Mini Dress for Woman |Midi Dresses Westerns" [level=2] [ref=f3e1725]: Jumpsuit for Women Stylish Western| Casual Jumpsuit for Girls |One Piece Western Dress for Womens |Mini Dress for Woman |Midi Dresses Westerns
+                      - generic [ref=f3e1727]:
+                        - text: "3.6"
+                        - button "3.6 out of 5 stars, rating details" [ref=f3e1729] [cursor=pointer]:
+                          - generic [ref=f3e1731]: 3.6 out of 5 stars
+                        - link "365 ratings" [ref=f3e1733] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDEwMDM0NDI1NDMyOjowOjo&url=%2FLeriya-Fashion-Womens-Western-LF-WD-1020_Blue%2Fdp%2FB0F78Y7N4L%2Fref%3Dsr_1_12_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-12-spons%26aref%3DcdmPmLZNkN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=cdmPmLZNkN&sp_cr=ZAZ#customerReviews
+                          - text: (365)
+                      - generic [ref=f3e1734]:
+                        - generic [ref=f3e1736]:
+                          - generic [ref=f3e1737]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e1738] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDEwMDM0NDI1NDMyOjowOjo&url=%2FLeriya-Fashion-Womens-Western-LF-WD-1020_Blue%2Fdp%2FB0F78Y7N4L%2Fref%3Dsr_1_12_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-12-spons%26aref%3DcdmPmLZNkN%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=cdmPmLZNkN&sp_cr=ZAZ
+                            - generic [ref=f3e1739]:
+                              - generic [ref=f3e1740]: ₹499
+                              - generic [aria-hidden] [ref=f3e1741]: ₹499
+                            - generic [ref=f3e1742]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e1744]:
+                              - generic [ref=f3e1745]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e1749]:
+                          - generic [ref=f3e1750]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1751]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1754]:
+                        - generic [ref=f3e1755]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e1757]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e1769] [cursor=pointer]
+                - listitem [ref=f3e1770]:
+                  - generic [ref=f3e1777]:
+                    - link [aria-hidden] [ref=f3e1781] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMDIyOTE3MzI2MTMyOjowOjo&url=%2FAahwan-Backless-Crisscross-Bodycon-323-Black-XS%2Fdp%2FB0F2TKXGG5%2Fref%3Dsr_1_13_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-13-spons%26aref%3DL7nJINwExk%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=L7nJINwExk&sp_cr=ZAZ
+                    - generic [ref=f3e1784]:
+                      - group "colours available" [ref=f3e1786]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e1788] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMDIyOTE3MzI2MTMyOjowOjo&url=%2FAahwan-Backless-Crisscross-Bodycon-323-Black-XS%2Fdp%2FB0F2TKXGG5%2Fref%3Dsr_1_13_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-13-spons%26aref%3DL7nJINwExk%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=L7nJINwExk&sp_cr=ZAZ
+                      - generic [ref=f3e1789]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e1792] [cursor=pointer]:
+                          - generic [ref=f3e1793]: Sponsored
+                        - heading "Aahwan" [level=2] [ref=f3e1796]
+                        - link [ref=f3e1797] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMDIyOTE3MzI2MTMyOjowOjo&url=%2FAahwan-Backless-Crisscross-Bodycon-323-Black-XS%2Fdp%2FB0F2TKXGG5%2Fref%3Dsr_1_13_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-13-spons%26aref%3DL7nJINwExk%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=L7nJINwExk&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Fit & Flare Above the Knee Black Solid Backless Crisscross Lace Up Ruched Boning Corset Bodycon Dress" [level=2] [ref=f3e1798]: Women's Fit & Flare Above the Knee Black Solid Backless Crisscross Lace Up Ruched Boning Corset Bodycon Dress
+                      - generic [ref=f3e1800]:
+                        - text: "3.4"
+                        - button "3.4 out of 5 stars, rating details" [ref=f3e1802] [cursor=pointer]:
+                          - generic [ref=f3e1804]: 3.4 out of 5 stars
+                        - link "141 ratings" [ref=f3e1806] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMDIyOTE3MzI2MTMyOjowOjo&url=%2FAahwan-Backless-Crisscross-Bodycon-323-Black-XS%2Fdp%2FB0F2TKXGG5%2Fref%3Dsr_1_13_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-13-spons%26aref%3DL7nJINwExk%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=L7nJINwExk&sp_cr=ZAZ#customerReviews
+                          - text: (141)
+                      - generic [ref=f3e1809]:
+                        - generic [ref=f3e1810]: Price, product page
+                        - 'link "₹479 M.R.P: ₹1,999 ₹1,999" [ref=f3e1811] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMDIyOTE3MzI2MTMyOjowOjo&url=%2FAahwan-Backless-Crisscross-Bodycon-323-Black-XS%2Fdp%2FB0F2TKXGG5%2Fref%3Dsr_1_13_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-13-spons%26aref%3DL7nJINwExk%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=L7nJINwExk&sp_cr=ZAZ
+                          - generic [ref=f3e1812]:
+                            - generic [ref=f3e1813]: ₹479
+                            - generic [aria-hidden] [ref=f3e1814]: ₹479
+                          - generic [ref=f3e1815]: "M.R.P: ₹1,999"
+                          - generic [ref=f3e1817]:
+                            - generic [ref=f3e1818]: ₹1,999
+                            - text: ₹1,999
+                        - text: (76% off)
+                      - generic [ref=f3e1819]: FREE delivery Sun, 29 Nov on ₹499 of items fulfilled by Amazon
+                      - button "Add to cart" [ref=f3e1834] [cursor=pointer]
+                - listitem [ref=f3e1835]:
+                  - generic [ref=f3e1842]:
+                    - link [aria-hidden] [ref=f3e1846] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDYzMzMyOjowOjo&url=%2FShasmi-Ruffle-Cocktail-Party-Fitted%2Fdp%2FB0F1MPD8LV%2Fref%3Dsr_1_14_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-14-spons%26aref%3Dn3dZruws0L%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=n3dZruws0L&sp_cr=ZAZ
+                    - generic [ref=f3e1849]:
+                      - group "colours available" [ref=f3e1851]:
+                        - list
+                        - link "+8 other colors/patterns" [ref=f3e1853] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDYzMzMyOjowOjo&url=%2FShasmi-Ruffle-Cocktail-Party-Fitted%2Fdp%2FB0F1MPD8LV%2Fref%3Dsr_1_14_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-14-spons%26aref%3Dn3dZruws0L%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=n3dZruws0L&sp_cr=ZAZ
+                      - generic [ref=f3e1854]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e1857] [cursor=pointer]:
+                          - generic [ref=f3e1858]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e1861]
+                        - link [ref=f3e1862] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDYzMzMyOjowOjo&url=%2FShasmi-Ruffle-Cocktail-Party-Fitted%2Fdp%2FB0F1MPD8LV%2Fref%3Dsr_1_14_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-14-spons%26aref%3Dn3dZruws0L%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=n3dZruws0L&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Girl's & Women's Asymmetrical Sleeve Ruffle Trim Cocktail Party Fitted One Piece Knee Length Midi Dress for Women Stylish Dresses (Midi 169)" [level=2] [ref=f3e1863]: Girl's & Women's Asymmetrical Sleeve Ruffle Trim Cocktail Party Fitted One Piece Knee Length Midi Dress for Women Stylish Dresses (Midi 169)
+                      - generic [ref=f3e1865]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f3e1867] [cursor=pointer]:
+                          - generic [ref=f3e1869]: 4.0 out of 5 stars
+                        - link "239 ratings" [ref=f3e1871] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDYzMzMyOjowOjo&url=%2FShasmi-Ruffle-Cocktail-Party-Fitted%2Fdp%2FB0F1MPD8LV%2Fref%3Dsr_1_14_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-14-spons%26aref%3Dn3dZruws0L%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=n3dZruws0L&sp_cr=ZAZ#customerReviews
+                          - text: (239)
+                      - generic [ref=f3e1872]:
+                        - generic [ref=f3e1874]:
+                          - generic [ref=f3e1875]: Price, product page
+                          - 'link "₹499 M.R.P: ₹2,299 ₹2,299" [ref=f3e1876] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDYzMzMyOjowOjo&url=%2FShasmi-Ruffle-Cocktail-Party-Fitted%2Fdp%2FB0F1MPD8LV%2Fref%3Dsr_1_14_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-14-spons%26aref%3Dn3dZruws0L%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=n3dZruws0L&sp_cr=ZAZ
+                            - generic [ref=f3e1877]:
+                              - generic [ref=f3e1878]: ₹499
+                              - generic [aria-hidden] [ref=f3e1879]: ₹499
+                            - generic [ref=f3e1880]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e1882]:
+                              - generic [ref=f3e1883]: ₹2,299
+                              - text: ₹2,299
+                          - text: (78% off)
+                        - generic [ref=f3e1887]:
+                          - generic [ref=f3e1888]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1889]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1890]: FREE delivery Fri, 27 Nov
+                      - button "Add to cart" [ref=f3e1905] [cursor=pointer]
+                - listitem [ref=f3e1906]:
+                  - generic [ref=f3e1913]:
+                    - link [aria-hidden] [ref=f3e1917] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDIyNTQ2NTAxNjMyOjowOjo&url=%2FLeriya-Fashion-co-ord-Summer-X-Large%2Fdp%2FB0CW9Z2TYR%2Fref%3Dsr_1_15_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-15-spons%26aref%3DwlXh1ZGxmV%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=wlXh1ZGxmV&sp_cr=ZAZ
+                    - generic [ref=f3e1920]:
+                      - group "colours available" [ref=f3e1922]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e1924] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDIyNTQ2NTAxNjMyOjowOjo&url=%2FLeriya-Fashion-co-ord-Summer-X-Large%2Fdp%2FB0CW9Z2TYR%2Fref%3Dsr_1_15_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-15-spons%26aref%3DwlXh1ZGxmV%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=wlXh1ZGxmV&sp_cr=ZAZ
+                      - generic [ref=f3e1925]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e1928] [cursor=pointer]:
+                          - generic [ref=f3e1929]: Sponsored
+                        - heading "Leriya Fashion" [level=2] [ref=f3e1932]
+                        - link [ref=f3e1933] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDIyNTQ2NTAxNjMyOjowOjo&url=%2FLeriya-Fashion-co-ord-Summer-X-Large%2Fdp%2FB0CW9Z2TYR%2Fref%3Dsr_1_15_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-15-spons%26aref%3DwlXh1ZGxmV%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=wlXh1ZGxmV&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Co-ord Set for Women Stylish – Trendy Korean Summer Travel Outfit | Lightweight Two Piece Dress for Beach & Holiday Look | Casual Style Textured Dress for Woman" [level=2] [ref=f3e1934]: Co-ord Set for Women Stylish – Trendy Korean Summer Travel Outfit | Lightweight Two Piece Dress for Beach & Holiday Look | Casual Style Textured Dress for Woman
+                      - generic [ref=f3e1936]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e1938] [cursor=pointer]:
+                          - generic [ref=f3e1940]: 3.8 out of 5 stars
+                        - link "218 ratings" [ref=f3e1942] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDIyNTQ2NTAxNjMyOjowOjo&url=%2FLeriya-Fashion-co-ord-Summer-X-Large%2Fdp%2FB0CW9Z2TYR%2Fref%3Dsr_1_15_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-15-spons%26aref%3DwlXh1ZGxmV%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=wlXh1ZGxmV&sp_cr=ZAZ#customerReviews
+                          - text: (218)
+                      - generic [ref=f3e1943]:
+                        - link "Limited time deal" [ref=f3e1945] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e1951]:
+                          - generic [ref=f3e1952]: Price, product page
+                          - 'link "₹550 M.R.P: ₹1,999 ₹1,999" [ref=f3e1953] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxNDIyNTQ2NTAxNjMyOjowOjo&url=%2FLeriya-Fashion-co-ord-Summer-X-Large%2Fdp%2FB0CW9Z2TYR%2Fref%3Dsr_1_15_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-15-spons%26aref%3DwlXh1ZGxmV%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=wlXh1ZGxmV&sp_cr=ZAZ
+                            - generic [ref=f3e1954]:
+                              - generic [ref=f3e1955]: ₹550
+                              - generic [aria-hidden] [ref=f3e1956]: ₹550
+                            - generic [ref=f3e1957]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e1959]:
+                              - generic [ref=f3e1960]: ₹1,999
+                              - text: ₹1,999
+                          - text: (72% off)
+                        - generic [ref=f3e1964]:
+                          - generic [ref=f3e1965]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e1966]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e1969]:
+                        - generic [ref=f3e1970]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e1972]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e1984] [cursor=pointer]
+                - listitem [ref=f3e1985]:
+                  - generic [ref=f3e1990]:
+                    - link [aria-hidden] [ref=f3e1994] [cursor=pointer]:
+                      - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7RK3S/ref=sr_1_16?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                    - generic [ref=f3e1997]:
+                      - group "colours available" [ref=f3e1999]:
+                        - list [ref=f3e2000]:
+                          - generic [ref=f3e2001]:
+                            - listitem:
+                              - link "BLUE":
+                                - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7RK3S/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                                - generic [ref=f3e2002] [cursor=pointer]
+                          - generic [ref=f3e2004]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0HL8SDY9B/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                                - generic [ref=f3e2005] [cursor=pointer]
+                          - generic [ref=f3e2007]:
+                            - listitem:
+                              - link "Orange":
+                                - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0GDVJRQ2N/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                                - generic [ref=f3e2008] [cursor=pointer]
+                          - generic [ref=f3e2010]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7XYK9/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                                - generic [ref=f3e2011] [cursor=pointer]
+                          - generic [ref=f3e2013]:
+                            - listitem:
+                              - link "White":
+                                - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0HL8LCPLW/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                                - generic [ref=f3e2014] [cursor=pointer]
+                      - generic [ref=f3e2016]:
+                        - heading "GRECIILOOKS" [level=2] [ref=f3e2018]
+                        - link [ref=f3e2019] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7RK3S/ref=sr_1_16?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                          - heading "Women Summer Rayon A-Line Midi Dress | Sleeveless Tiered Stappy Sun Dress with Bows and Hearts Print | Casual Square Neck Flared Maxi Dresses for Beach and Vacation" [level=2] [ref=f3e2020]
+                      - generic [ref=f3e2021]:
+                        - generic [ref=f3e2022]:
+                          - text: "3.9"
+                          - button "3.9 out of 5 stars, rating details" [ref=f3e2024] [cursor=pointer]:
+                            - generic [ref=f3e2026]: 3.9 out of 5 stars
+                          - link "560 ratings" [ref=f3e2028] [cursor=pointer]:
+                            - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7RK3S/ref=sr_1_16?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16#customerReviews
+                            - text: (560)
+                        - generic [ref=f3e2029]: 500+ bought in past month
+                      - generic [ref=f3e2030]:
+                        - link "Limited time deal" [ref=f3e2032] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e2038]:
+                          - generic [ref=f3e2039]: Price, product page
+                          - 'link "₹648 M.R.P: ₹1,999 ₹1,999" [ref=f3e2040] [cursor=pointer]':
+                            - /url: /GRECIILOOKS-Elegant-Dresses-Occasions-GL-WD1334-L-BLUE/dp/B0FPB7RK3S/ref=sr_1_16?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-16
+                            - generic [ref=f3e2041]:
+                              - generic [ref=f3e2042]: ₹648
+                              - generic [aria-hidden] [ref=f3e2043]: ₹648
+                            - generic [ref=f3e2044]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2046]:
+                              - generic [ref=f3e2047]: ₹1,999
+                              - text: ₹1,999
+                          - text: (68% off)
+                        - generic [ref=f3e2051]:
+                          - generic [ref=f3e2052]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2053]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2056]:
+                        - generic [ref=f3e2057]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2059]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e2071] [cursor=pointer]
+                - listitem [ref=f3e2072]:
+                  - generic [ref=f3e2077]:
+                    - link [aria-hidden] [ref=f3e2081] [cursor=pointer]:
+                      - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=sr_1_17?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                    - generic [ref=f3e2084]:
+                      - group "colours available" [ref=f3e2086]:
+                        - list [ref=f3e2087]:
+                          - generic [ref=f3e2088]:
+                            - listitem:
+                              - link "MAROON BUTTERFLY":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2089] [cursor=pointer]
+                          - generic [ref=f3e2091]:
+                            - listitem:
+                              - link "RED DRESS":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXGLPX5/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2092] [cursor=pointer]
+                          - generic [ref=f3e2094]:
+                            - listitem:
+                              - link "R_BLACK_DRESS":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0H9YVXMRW/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2095] [cursor=pointer]
+                          - generic [ref=f3e2097]:
+                            - listitem:
+                              - link "R_BLUE_DRESS":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0H9YXLV9D/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2098] [cursor=pointer]
+                          - generic [ref=f3e2100]:
+                            - listitem:
+                              - link "R_MAHENDI_DRESS":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0H9YQXTYW/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2101] [cursor=pointer]
+                          - generic [ref=f3e2103]:
+                            - listitem:
+                              - link "R_MINT_GREEN_DRESS":
+                                - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0H7PP9W1B/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                                - generic [ref=f3e2104] [cursor=pointer]
+                        - link "+1 other color/pattern" [ref=f3e2107] [cursor=pointer]:
+                          - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                          - text: "+1"
+                      - link [ref=f3e2109] [cursor=pointer]:
+                        - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=sr_1_17?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                        - heading "Women's Rayon Floral Print A-Line Midi Dress" [level=2] [ref=f3e2110]
+                      - generic [ref=f3e2111]:
+                        - generic [ref=f3e2112]:
+                          - text: "3.1"
+                          - button "3.1 out of 5 stars, rating details" [ref=f3e2114] [cursor=pointer]:
+                            - generic [ref=f3e2116]: 3.1 out of 5 stars
+                          - link "34 ratings" [ref=f3e2118] [cursor=pointer]:
+                            - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=sr_1_17?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17#customerReviews
+                            - text: (34)
+                        - generic [ref=f3e2119]: 50+ bought in past month
+                      - generic [ref=f3e2120]:
+                        - generic [ref=f3e2122]:
+                          - generic [ref=f3e2123]: Price, product page
+                          - 'link "₹299 ( ₹29,900 /100 g) M.R.P: ₹1,999 ₹1,999" [ref=f3e2124] [cursor=pointer]':
+                            - /url: /FASHDHUN-Womens-Floral-Maroon-Butterfly/dp/B0HBXH8JYQ/ref=sr_1_17?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-17
+                            - generic [ref=f3e2125]:
+                              - generic [ref=f3e2126]: ₹299
+                              - generic [aria-hidden] [ref=f3e2127]: ₹299
+                            - generic [ref=f3e2128]:
+                              - text: (
+                              - generic [ref=f3e2129]:
+                                - generic [ref=f3e2130]: ₹29,900
+                                - text: ₹29,900
+                              - text: /100 g)
+                            - generic [ref=f3e2131]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2133]:
+                              - generic [ref=f3e2134]: ₹1,999
+                              - text: ₹1,999
+                          - text: (85% off)
+                        - generic [ref=f3e2138]:
+                          - generic [ref=f3e2139]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2140]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2143]:
+                        - img "Bazaar" [ref=f3e2146]
+                        - generic [ref=f3e2147]: FREE delivery Tue, 1 Dec
+                      - button "Add to cart" [ref=f3e2159] [cursor=pointer]
+                - listitem [ref=f3e2160]:
+                  - generic [ref=f3e2165]:
+                    - link [aria-hidden] [ref=f3e2169] [cursor=pointer]:
+                      - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0GDLYNHZ4/ref=sr_1_18?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                    - generic [ref=f3e2172]:
+                      - group "colours available" [ref=f3e2174]:
+                        - list [ref=f3e2175]:
+                          - generic [ref=f3e2176]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0GDLYNHZ4/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                                - generic [ref=f3e2177] [cursor=pointer]
+                          - generic [ref=f3e2179]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0HMSQ6X19/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                                - generic [ref=f3e2180] [cursor=pointer]
+                          - generic [ref=f3e2182]:
+                            - listitem:
+                              - link "Orange":
+                                - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0HMSKV9VV/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                                - generic [ref=f3e2183] [cursor=pointer]
+                      - generic [ref=f3e2185]:
+                        - heading "Leriya Fashion" [level=2] [ref=f3e2187]
+                        - link [ref=f3e2188] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0GDLYNHZ4/ref=sr_1_18?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                          - heading "Dress for Women | Western One Piece Dress for Women Short & Long | Half Sleeve Casual Summer Dresses for Beach & Stylish Party Outifits Below The Knee" [level=2] [ref=f3e2189]
+                      - generic [ref=f3e2191]:
+                        - text: "3.6"
+                        - button "3.6 out of 5 stars, rating details" [ref=f3e2193] [cursor=pointer]:
+                          - generic [ref=f3e2195]: 3.6 out of 5 stars
+                        - link "627 ratings" [ref=f3e2197] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0GDLYNHZ4/ref=sr_1_18?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18#customerReviews
+                          - text: (627)
+                      - generic [ref=f3e2198]:
+                        - generic [ref=f3e2200]:
+                          - generic [ref=f3e2201]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e2202] [cursor=pointer]':
+                            - /url: /Leriya-Fashion-Western-Dresses-Outifits/dp/B0GDLYNHZ4/ref=sr_1_18?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-18
+                            - generic [ref=f3e2203]:
+                              - generic [ref=f3e2204]: ₹499
+                              - generic [aria-hidden] [ref=f3e2205]: ₹499
+                            - generic [ref=f3e2206]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2208]:
+                              - generic [ref=f3e2209]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e2213]:
+                          - generic [ref=f3e2214]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2215]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2218]:
+                        - generic [ref=f3e2219]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2221]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e2233] [cursor=pointer]
+                - listitem [ref=f3e2234]:
+                  - generic [ref=f3e2239]:
+                    - link [aria-hidden] [ref=f3e2243] [cursor=pointer]:
+                      - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL97RH5Y/ref=sr_1_19?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                    - generic [ref=f3e2246]:
+                      - group "colours available" [ref=f3e2248]:
+                        - list [ref=f3e2249]:
+                          - generic [ref=f3e2250]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL97RH5Y/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                                - generic [ref=f3e2251] [cursor=pointer]
+                          - generic [ref=f3e2253]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL93CMBB/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                                - generic [ref=f3e2254] [cursor=pointer]
+                          - generic [ref=f3e2256]:
+                            - listitem:
+                              - link "Teal":
+                                - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL94ZRJ1/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                                - generic [ref=f3e2257] [cursor=pointer]
+                      - generic [ref=f3e2259]:
+                        - heading "Lymio" [level=2] [ref=f3e2261]
+                        - link [ref=f3e2262] [cursor=pointer]:
+                          - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL97RH5Y/ref=sr_1_19?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                          - heading "Stylish Dress for Women | One Piece Long Dress | Maxi Dress for Women | Elegant Long Gown (K-177-180)" [level=2] [ref=f3e2263]
+                      - generic [ref=f3e2264]:
+                        - generic [ref=f3e2266]:
+                          - generic [ref=f3e2267]: Price, product page
+                          - 'link "₹739 M.R.P: ₹3,999 ₹3,999" [ref=f3e2268] [cursor=pointer]':
+                            - /url: /Lymio-Piece-Dresses-Women-K-177-Pink-XL/dp/B0HL97RH5Y/ref=sr_1_19?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-19
+                            - generic [ref=f3e2269]:
+                              - generic [ref=f3e2270]: ₹739
+                              - generic [aria-hidden] [ref=f3e2271]: ₹739
+                            - generic [ref=f3e2272]: "M.R.P: ₹3,999"
+                            - generic [ref=f3e2274]:
+                              - generic [ref=f3e2275]: ₹3,999
+                              - text: ₹3,999
+                          - text: (82% off)
+                        - generic [ref=f3e2279]:
+                          - generic [ref=f3e2280]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2281]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2282]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e2297] [cursor=pointer]
+                - listitem [ref=f3e2298]:
+                  - generic [ref=f3e2303]:
+                    - link [aria-hidden] [ref=f3e2307] [cursor=pointer]:
+                      - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDQ8CH6L/ref=sr_1_20?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20
+                    - generic [ref=f3e2310]:
+                      - group "colours available" [ref=f3e2312]:
+                        - list [ref=f3e2313]:
+                          - generic [ref=f3e2314]:
+                            - listitem:
+                              - link "White":
+                                - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDQ8CH6L/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20
+                                - generic [ref=f3e2315] [cursor=pointer]
+                          - generic [ref=f3e2317]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0HL662RRN/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20
+                                - generic [ref=f3e2318] [cursor=pointer]
+                      - generic [ref=f3e2320]:
+                        - heading "Leriya Fashion" [level=2] [ref=f3e2322]
+                        - link [ref=f3e2323] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDQ8CH6L/ref=sr_1_20?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20
+                          - heading "Dress for Women | Western Floral Printed One Piece Dress for Women midi | Casual Sleeveless Summer Dresses for Beach & Stylish Party Outifits" [level=2] [ref=f3e2324]
+                      - generic [ref=f3e2326]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e2328] [cursor=pointer]:
+                          - generic [ref=f3e2330]: 3.8 out of 5 stars
+                        - link "219 ratings" [ref=f3e2332] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDQ8CH6L/ref=sr_1_20?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20#customerReviews
+                          - text: (219)
+                      - generic [ref=f3e2333]:
+                        - generic [ref=f3e2335]:
+                          - generic [ref=f3e2336]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e2337] [cursor=pointer]':
+                            - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDQ8CH6L/ref=sr_1_20?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-20
+                            - generic [ref=f3e2338]:
+                              - generic [ref=f3e2339]: ₹499
+                              - generic [aria-hidden] [ref=f3e2340]: ₹499
+                            - generic [ref=f3e2341]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2343]:
+                              - generic [ref=f3e2344]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e2348]:
+                          - generic [ref=f3e2349]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2350]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2353]:
+                        - generic [ref=f3e2354]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2356]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e2368] [cursor=pointer]
+          - generic [ref=f3e2376]:
+            - link "Sponsored video; click to navigate to featured product page. FIMS - Fashion is my style Rayon Abstract Printed Short Kurti for Women, Tunics Tops, Ethnic Wear for Office, Flared, Mandarin Collar V Neck, Roll-Up Sleeves, Summer Wear, Ideal Gift for Girls" [ref=f3e2380] [cursor=pointer]:
+              - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTktOg1AAjDZqxV_DQhOWmLgwKZ8ngVpDDI-ftIYWShvthkChFK0UgRbTBWsT957AO3gED-Cmh_AQJrbROKvJ_DJIs_z18rrYRPcEQFsNs9vVmabaw9fo-mHe0NvGDT1kDEppu77SkKd3dG7uAIYlGJYANYLqr3egWxZk60o2tQ56hGx5fnqfTWJ0t6ubsthSda0vS5iIHK8MO_WdZDCyYz8ZTMZO5tthNA4j33azIbrtPDjzSUSEEYak7qy6zOIbfmRrOs4ia1Rl8f78-fYhYfurveqyjh8AiqLPKIY7B6DGMTQoabpZL4lt8bSFXkhQEGNFq3JCAR-XCIQCGlN9njLCfxQwKKBRQOGHBFhFDOQntTEbCKEkTyHDgx5ijbIsTuskmec58Xua9GISUoqosh2Ou750En_IZ7keW05i5LcnsWcnnh3yf5GVFI9HXsJn35OqfBQ&v=c1&r=https://www.amazon.in/dp/B0FCG6S77L?aref=twNpTarQwY&pd_rd_i=B0FCG6S77L&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pd_rd_wg=JXOfd&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_w=xfQwW&pd_rd_r=2c0e4dbf-a31a-416f-9733-c4a033d2e477
+            - generic [ref=f3e2390]:
+              - link [aria-hidden] [ref=f3e2396] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTktOg1AAjDZqxV_DQhOWmLgwKZ8ngVpDDI-ftIYWShvthkChFK0UgRbTBWsT957AO3gED-Cmh_AQJrbROKvJ_DJIs_z18rrYRPcEQFsNs9vVmabaw9fo-mHe0NvGDT1kDEppu77SkKd3dG7uAIYlGJYANYLqr3egWxZk60o2tQ56hGx5fnqfTWJ0t6ubsthSda0vS5iIHK8MO_WdZDCyYz8ZTMZO5tthNA4j33azIbrtPDjzSUSEEYak7qy6zOIbfmRrOs4ia1Rl8f78-fYhYfurveqyjh8AiqLPKIY7B6DGMTQoabpZL4lt8bSFXkhQEGNFq3JCAR-XCIQCGlN9njLCfxQwKKBRQOGHBFhFDOQntTEbCKEkTyHDgx5ijbIsTuskmec58Xua9GISUoqosh2Ou750En_IZ7keW05i5LcnsWcnnh3yf5GVFI9HXsJn35OqfBQ&v=c1&r=https://www.amazon.in/FIMS-Fashion-Abstract-Printed-Mandarin/dp/B0FCG6S77L/ref=sxin_24_sbv_search_btf?aref=twNpTarQwY&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=CSIVW4NLTG2W&cv_ct_cx=dresses+for+women+western&keywords=dresses+for+women+western&pd_rd_i=B0FCG6S77L&pd_rd_r=2c0e4dbf-a31a-416f-9733-c4a033d2e477&pd_rd_w=xfQwW&pd_rd_wg=JXOfd&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=9ZQ0K49ATB508R4FESYW&qid=1795524076&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dress%2Caps%2C886&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+              - generic [ref=f3e2401]:
+                - generic [ref=f3e2402]:
+                  - generic [ref=f3e2403]: Sponsored
+                  - link [ref=f3e2407] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTktOg1AAjDZqxV_DQhOWmLgwKZ8ngVpDDI-ftIYWShvthkChFK0UgRbTBWsT957AO3gED-Cmh_AQJrbROKvJ_DJIs_z18rrYRPcEQFsNs9vVmabaw9fo-mHe0NvGDT1kDEppu77SkKd3dG7uAIYlGJYANYLqr3egWxZk60o2tQ56hGx5fnqfTWJ0t6ubsthSda0vS5iIHK8MO_WdZDCyYz8ZTMZO5tthNA4j33azIbrtPDjzSUSEEYak7qy6zOIbfmRrOs4ia1Rl8f78-fYhYfurveqyjh8AiqLPKIY7B6DGMTQoabpZL4lt8bSFXkhQEGNFq3JCAR-XCIQCGlN9njLCfxQwKKBRQOGHBFhFDOQntTEbCKEkTyHDgx5ijbIsTuskmec58Xua9GISUoqosh2Ou750En_IZ7keW05i5LcnsWcnnh3yf5GVFI9HXsJn35OqfBQ&v=c1&r=https://www.amazon.in/FIMS-Fashion-Abstract-Printed-Mandarin/dp/B0FCG6S77L/ref=sxin_24_sbv_search_btf?aref=twNpTarQwY&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=CSIVW4NLTG2W&cv_ct_cx=dresses+for+women+western&keywords=dresses+for+women+western&pd_rd_i=B0FCG6S77L&pd_rd_r=2c0e4dbf-a31a-416f-9733-c4a033d2e477&pd_rd_w=xfQwW&pd_rd_wg=JXOfd&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=9ZQ0K49ATB508R4FESYW&qid=1795524076&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dress%2Caps%2C886&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                    - heading "FIMS - Fashion is my style Rayon Abstract Printed Short Kurti for Women, Tunics Tops, Ethnic Wear for Office, Flared, Mandarin Collar V Neck, Roll-Up Sleeves, Summer Wear, Ideal Gift for Girls" [level=2] [ref=f3e2408]
+                - generic [ref=f3e2410]:
+                  - text: "4.1"
+                  - button "4.1 out of 5 stars, rating details" [ref=f3e2412] [cursor=pointer]:
+                    - generic [ref=f3e2414]: 4.1 out of 5 stars
+                  - link "585 ratings" [ref=f3e2416] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTktOg1AAjDZqxV_DQhOWmLgwKZ8ngVpDDI-ftIYWShvthkChFK0UgRbTBWsT957AO3gED-Cmh_AQJrbROKvJ_DJIs_z18rrYRPcEQFsNs9vVmabaw9fo-mHe0NvGDT1kDEppu77SkKd3dG7uAIYlGJYANYLqr3egWxZk60o2tQ56hGx5fnqfTWJ0t6ubsthSda0vS5iIHK8MO_WdZDCyYz8ZTMZO5tthNA4j33azIbrtPDjzSUSEEYak7qy6zOIbfmRrOs4ia1Rl8f78-fYhYfurveqyjh8AiqLPKIY7B6DGMTQoabpZL4lt8bSFXkhQEGNFq3JCAR-XCIQCGlN9njLCfxQwKKBRQOGHBFhFDOQntTEbCKEkTyHDgx5ijbIsTuskmec58Xua9GISUoqosh2Ou750En_IZ7keW05i5LcnsWcnnh3yf5GVFI9HXsJn35OqfBQ&v=c1&r=https://www.amazon.in/FIMS-Fashion-Abstract-Printed-Mandarin/dp/B0FCG6S77L/ref=sxin_24_sbv_search_btf?aref=twNpTarQwY&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=CSIVW4NLTG2W&cv_ct_cx=dresses+for+women+western&keywords=dresses+for+women+western&pd_rd_i=B0FCG6S77L&pd_rd_r=2c0e4dbf-a31a-416f-9733-c4a033d2e477&pd_rd_w=xfQwW&pd_rd_wg=JXOfd&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=9ZQ0K49ATB508R4FESYW&qid=1795524076&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dress%2Caps%2C886&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413#customerReviews
+                    - text: (585)
+                - generic [ref=f3e2419]:
+                  - generic [ref=f3e2422]:
+                    - generic [ref=f3e2423]: Price, product page
+                    - 'link "₹481 M.R.P: ₹1,299 ₹1,299" [ref=f3e2424] [cursor=pointer]':
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTktOg1AAjDZqxV_DQhOWmLgwKZ8ngVpDDI-ftIYWShvthkChFK0UgRbTBWsT957AO3gED-Cmh_AQJrbROKvJ_DJIs_z18rrYRPcEQFsNs9vVmabaw9fo-mHe0NvGDT1kDEppu77SkKd3dG7uAIYlGJYANYLqr3egWxZk60o2tQ56hGx5fnqfTWJ0t6ubsthSda0vS5iIHK8MO_WdZDCyYz8ZTMZO5tthNA4j33azIbrtPDjzSUSEEYak7qy6zOIbfmRrOs4ia1Rl8f78-fYhYfurveqyjh8AiqLPKIY7B6DGMTQoabpZL4lt8bSFXkhQEGNFq3JCAR-XCIQCGlN9njLCfxQwKKBRQOGHBFhFDOQntTEbCKEkTyHDgx5ijbIsTuskmec58Xua9GISUoqosh2Ou750En_IZ7keW05i5LcnsWcnnh3yf5GVFI9HXsJn35OqfBQ&v=c1&r=https://www.amazon.in/FIMS-Fashion-Abstract-Printed-Mandarin/dp/B0FCG6S77L/ref=sxin_24_sbv_search_btf?aref=twNpTarQwY&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=CSIVW4NLTG2W&cv_ct_cx=dresses+for+women+western&keywords=dresses+for+women+western&pd_rd_i=B0FCG6S77L&pd_rd_r=2c0e4dbf-a31a-416f-9733-c4a033d2e477&pd_rd_w=xfQwW&pd_rd_wg=JXOfd&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=9ZQ0K49ATB508R4FESYW&qid=1795524076&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dress%2Caps%2C886&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                      - generic [ref=f3e2425]:
+                        - generic [ref=f3e2426]: ₹481
+                        - generic [aria-hidden] [ref=f3e2427]: ₹481
+                      - generic [ref=f3e2428]: "M.R.P: ₹1,299"
+                      - generic [ref=f3e2430]:
+                        - generic [ref=f3e2431]: ₹1,299
+                        - text: ₹1,299
+                    - text: (63% off)
+                  - generic [ref=f3e2432]: FREE delivery Tue, 1 Dec on ₹499 of items fulfilled by Amazon
+          - generic [ref=f3e2438]:
+            - heading "More results" [level=2] [ref=f3e2442]
+            - generic:
+              - list:
+                - listitem [ref=f3e2443]:
+                  - generic [ref=f3e2450]:
+                    - link [aria-hidden] [ref=f3e2454] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDU5NTMyOjowOjo&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F1MRF8KN%2Fref%3Dsr_1_21_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-21-spons%26aref%3DpihMcN4dMd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=pihMcN4dMd&sp_cr=ZAZ
+                    - generic [ref=f3e2457]:
+                      - group "colours available" [ref=f3e2459]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=f3e2461] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDU5NTMyOjowOjo&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F1MRF8KN%2Fref%3Dsr_1_21_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-21-spons%26aref%3DpihMcN4dMd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=pihMcN4dMd&sp_cr=ZAZ
+                      - generic [ref=f3e2462]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e2465] [cursor=pointer]:
+                          - generic [ref=f3e2466]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e2469]
+                        - link [ref=f3e2470] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDU5NTMyOjowOjo&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F1MRF8KN%2Fref%3Dsr_1_21_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-21-spons%26aref%3DpihMcN4dMd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=pihMcN4dMd&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Girl's & Women's Solid A-Line Ruched Puff Sleeve Maxi Long Evening One Piece Long Dress for Women Stylish (Dress 131)" [level=2] [ref=f3e2471]: Girl's & Women's Solid A-Line Ruched Puff Sleeve Maxi Long Evening One Piece Long Dress for Women Stylish (Dress 131)
+                      - generic [ref=f3e2472]:
+                        - generic [ref=f3e2473]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f3e2475] [cursor=pointer]:
+                            - generic [ref=f3e2477]: 4.1 out of 5 stars
+                          - link "1,386 ratings" [ref=f3e2479] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDU5NTMyOjowOjo&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F1MRF8KN%2Fref%3Dsr_1_21_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-21-spons%26aref%3DpihMcN4dMd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=pihMcN4dMd&sp_cr=ZAZ#customerReviews
+                            - text: (1.3K)
+                        - generic [ref=f3e2480]: 200+ bought in past month
+                      - generic [ref=f3e2481]:
+                        - link "Limited time deal" [ref=f3e2483] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e2489]:
+                          - generic [ref=f3e2490]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,299 ₹2,299" [ref=f3e2491] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDU5NTMyOjowOjo&url=%2FShasmi-Maxi-Long-Evening-Dress%2Fdp%2FB0F1MRF8KN%2Fref%3Dsr_1_21_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-21-spons%26aref%3DpihMcN4dMd%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=pihMcN4dMd&sp_cr=ZAZ
+                            - generic [ref=f3e2492]:
+                              - generic [ref=f3e2493]: ₹598
+                              - generic [aria-hidden] [ref=f3e2494]: ₹598
+                            - generic [ref=f3e2495]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e2497]:
+                              - generic [ref=f3e2498]: ₹2,299
+                              - text: ₹2,299
+                          - text: (74% off)
+                        - generic [ref=f3e2502]:
+                          - generic [ref=f3e2503]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2504]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2505]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e2520] [cursor=pointer]
+                - listitem [ref=f3e2521]:
+                  - generic [ref=f3e2528]:
+                    - link [aria-hidden] [ref=f3e2532] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDY2NjMyOjowOjo&url=%2FShasmi-Georgette-Digital-Floral-Printed%2Fdp%2FB0B34SGNGT%2Fref%3Dsr_1_22_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-22-spons%26aref%3DQewbEeYmoO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=QewbEeYmoO&sp_cr=ZAZ
+                    - generic [ref=f3e2535]:
+                      - group "colours available" [ref=f3e2537]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=f3e2539] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDY2NjMyOjowOjo&url=%2FShasmi-Georgette-Digital-Floral-Printed%2Fdp%2FB0B34SGNGT%2Fref%3Dsr_1_22_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-22-spons%26aref%3DQewbEeYmoO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=QewbEeYmoO&sp_cr=ZAZ
+                      - generic [ref=f3e2540]:
+                        - button "View Sponsored information or leave ad feedback" [ref=f3e2543] [cursor=pointer]:
+                          - generic [ref=f3e2544]: Sponsored
+                        - heading "Shasmi" [level=2] [ref=f3e2547]
+                        - link [ref=f3e2548] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDY2NjMyOjowOjo&url=%2FShasmi-Georgette-Digital-Floral-Printed%2Fdp%2FB0B34SGNGT%2Fref%3Dsr_1_22_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-22-spons%26aref%3DQewbEeYmoO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=QewbEeYmoO&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Dress | Flare Straight, Maxi Gown | Ankle Length | Short Sleeves | Butterfly Sleeves Style| Casual| Party | Wedding | Festival | Formal (Maxi Gown)" [level=2] [ref=f3e2549]: Women's Dress | Flare Straight, Maxi Gown | Ankle Length | Short Sleeves | Butterfly Sleeves Style| Casual| Party | Wedding | Festival | Formal (Maxi Gown)
+                      - generic [ref=f3e2550]:
+                        - generic [ref=f3e2551]:
+                          - text: "3.7"
+                          - button "3.7 out of 5 stars, rating details" [ref=f3e2553] [cursor=pointer]:
+                            - generic [ref=f3e2555]: 3.7 out of 5 stars
+                          - link "3,083 ratings" [ref=f3e2557] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDY2NjMyOjowOjo&url=%2FShasmi-Georgette-Digital-Floral-Printed%2Fdp%2FB0B34SGNGT%2Fref%3Dsr_1_22_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-22-spons%26aref%3DQewbEeYmoO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=QewbEeYmoO&sp_cr=ZAZ#customerReviews
+                            - text: (3K)
+                        - generic [ref=f3e2558]: 100+ bought in past month
+                      - generic [ref=f3e2559]:
+                        - link "Limited time deal" [ref=f3e2561] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e2567]:
+                          - generic [ref=f3e2568]: Price, product page
+                          - 'link "₹698 M.R.P: ₹3,499 ₹3,499" [ref=f3e2569] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTo3NTgwNjAwMzA3NzYxNDk6MTc5NTUyNDA3NjpzcF9tdGY6MzAxMTY4MTk0NDY2NjMyOjowOjo&url=%2FShasmi-Georgette-Digital-Floral-Printed%2Fdp%2FB0B34SGNGT%2Fref%3Dsr_1_22_sspa%3Fcrid%3DCSIVW4NLTG2W%26dib%3DeyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY%26dib_tag%3Dse%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26qid%3D1795524076%26sprefix%3Ddress%252Caps%252C886%26sr%3D8-22-spons%26aref%3DQewbEeYmoO%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1&aref=QewbEeYmoO&sp_cr=ZAZ
+                            - generic [ref=f3e2570]:
+                              - generic [ref=f3e2571]: ₹698
+                              - generic [aria-hidden] [ref=f3e2572]: ₹698
+                            - generic [ref=f3e2573]: "M.R.P: ₹3,499"
+                            - generic [ref=f3e2575]:
+                              - generic [ref=f3e2576]: ₹3,499
+                              - text: ₹3,499
+                          - text: (80% off)
+                        - generic [ref=f3e2580]:
+                          - generic [ref=f3e2581]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2582]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2585]:
+                        - generic [ref=f3e2586]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2588]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e2600] [cursor=pointer]
+                - listitem [ref=f3e2601]:
+                  - generic [ref=f3e2606]:
+                    - link [aria-hidden] [ref=f3e2610] [cursor=pointer]:
+                      - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSTFJC2/ref=sr_1_23?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                    - generic [ref=f3e2613]:
+                      - group "colours available" [ref=f3e2615]:
+                        - list [ref=f3e2616]:
+                          - generic [ref=f3e2617]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSTFJC2/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                                - generic [ref=f3e2618] [cursor=pointer]
+                          - generic [ref=f3e2620]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSCLBR3/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                                - generic [ref=f3e2621] [cursor=pointer]
+                          - generic [ref=f3e2623]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLST6BQ3/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                                - generic [ref=f3e2624] [cursor=pointer]
+                      - generic [ref=f3e2626]:
+                        - heading "GRECIILOOKS" [level=2] [ref=f3e2628]
+                        - link [ref=f3e2629] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSTFJC2/ref=sr_1_23?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                          - heading "Midi Dress for Woman | Women Sleeveless Boat Neck Gingham Check Print Dress with Button Closure | Regular Fit Below Knee Length Dresses | Casual Summer, College & Brunch Outfit" [level=2] [ref=f3e2630]
+                      - generic [ref=f3e2631]:
+                        - generic [ref=f3e2632]:
+                          - text: "4.7"
+                          - button "4.7 out of 5 stars, rating details" [ref=f3e2634] [cursor=pointer]:
+                            - generic [ref=f3e2636]: 4.7 out of 5 stars
+                          - link "12 ratings" [ref=f3e2638] [cursor=pointer]:
+                            - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSTFJC2/ref=sr_1_23?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23#customerReviews
+                            - text: (12)
+                        - generic [ref=f3e2639]: 50+ bought in past month
+                      - generic [ref=f3e2640]:
+                        - generic [ref=f3e2642]:
+                          - generic [ref=f3e2643]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e2644] [cursor=pointer]':
+                            - /url: /GRECIILOOKS-Sleeveless-Button-Regular-College/dp/B0HLSTFJC2/ref=sr_1_23?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-23
+                            - generic [ref=f3e2645]:
+                              - generic [ref=f3e2646]: ₹499
+                              - generic [aria-hidden] [ref=f3e2647]: ₹499
+                            - generic [ref=f3e2648]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2650]:
+                              - generic [ref=f3e2651]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e2655]:
+                          - generic [ref=f3e2656]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2657]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2658]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e2673] [cursor=pointer]
+                - listitem [ref=f3e2674]:
+                  - generic [ref=f3e2679]:
+                    - link [aria-hidden] [ref=f3e2683] [cursor=pointer]:
+                      - /url: /KZULLY-Bohemian-Floral-Vintage-Inspired/dp/B0GN9L1PD2/ref=sr_1_24?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-24
+                    - generic [ref=f3e2686]:
+                      - generic [ref=f3e2687]:
+                        - heading "KZULLY" [level=2] [ref=f3e2689]
+                        - link [ref=f3e2690] [cursor=pointer]:
+                          - /url: /KZULLY-Bohemian-Floral-Vintage-Inspired/dp/B0GN9L1PD2/ref=sr_1_24?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-24
+                          - heading "Dress for Women | Bohemian Floral Printed Outfit | One Piece Dress | Maxi Dresses Vintage | Multicolor Bodycon | Summer V Neck Outfit| Ruffle Sleeve | Beach Outfits" [level=2] [ref=f3e2691]
+                      - generic [ref=f3e2692]:
+                        - generic [ref=f3e2693]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e2695] [cursor=pointer]:
+                            - generic [ref=f3e2697]: 4.2 out of 5 stars
+                          - link "39 ratings" [ref=f3e2699] [cursor=pointer]:
+                            - /url: /KZULLY-Bohemian-Floral-Vintage-Inspired/dp/B0GN9L1PD2/ref=sr_1_24?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-24#customerReviews
+                            - text: (39)
+                        - generic [ref=f3e2700]: 200+ bought in past month
+                      - generic [ref=f3e2701]:
+                        - link "Limited time deal" [ref=f3e2703] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e2709]:
+                          - generic [ref=f3e2710]: Price, product page
+                          - 'link "₹548 M.R.P: ₹1,999 ₹1,999" [ref=f3e2711] [cursor=pointer]':
+                            - /url: /KZULLY-Bohemian-Floral-Vintage-Inspired/dp/B0GN9L1PD2/ref=sr_1_24?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-24
+                            - generic [ref=f3e2712]:
+                              - generic [ref=f3e2713]: ₹548
+                              - generic [aria-hidden] [ref=f3e2714]: ₹548
+                            - generic [ref=f3e2715]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2717]:
+                              - generic [ref=f3e2718]: ₹1,999
+                              - text: ₹1,999
+                          - text: (73% off)
+                        - generic [ref=f3e2722]:
+                          - generic [ref=f3e2723]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2724]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2725]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e2740] [cursor=pointer]
+                - listitem [ref=f3e2741]:
+                  - generic [ref=f3e2746]:
+                    - link [aria-hidden] [ref=f3e2750] [cursor=pointer]:
+                      - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSQMM46/ref=sr_1_25?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                    - generic [ref=f3e2753]:
+                      - group "colours available" [ref=f3e2755]:
+                        - list [ref=f3e2756]:
+                          - generic [ref=f3e2757]:
+                            - listitem:
+                              - link "Bottle Green":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSQMM46/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2758] [cursor=pointer]
+                          - generic [ref=f3e2760]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CBMX3QCT/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2761] [cursor=pointer]
+                          - generic [ref=f3e2763]:
+                            - listitem:
+                              - link "Off Black":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0D2Y4BNFJ/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2764] [cursor=pointer]
+                          - generic [ref=f3e2766]:
+                            - listitem:
+                              - link "White":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0C9QF71PM/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2767] [cursor=pointer]
+                          - generic [ref=f3e2769]:
+                            - listitem:
+                              - link "Wine":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSXPMTQ/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2770] [cursor=pointer]
+                          - generic [ref=f3e2772]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CVH4Q9YD/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                                - generic [ref=f3e2773] [cursor=pointer]
+                      - generic [ref=f3e2775]:
+                        - heading "Globus" [level=2] [ref=f3e2777]
+                        - link [ref=f3e2778] [cursor=pointer]:
+                          - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSQMM46/ref=sr_1_25?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                          - heading "Women White Self Design Bodycon Lace Knee-Length Dress-3638127001" [level=2] [ref=f3e2779]
+                      - generic [ref=f3e2781]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f3e2783] [cursor=pointer]:
+                          - generic [ref=f3e2785]: 4.0 out of 5 stars
+                        - link "166 ratings" [ref=f3e2787] [cursor=pointer]:
+                          - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSQMM46/ref=sr_1_25?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25#customerReviews
+                          - text: (166)
+                      - generic [ref=f3e2788]:
+                        - generic [ref=f3e2790]:
+                          - generic [ref=f3e2791]: Price, product page
+                          - 'link "₹883.71 M.R.P: ₹1,999 ₹1,999" [ref=f3e2792] [cursor=pointer]':
+                            - /url: /Globus-Women-Dresses-3641139003_Bottle-Green_L/dp/B0CSSQMM46/ref=sr_1_25?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-25
+                            - generic [ref=f3e2793]:
+                              - generic [ref=f3e2794]: ₹883.71
+                              - generic [aria-hidden] [ref=f3e2795]:
+                                - text: ₹
+                                - generic [ref=f3e2796]:
+                                  - text: "883"
+                                  - generic [ref=f3e2797]: .
+                                - text: "71"
+                            - generic [ref=f3e2798]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e2800]:
+                              - generic [ref=f3e2801]: ₹1,999
+                              - text: ₹1,999
+                          - text: (56% off)
+                        - generic [ref=f3e2805]:
+                          - generic [ref=f3e2806]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2807]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2810]:
+                        - generic [ref=f3e2811]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2813]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e2825] [cursor=pointer]
+                - listitem [ref=f3e2826]:
+                  - generic [ref=f3e2831]:
+                    - link [aria-hidden] [ref=f3e2835] [cursor=pointer]:
+                      - /url: /Globus-WCGBECOMWDRS7511B-Women-Dress-GS576666_Black_XL/dp/B0F8W56HDC/ref=sr_1_26?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-26
+                    - generic [ref=f3e2838]:
+                      - group "colours available" [ref=f3e2840]:
+                        - list [ref=f3e2841]:
+                          - generic [ref=f3e2842]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Globus-WCGBECOMWDRS7511B-Women-Dress-GS576666_Black_XL/dp/B0F8W56HDC/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-26
+                                - generic [ref=f3e2843] [cursor=pointer]
+                          - generic [ref=f3e2845]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Globus-WCGBECOMWDRS7511B-Women-Dress-GS576666_Black_XL/dp/B0F8W4WDQV/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-26
+                                - generic [ref=f3e2846] [cursor=pointer]
+                      - generic [ref=f3e2848]:
+                        - heading "Globus" [level=2] [ref=f3e2850]
+                        - link [ref=f3e2851] [cursor=pointer]:
+                          - /url: /Globus-WCGBECOMWDRS7511B-Women-Dress-GS576666_Black_XL/dp/B0F8W56HDC/ref=sr_1_26?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-26
+                          - heading "Women Dress (GS576659_Blue_S)" [level=2] [ref=f3e2852]
+                      - generic [ref=f3e2853]:
+                        - generic [ref=f3e2855]:
+                          - generic [ref=f3e2856]: Price, product page
+                          - 'link "₹1,139 M.R.P: ₹2,599 ₹2,599" [ref=f3e2857] [cursor=pointer]':
+                            - /url: /Globus-WCGBECOMWDRS7511B-Women-Dress-GS576666_Black_XL/dp/B0F8W56HDC/ref=sr_1_26?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-26
+                            - generic [ref=f3e2858]:
+                              - generic [ref=f3e2859]: ₹1,139
+                              - generic [aria-hidden] [ref=f3e2860]: ₹1,139
+                            - generic [ref=f3e2861]: "M.R.P: ₹2,599"
+                            - generic [ref=f3e2863]:
+                              - generic [ref=f3e2864]: ₹2,599
+                              - text: ₹2,599
+                          - text: (56% off)
+                        - generic [ref=f3e2868]:
+                          - generic [ref=f3e2869]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2870]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2871]: FREE delivery 16 Dec, 2026 - 12 Jan, 2027
+                      - button "Add to cart" [ref=f3e2886] [cursor=pointer]
+                - listitem [ref=f3e2887]:
+                  - generic [ref=f3e2892]:
+                    - group "Best sellerin Women's Kurtas & Kurtis" [ref=f3e2897]:
+                      - generic "Best seller" [ref=f3e2899]
+                    - link [aria-hidden] [ref=f3e2903] [cursor=pointer]:
+                      - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/ref=sr_1_27?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-27
+                    - generic [ref=f3e2906]:
+                      - group "colours available" [ref=f3e2908]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=f3e2910] [cursor=pointer]:
+                          - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/ref=cs_sr_dp?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-27
+                      - generic [ref=f3e2911]:
+                        - heading "KLOSIA" [level=2] [ref=f3e2913]
+                        - link [ref=f3e2914] [cursor=pointer]:
+                          - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/ref=sr_1_27?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-27
+                          - heading "Women's Rayon Printed Anarkali Kurta and Pant with Dupatta Set" [level=2] [ref=f3e2915]
+                      - generic [ref=f3e2916]:
+                        - generic [ref=f3e2917]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f3e2919] [cursor=pointer]:
+                            - generic [ref=f3e2921]: 4.1 out of 5 stars
+                          - link "11,921 ratings" [ref=f3e2923] [cursor=pointer]:
+                            - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/ref=sr_1_27?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-27#customerReviews
+                            - text: (11.9K)
+                        - generic [ref=f3e2924]: 4K+ bought in past month
+                      - generic [ref=f3e2925]:
+                        - generic [ref=f3e2927]:
+                          - generic [ref=f3e2928]: Price, product page
+                          - 'link "₹799 M.R.P: ₹2,999 ₹2,999" [ref=f3e2929] [cursor=pointer]':
+                            - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/ref=sr_1_27?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-27
+                            - generic [ref=f3e2930]:
+                              - generic [ref=f3e2931]: ₹799
+                              - generic [aria-hidden] [ref=f3e2932]: ₹799
+                            - generic [ref=f3e2933]: "M.R.P: ₹2,999"
+                            - generic [ref=f3e2935]:
+                              - generic [ref=f3e2936]: ₹2,999
+                              - text: ₹2,999
+                          - text: (73% off)
+                        - generic [ref=f3e2940]:
+                          - generic [ref=f3e2941]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e2942]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e2945]:
+                        - generic [ref=f3e2946]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e2948]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e2960] [cursor=pointer]
+                - listitem [ref=f3e2961]:
+                  - generic [ref=f3e2966]:
+                    - link [aria-hidden] [ref=f3e2970] [cursor=pointer]:
+                      - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=sr_1_28?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                    - generic [ref=f3e2973]:
+                      - group "colours available" [ref=f3e2975]:
+                        - list [ref=f3e2976]:
+                          - generic [ref=f3e2977]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2978] [cursor=pointer]
+                          - generic [ref=f3e2980]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0GD15Y29H/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2981] [cursor=pointer]
+                          - generic [ref=f3e2983]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0GD18BSJQ/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2984] [cursor=pointer]
+                          - generic [ref=f3e2986]:
+                            - listitem:
+                              - link "Coffee Brown":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T28L57/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2987] [cursor=pointer]
+                          - generic [ref=f3e2989]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0GD1CSB74/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2990] [cursor=pointer]
+                          - generic [ref=f3e2992]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T5JDZV/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                                - generic [ref=f3e2993] [cursor=pointer]
+                        - link "+4 other colors/patterns" [ref=f3e2996] [cursor=pointer]:
+                          - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                          - text: "+4"
+                      - generic [ref=f3e2997]:
+                        - heading "KZULLY" [level=2] [ref=f3e2999]
+                        - link [ref=f3e3000] [cursor=pointer]:
+                          - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=sr_1_28?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                          - heading "Dress for Women Western Maxi Style, Ethnic Look Outfit for Women, A Line Flared Pattern, Indo Western Dresses, One Piece Long Gown" [level=2] [ref=f3e3001]
+                      - generic [ref=f3e3002]:
+                        - generic [ref=f3e3003]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e3005] [cursor=pointer]:
+                            - generic [ref=f3e3007]: 4.2 out of 5 stars
+                          - link "466 ratings" [ref=f3e3009] [cursor=pointer]:
+                            - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=sr_1_28?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28#customerReviews
+                            - text: (466)
+                        - generic [ref=f3e3010]: 100+ bought in past month
+                      - generic [ref=f3e3011]:
+                        - link "Limited time deal" [ref=f3e3013] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3019]:
+                          - generic [ref=f3e3020]: Price, product page
+                          - 'link "₹428 M.R.P: ₹1,999 ₹1,999" [ref=f3e3021] [cursor=pointer]':
+                            - /url: /KZULLY-Western-Ethnic-Pattern-Dresses/dp/B0H8T83Y1W/ref=sr_1_28?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-28
+                            - generic [ref=f3e3022]:
+                              - generic [ref=f3e3023]: ₹428
+                              - generic [aria-hidden] [ref=f3e3024]: ₹428
+                            - generic [ref=f3e3025]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e3027]:
+                              - generic [ref=f3e3028]: ₹1,999
+                              - text: ₹1,999
+                          - text: (79% off)
+                        - generic [ref=f3e3032]:
+                          - generic [ref=f3e3033]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3034]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3035]: FREE delivery Sat, 28 Nov on ₹499 of items fulfilled by Amazon
+                      - button "Add to cart" [ref=f3e3050] [cursor=pointer]
+                - listitem [ref=f3e3051]:
+                  - generic [ref=f3e3056]:
+                    - link [aria-hidden] [ref=f3e3060] [cursor=pointer]:
+                      - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=sr_1_29?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                    - generic [ref=f3e3063]:
+                      - group "colours available" [ref=f3e3065]:
+                        - list [ref=f3e3066]:
+                          - generic [ref=f3e3067]:
+                            - listitem:
+                              - link "Yellow":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3068] [cursor=pointer]
+                          - generic [ref=f3e3070]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0G4QX7SCH/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3071] [cursor=pointer]
+                          - generic [ref=f3e3073]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0HCHSTHY1/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3074] [cursor=pointer]
+                          - generic [ref=f3e3076]:
+                            - listitem:
+                              - link "Mehandi Green":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0GC5TBC65/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3077] [cursor=pointer]
+                          - generic [ref=f3e3079]:
+                            - listitem:
+                              - link "Orange":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0G4R27D3N/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3080] [cursor=pointer]
+                          - generic [ref=f3e3082]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4G477Q5/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                                - generic [ref=f3e3083] [cursor=pointer]
+                        - link "+4 other colors/patterns" [ref=f3e3086] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                          - text: "+4"
+                      - generic [ref=f3e3087]:
+                        - heading "Modestouze Attires" [level=2] [ref=f3e3089]
+                        - link [ref=f3e3090] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=sr_1_29?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                          - heading "Women's Floral Pattern Rayon Blend Maxi Dress with Sweetheart Neck Half Puff Sleeve Floor Length and Zipper Closure Type | Maxi Dress for Women Stylish | Dress for Women" [level=2] [ref=f3e3091]
+                      - generic [ref=f3e3093]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e3095] [cursor=pointer]:
+                          - generic [ref=f3e3097]: 3.8 out of 5 stars
+                        - link "620 ratings" [ref=f3e3099] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=sr_1_29?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29#customerReviews
+                          - text: (620)
+                      - generic [ref=f3e3100]:
+                        - generic [ref=f3e3102]:
+                          - generic [ref=f3e3103]: Price, product page
+                          - 'link "₹695 M.R.P: ₹1,999 ₹1,999" [ref=f3e3104] [cursor=pointer]':
+                            - /url: /Modestouze-Attires-Pattern-Sweetheart-Closure/dp/B0H4FZSY1V/ref=sr_1_29?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-29
+                            - generic [ref=f3e3105]:
+                              - generic [ref=f3e3106]: ₹695
+                              - generic [aria-hidden] [ref=f3e3107]: ₹695
+                            - generic [ref=f3e3108]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e3110]:
+                              - generic [ref=f3e3111]: ₹1,999
+                              - text: ₹1,999
+                          - text: (65% off)
+                        - generic [ref=f3e3115]:
+                          - generic [ref=f3e3116]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3117]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3120]:
+                        - generic [ref=f3e3121]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3123]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3135] [cursor=pointer]
+                - listitem [ref=f3e3136]:
+                  - generic [ref=f3e3141]:
+                    - link [aria-hidden] [ref=f3e3145] [cursor=pointer]:
+                      - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DMPL41/ref=sr_1_30?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                    - generic [ref=f3e3148]:
+                      - group "colours available" [ref=f3e3150]:
+                        - list [ref=f3e3151]:
+                          - generic [ref=f3e3152]:
+                            - listitem:
+                              - link "Beige & Brown":
+                                - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DMPL41/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                                - generic [ref=f3e3153] [cursor=pointer]
+                          - generic [ref=f3e3155]:
+                            - listitem:
+                              - link "Beige & Blue":
+                                - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DTT13H/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                                - generic [ref=f3e3156] [cursor=pointer]
+                          - generic [ref=f3e3158]:
+                            - listitem:
+                              - link "Beige & Green":
+                                - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DQVJCW/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                                - generic [ref=f3e3159] [cursor=pointer]
+                          - generic [ref=f3e3161]:
+                            - listitem:
+                              - link "Beige & Red":
+                                - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DKPG87/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                                - generic [ref=f3e3162] [cursor=pointer]
+                      - generic [ref=f3e3164]:
+                        - heading "NAINVISH" [level=2] [ref=f3e3166]
+                        - link [ref=f3e3167] [cursor=pointer]:
+                          - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DMPL41/ref=sr_1_30?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                          - heading "Women's Rayon Co-Ord Set | Printed Shirt and Pant Set for Women | Casual Two Piece Lounge Outfit | Western Outfit" [level=2] [ref=f3e3168]
+                      - generic [ref=f3e3170]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=f3e3172] [cursor=pointer]:
+                          - generic [ref=f3e3174]: 3.9 out of 5 stars
+                        - link "421 ratings" [ref=f3e3176] [cursor=pointer]:
+                          - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DMPL41/ref=sr_1_30?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30#customerReviews
+                          - text: (421)
+                      - generic [ref=f3e3177]:
+                        - link "Limited time deal" [ref=f3e3179] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3185]:
+                          - generic [ref=f3e3186]: Price, product page
+                          - 'link "₹579 M.R.P: ₹2,499 ₹2,499" [ref=f3e3187] [cursor=pointer]':
+                            - /url: /NAINVISH-Printed-Premium-Safari-Comfortable/dp/B0G6DMPL41/ref=sr_1_30?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-30
+                            - generic [ref=f3e3188]:
+                              - generic [ref=f3e3189]: ₹579
+                              - generic [aria-hidden] [ref=f3e3190]: ₹579
+                            - generic [ref=f3e3191]: "M.R.P: ₹2,499"
+                            - generic [ref=f3e3193]:
+                              - generic [ref=f3e3194]: ₹2,499
+                              - text: ₹2,499
+                          - text: (77% off)
+                        - generic [ref=f3e3198]:
+                          - generic [ref=f3e3199]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3200]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3203]:
+                        - generic [ref=f3e3204]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3206]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3218] [cursor=pointer]
+                - listitem [ref=f3e3219]:
+                  - generic [ref=f3e3224]:
+                    - link [aria-hidden] [ref=f3e3228] [cursor=pointer]:
+                      - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LKRQHT/ref=sr_1_31?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                    - generic [ref=f3e3231]:
+                      - group "colours available" [ref=f3e3233]:
+                        - list [ref=f3e3234]:
+                          - generic [ref=f3e3235]:
+                            - listitem:
+                              - link "Bliss Black":
+                                - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LKRQHT/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                                - generic [ref=f3e3236] [cursor=pointer]
+                          - generic [ref=f3e3238]:
+                            - listitem:
+                              - link "Barkha Brown Madder":
+                                - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LWLMRS/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                                - generic [ref=f3e3239] [cursor=pointer]
+                          - generic [ref=f3e3241]:
+                            - listitem:
+                              - link "Prachi Purple Prune":
+                                - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LT5BPP/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                                - generic [ref=f3e3242] [cursor=pointer]
+                      - generic [ref=f3e3244]:
+                        - heading "BlissClub" [level=2] [ref=f3e3246]
+                        - link [ref=f3e3247] [cursor=pointer]:
+                          - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LKRQHT/ref=sr_1_31?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                          - heading "Womens Ultimate Dress, Fit & Flare Silhouette, Boat Neck Dress with Side Pocket, Soft Stretchy Everyday" [level=2] [ref=f3e3248]
+                      - generic [ref=f3e3250]:
+                        - text: "4.7"
+                        - button "4.7 out of 5 stars, rating details" [ref=f3e3252] [cursor=pointer]:
+                          - generic [ref=f3e3254]: 4.7 out of 5 stars
+                        - link "11 ratings" [ref=f3e3256] [cursor=pointer]:
+                          - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LKRQHT/ref=sr_1_31?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31#customerReviews
+                          - text: (11)
+                      - generic [ref=f3e3257]:
+                        - generic [ref=f3e3259]:
+                          - generic [ref=f3e3260]: Price, product page
+                          - 'link "₹1,199 M.R.P: ₹1,799 ₹1,799" [ref=f3e3261] [cursor=pointer]':
+                            - /url: /BlissClub-Ultimate-Silhouette-Stretchy-Everyday/dp/B0H4LKRQHT/ref=sr_1_31?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-31
+                            - generic [ref=f3e3262]:
+                              - generic [ref=f3e3263]: ₹1,199
+                              - generic [aria-hidden] [ref=f3e3264]: ₹1,199
+                            - generic [ref=f3e3265]: "M.R.P: ₹1,799"
+                            - generic [ref=f3e3267]:
+                              - generic [ref=f3e3268]: ₹1,799
+                              - text: ₹1,799
+                          - text: (33% off)
+                        - generic [ref=f3e3272]:
+                          - generic [ref=f3e3273]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3274]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3277]:
+                        - generic [ref=f3e3278]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3280]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3292] [cursor=pointer]
+                - listitem [ref=f3e3293]:
+                  - generic [ref=f3e3298]:
+                    - link [aria-hidden] [ref=f3e3302] [cursor=pointer]:
+                      - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=sr_1_32?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                    - generic [ref=f3e3305]:
+                      - group "colours available" [ref=f3e3307]:
+                        - list [ref=f3e3308]:
+                          - generic [ref=f3e3309]:
+                            - listitem:
+                              - link "Royal Blue":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3310] [cursor=pointer]
+                          - generic [ref=f3e3312]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKPH645/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3313] [cursor=pointer]
+                          - generic [ref=f3e3315]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKVYQFP/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3316] [cursor=pointer]
+                          - generic [ref=f3e3318]:
+                            - listitem:
+                              - link "Hot Pink":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDJZ27N4/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3319] [cursor=pointer]
+                          - generic [ref=f3e3321]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDLKFFJT/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3322] [cursor=pointer]
+                          - generic [ref=f3e3324]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDK8ZF87/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                                - generic [ref=f3e3325] [cursor=pointer]
+                        - link "+2 other colors/patterns" [ref=f3e3328] [cursor=pointer]:
+                          - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                          - text: "+2"
+                      - generic [ref=f3e3329]:
+                        - heading "Shasmi" [level=2] [ref=f3e3331]
+                        - link [ref=f3e3332] [cursor=pointer]:
+                          - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=sr_1_32?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                          - heading "Women’s & Girl's Solid A-Line Maxi Dress | V-Neck Pleated Bodice | Cap Batwing Sleeves | Fit & Flare Evening Gown (Dress 274)" [level=2] [ref=f3e3333]
+                      - generic [ref=f3e3334]:
+                        - generic [ref=f3e3335]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f3e3337] [cursor=pointer]:
+                            - generic [ref=f3e3339]: 4.4 out of 5 stars
+                          - link "260 ratings" [ref=f3e3341] [cursor=pointer]:
+                            - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=sr_1_32?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32#customerReviews
+                            - text: (260)
+                        - generic [ref=f3e3342]: 100+ bought in past month
+                      - generic [ref=f3e3343]:
+                        - link "Limited time deal" [ref=f3e3345] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3351]:
+                          - generic [ref=f3e3352]: Price, product page
+                          - 'link "₹647 M.R.P: ₹2,299 ₹2,299" [ref=f3e3353] [cursor=pointer]':
+                            - /url: /Shasmi-Womens-Solid-Maxi-Dress/dp/B0GDKK4RH4/ref=sr_1_32?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-32
+                            - generic [ref=f3e3354]:
+                              - generic [ref=f3e3355]: ₹647
+                              - generic [aria-hidden] [ref=f3e3356]: ₹647
+                            - generic [ref=f3e3357]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e3359]:
+                              - generic [ref=f3e3360]: ₹2,299
+                              - text: ₹2,299
+                          - text: (72% off)
+                        - generic [ref=f3e3364]:
+                          - generic [ref=f3e3365]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3366]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3369]:
+                        - generic [ref=f3e3370]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3372]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e3384] [cursor=pointer]
+                - listitem [ref=f3e3385]:
+                  - generic [ref=f3e3390]:
+                    - link [aria-hidden] [ref=f3e3394] [cursor=pointer]:
+                      - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=sr_1_33?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                    - generic [ref=f3e3397]:
+                      - group "colours available" [ref=f3e3399]:
+                        - list [ref=f3e3400]:
+                          - generic [ref=f3e3401]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3402] [cursor=pointer]
+                          - generic [ref=f3e3404]:
+                            - listitem:
+                              - link "Baby Pink":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873DYHV/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3405] [cursor=pointer]
+                          - generic [ref=f3e3407]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H86ZPQWL/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3408] [cursor=pointer]
+                          - generic [ref=f3e3410]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H875MS73/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3411] [cursor=pointer]
+                          - generic [ref=f3e3413]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H872X45F/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3414] [cursor=pointer]
+                          - generic [ref=f3e3416]:
+                            - listitem:
+                              - link "Purple":
+                                - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H86W8WVL/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                                - generic [ref=f3e3417] [cursor=pointer]
+                        - link "+4 other colors/patterns" [ref=f3e3420] [cursor=pointer]:
+                          - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                          - text: "+4"
+                      - generic [ref=f3e3421]:
+                        - heading "Preneum" [level=2] [ref=f3e3423]
+                        - link [ref=f3e3424] [cursor=pointer]:
+                          - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=sr_1_33?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                          - heading "Girl's & Women's Solid Color V-Neck A-Line Maxi Dress for Women | New Year Party Outfit | Waist Cinched Puff Sleeve Western | Elegant Casual Wear (Availble in Plus Size)" [level=2] [ref=f3e3425]
+                      - generic [ref=f3e3426]:
+                        - generic [ref=f3e3427]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f3e3429] [cursor=pointer]:
+                            - generic [ref=f3e3431]: 4.0 out of 5 stars
+                          - link "231 ratings" [ref=f3e3433] [cursor=pointer]:
+                            - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=sr_1_33?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33#customerReviews
+                            - text: (231)
+                        - generic [ref=f3e3434]: 200+ bought in past month
+                      - generic [ref=f3e3435]:
+                        - link "Limited time deal" [ref=f3e3437] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3443]:
+                          - generic [ref=f3e3444]: Price, product page
+                          - 'link "₹578 M.R.P: ₹2,499 ₹2,499" [ref=f3e3445] [cursor=pointer]':
+                            - /url: /Preneum-Cinched-Western-Elegant-Availble/dp/B0H873Q67H/ref=sr_1_33?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-33
+                            - generic [ref=f3e3446]:
+                              - generic [ref=f3e3447]: ₹578
+                              - generic [aria-hidden] [ref=f3e3448]: ₹578
+                            - generic [ref=f3e3449]: "M.R.P: ₹2,499"
+                            - generic [ref=f3e3451]:
+                              - generic [ref=f3e3452]: ₹2,499
+                              - text: ₹2,499
+                          - text: (77% off)
+                        - generic [ref=f3e3456]:
+                          - generic [ref=f3e3457]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3458]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3459]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e3474] [cursor=pointer]
+                - listitem [ref=f3e3475]:
+                  - generic [ref=f3e3480]:
+                    - link [aria-hidden] [ref=f3e3484] [cursor=pointer]:
+                      - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0FSL1QTC8/ref=sr_1_34?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                    - generic [ref=f3e3487]:
+                      - group "colours available" [ref=f3e3489]:
+                        - list [ref=f3e3490]:
+                          - generic [ref=f3e3491]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0FSL1QTC8/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                                - generic [ref=f3e3492] [cursor=pointer]
+                          - generic [ref=f3e3494]:
+                            - listitem:
+                              - link "Green-01":
+                                - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0GDMBY229/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                                - generic [ref=f3e3495] [cursor=pointer]
+                          - generic [ref=f3e3497]:
+                            - listitem:
+                              - link "Multicolour":
+                                - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0GDM8X3ZC/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                                - generic [ref=f3e3498] [cursor=pointer]
+                      - generic [ref=f3e3500]:
+                        - heading "Leriya Fashion" [level=2] [ref=f3e3502]
+                        - link [ref=f3e3503] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0FSL1QTC8/ref=sr_1_34?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                          - heading "Dress for Women | Western One Piece Dress for Women Short & Long | Short Sleeve Casual Summer Dresses for Beach & Stylish Party Outifits Knee-Length" [level=2] [ref=f3e3504]
+                      - generic [ref=f3e3506]:
+                        - text: "3.5"
+                        - button "3.5 out of 5 stars, rating details" [ref=f3e3508] [cursor=pointer]:
+                          - generic [ref=f3e3510]: 3.5 out of 5 stars
+                        - link "254 ratings" [ref=f3e3512] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0FSL1QTC8/ref=sr_1_34?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34#customerReviews
+                          - text: (254)
+                      - generic [ref=f3e3513]:
+                        - link "Limited time deal" [ref=f3e3515] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3521]:
+                          - generic [ref=f3e3522]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,999 ₹1,999" [ref=f3e3523] [cursor=pointer]':
+                            - /url: /Leriya-Fashion-Elegant-Dresses-LF-WD1345-M-BLUE/dp/B0FSL1QTC8/ref=sr_1_34?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-34
+                            - generic [ref=f3e3524]:
+                              - generic [ref=f3e3525]: ₹499
+                              - generic [aria-hidden] [ref=f3e3526]: ₹499
+                            - generic [ref=f3e3527]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e3529]:
+                              - generic [ref=f3e3530]: ₹1,999
+                              - text: ₹1,999
+                          - text: (75% off)
+                        - generic [ref=f3e3534]:
+                          - generic [ref=f3e3535]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3536]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3539]:
+                        - generic [ref=f3e3540]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3542]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3554] [cursor=pointer]
+                - listitem [ref=f3e3555]:
+                  - generic [ref=f3e3560]:
+                    - link [aria-hidden] [ref=f3e3564] [cursor=pointer]:
+                      - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHSBCPW/ref=sr_1_35?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35
+                    - generic [ref=f3e3567]:
+                      - group "colours available" [ref=f3e3569]:
+                        - list [ref=f3e3570]:
+                          - generic [ref=f3e3571]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHSBCPW/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35
+                                - generic [ref=f3e3572] [cursor=pointer]
+                          - generic [ref=f3e3574]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHYTLGS/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35
+                                - generic [ref=f3e3575] [cursor=pointer]
+                      - generic [ref=f3e3577]:
+                        - heading "Modestouze Attires" [level=2] [ref=f3e3579]
+                        - link [ref=f3e3580] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHSBCPW/ref=sr_1_35?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35
+                          - heading "Women's Floral Printed Maxi Dress | Delta Fabric | V Neck | 3/4 Sleeves | Waist Tie-Up | Flared A-Line Casual Long Dress" [level=2] [ref=f3e3581]
+                      - generic [ref=f3e3582]:
+                        - generic [ref=f3e3583]:
+                          - text: "3.9"
+                          - button "3.9 out of 5 stars, rating details" [ref=f3e3585] [cursor=pointer]:
+                            - generic [ref=f3e3587]: 3.9 out of 5 stars
+                          - link "86 ratings" [ref=f3e3589] [cursor=pointer]:
+                            - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHSBCPW/ref=sr_1_35?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35#customerReviews
+                            - text: (86)
+                        - generic [ref=f3e3590]: 50+ bought in past month
+                      - generic [ref=f3e3591]:
+                        - generic [ref=f3e3593]:
+                          - generic [ref=f3e3594]: Price, product page
+                          - 'link "₹645 M.R.P: ₹1,999 ₹1,999" [ref=f3e3595] [cursor=pointer]':
+                            - /url: /Modestouze-Attires-Womens-Printed-Sleeves/dp/B0HCHSBCPW/ref=sr_1_35?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-35
+                            - generic [ref=f3e3596]:
+                              - generic [ref=f3e3597]: ₹645
+                              - generic [aria-hidden] [ref=f3e3598]: ₹645
+                            - generic [ref=f3e3599]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e3601]:
+                              - generic [ref=f3e3602]: ₹1,999
+                              - text: ₹1,999
+                          - text: (68% off)
+                        - generic [ref=f3e3606]:
+                          - generic [ref=f3e3607]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3608]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3611]:
+                        - generic [ref=f3e3612]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3614]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3626] [cursor=pointer]
+                - listitem [ref=f3e3627]:
+                  - generic [ref=f3e3632]:
+                    - group "Best sellerin Women's Kurtas & Kurtis" [ref=f3e3637]:
+                      - generic "Best seller" [ref=f3e3639]
+                    - link [aria-hidden] [ref=f3e3643] [cursor=pointer]:
+                      - /url: /KLOSIA-Printed-Anarkali-Dupatta-Maroon/dp/B0FRFYL6ML/ref=sr_1_36?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-36
+                    - generic [ref=f3e3646]:
+                      - group "colours available" [ref=f3e3648]:
+                        - list
+                        - link "+2 other colors/patterns" [ref=f3e3650] [cursor=pointer]:
+                          - /url: /KLOSIA-Printed-Anarkali-Dupatta-Maroon/dp/B0FRFYL6ML/ref=cs_sr_dp?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-36
+                      - generic [ref=f3e3651]:
+                        - heading "KLOSIA" [level=2] [ref=f3e3653]
+                        - link [ref=f3e3654] [cursor=pointer]:
+                          - /url: /KLOSIA-Printed-Anarkali-Dupatta-Maroon/dp/B0FRFYL6ML/ref=sr_1_36?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-36
+                          - heading "Women's Rayon Printed Anarkali Kurta and Pant with Dupatta Set" [level=2] [ref=f3e3655]
+                      - generic [ref=f3e3656]:
+                        - generic [ref=f3e3657]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f3e3659] [cursor=pointer]:
+                            - generic [ref=f3e3661]: 4.1 out of 5 stars
+                          - link "11,921 ratings" [ref=f3e3663] [cursor=pointer]:
+                            - /url: /KLOSIA-Printed-Anarkali-Dupatta-Maroon/dp/B0FRFYL6ML/ref=sr_1_36?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-36#customerReviews
+                            - text: (11.9K)
+                        - generic [ref=f3e3664]: 3K+ bought in past month
+                      - generic [ref=f3e3665]:
+                        - generic [ref=f3e3667]:
+                          - generic [ref=f3e3668]: Price, product page
+                          - 'link "₹799 M.R.P: ₹2,999 ₹2,999" [ref=f3e3669] [cursor=pointer]':
+                            - /url: /KLOSIA-Printed-Anarkali-Dupatta-Maroon/dp/B0FRFYL6ML/ref=sr_1_36?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-36
+                            - generic [ref=f3e3670]:
+                              - generic [ref=f3e3671]: ₹799
+                              - generic [aria-hidden] [ref=f3e3672]: ₹799
+                            - generic [ref=f3e3673]: "M.R.P: ₹2,999"
+                            - generic [ref=f3e3675]:
+                              - generic [ref=f3e3676]: ₹2,999
+                              - text: ₹2,999
+                          - text: (73% off)
+                        - generic [ref=f3e3680]:
+                          - generic [ref=f3e3681]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3682]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3685]:
+                        - generic [ref=f3e3686]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3688]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3700] [cursor=pointer]
+                - listitem [ref=f3e3701]:
+                  - generic [ref=f3e3706]:
+                    - link [aria-hidden] [ref=f3e3710] [cursor=pointer]:
+                      - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LNQGDF/ref=sr_1_37?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                    - generic [ref=f3e3713]:
+                      - group "colours available" [ref=f3e3715]:
+                        - list [ref=f3e3716]:
+                          - generic [ref=f3e3717]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LNQGDF/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                                - generic [ref=f3e3718] [cursor=pointer]
+                          - generic [ref=f3e3720]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LM2C3P/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                                - generic [ref=f3e3721] [cursor=pointer]
+                          - generic [ref=f3e3723]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LLC473/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                                - generic [ref=f3e3724] [cursor=pointer]
+                          - generic [ref=f3e3726]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LHJWH7/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                                - generic [ref=f3e3727] [cursor=pointer]
+                          - generic [ref=f3e3729]:
+                            - listitem:
+                              - link "Royal Blue":
+                                - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0HPP3HT9Y/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                                - generic [ref=f3e3730] [cursor=pointer]
+                      - generic [ref=f3e3732]:
+                        - heading "Aahwan" [level=2] [ref=f3e3734]
+                        - link [ref=f3e3735] [cursor=pointer]:
+                          - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LNQGDF/ref=sr_1_37?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                          - heading "Solid Square Neck Bodycon Mermaid Hem Sleeveless Maxi Dress for Women's & Girl's" [level=2] [ref=f3e3736]
+                      - generic [ref=f3e3738]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=f3e3740] [cursor=pointer]:
+                          - generic [ref=f3e3742]: 3.9 out of 5 stars
+                        - link "61 ratings" [ref=f3e3744] [cursor=pointer]:
+                          - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LNQGDF/ref=sr_1_37?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37#customerReviews
+                          - text: (61)
+                      - generic [ref=f3e3745]:
+                        - generic [ref=f3e3747]:
+                          - generic [ref=f3e3748]: Price, product page
+                          - 'link "₹499 M.R.P: ₹1,299 ₹1,299" [ref=f3e3749] [cursor=pointer]':
+                            - /url: /Aahwan-Bodycon-Mermaid-Sleeveless-401-Brown-M/dp/B0H3LNQGDF/ref=sr_1_37?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-37
+                            - generic [ref=f3e3750]:
+                              - generic [ref=f3e3751]: ₹499
+                              - generic [aria-hidden] [ref=f3e3752]: ₹499
+                            - generic [ref=f3e3753]: "M.R.P: ₹1,299"
+                            - generic [ref=f3e3755]:
+                              - generic [ref=f3e3756]: ₹1,299
+                              - text: ₹1,299
+                          - text: (62% off)
+                        - generic [ref=f3e3760]:
+                          - generic [ref=f3e3761]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3762]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3765]:
+                        - generic [ref=f3e3766]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e3768]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e3780] [cursor=pointer]
+                - listitem [ref=f3e3781]:
+                  - generic [ref=f3e3786]:
+                    - link [aria-hidden] [ref=f3e3790] [cursor=pointer]:
+                      - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KM4HNV/ref=sr_1_38?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                    - generic [ref=f3e3793]:
+                      - group "colours available" [ref=f3e3795]:
+                        - list [ref=f3e3796]:
+                          - generic [ref=f3e3797]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KM4HNV/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                                - generic [ref=f3e3798] [cursor=pointer]
+                          - generic [ref=f3e3800]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KLM6KT/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                                - generic [ref=f3e3801] [cursor=pointer]
+                          - generic [ref=f3e3803]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KRGS2T/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                                - generic [ref=f3e3804] [cursor=pointer]
+                          - generic [ref=f3e3806]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KTFCTF/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                                - generic [ref=f3e3807] [cursor=pointer]
+                          - generic [ref=f3e3809]:
+                            - listitem:
+                              - link "Royal Blue":
+                                - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0HP1BKQ44/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                                - generic [ref=f3e3810] [cursor=pointer]
+                      - link [ref=f3e3813] [cursor=pointer]:
+                        - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KM4HNV/ref=sr_1_38?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                        - heading "Solid Fit and Flared Round Neck Midi Dress for Women's & Girl's" [level=2] [ref=f3e3814]
+                      - generic [ref=f3e3815]:
+                        - generic [ref=f3e3816]:
+                          - text: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=f3e3818] [cursor=pointer]:
+                            - generic [ref=f3e3820]: 4.3 out of 5 stars
+                          - link "85 ratings" [ref=f3e3822] [cursor=pointer]:
+                            - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KM4HNV/ref=sr_1_38?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38#customerReviews
+                            - text: (85)
+                        - generic [ref=f3e3823]: 50+ bought in past month
+                      - generic [ref=f3e3824]:
+                        - link "Limited time deal" [ref=f3e3826] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3832]:
+                          - generic [ref=f3e3833]: Price, product page
+                          - 'link "₹578 M.R.P: ₹1,299 ₹1,299" [ref=f3e3834] [cursor=pointer]':
+                            - /url: /MULVARI-Black-Flared-Womens-399-Black-L/dp/B0H5KM4HNV/ref=sr_1_38?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-38
+                            - generic [ref=f3e3835]:
+                              - generic [ref=f3e3836]: ₹578
+                              - generic [aria-hidden] [ref=f3e3837]: ₹578
+                            - generic [ref=f3e3838]: "M.R.P: ₹1,299"
+                            - generic [ref=f3e3840]:
+                              - generic [ref=f3e3841]: ₹1,299
+                              - text: ₹1,299
+                          - text: (56% off)
+                        - generic [ref=f3e3845]:
+                          - generic [ref=f3e3846]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3847]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3848]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e3863] [cursor=pointer]
+                - listitem [ref=f3e3864]:
+                  - generic [ref=f3e3869]:
+                    - link [aria-hidden] [ref=f3e3873] [cursor=pointer]:
+                      - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=sr_1_39?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                    - generic [ref=f3e3876]:
+                      - group "colours available" [ref=f3e3878]:
+                        - list [ref=f3e3879]:
+                          - generic [ref=f3e3880]:
+                            - listitem:
+                              - link "Greyish Blue":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3881] [cursor=pointer]
+                          - generic [ref=f3e3883]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZY168/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3884] [cursor=pointer]
+                          - generic [ref=f3e3886]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNYT82W/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3887] [cursor=pointer]
+                          - generic [ref=f3e3889]:
+                            - listitem:
+                              - link "Grey":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQP21T53/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3890] [cursor=pointer]
+                          - generic [ref=f3e3892]:
+                            - listitem:
+                              - link "Greyish Purple":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZ9KTZ/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3893] [cursor=pointer]
+                          - generic [ref=f3e3895]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZSBLK/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                                - generic [ref=f3e3896] [cursor=pointer]
+                        - link "+6 other colors/patterns" [ref=f3e3899] [cursor=pointer]:
+                          - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                          - text: "+6"
+                      - generic [ref=f3e3900]:
+                        - heading "AASK" [level=2] [ref=f3e3902]
+                        - link [ref=f3e3903] [cursor=pointer]:
+                          - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=sr_1_39?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                          - heading "Women Fancy Plain & Solid Fit And Flare Knee Length Designer Dress for Women" [level=2] [ref=f3e3904]
+                      - generic [ref=f3e3906]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=f3e3908] [cursor=pointer]:
+                          - generic [ref=f3e3910]: 3.9 out of 5 stars
+                        - link "943 ratings" [ref=f3e3912] [cursor=pointer]:
+                          - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=sr_1_39?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39#customerReviews
+                          - text: (943)
+                      - generic [ref=f3e3913]:
+                        - link "Ends in 05:43:19" [ref=f3e3915] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3921]:
+                          - generic [ref=f3e3922]: Price, product page
+                          - 'link "₹569 M.R.P: ₹3,329 ₹3,329" [ref=f3e3923] [cursor=pointer]':
+                            - /url: /AASK-Women-Fancy-Greyish-Designer/dp/B0CQNZLM3R/ref=sr_1_39?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-39
+                            - generic [ref=f3e3924]:
+                              - generic [ref=f3e3925]: ₹569
+                              - generic [aria-hidden] [ref=f3e3926]: ₹569
+                            - generic [ref=f3e3927]: "M.R.P: ₹3,329"
+                            - generic [ref=f3e3929]:
+                              - generic [ref=f3e3930]: ₹3,329
+                              - text: ₹3,329
+                          - text: (83% off)
+                        - generic [ref=f3e3934]:
+                          - generic [ref=f3e3935]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e3936]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e3937]: FREE delivery Sun, 29 Nov
+                      - button "Add to cart" [ref=f3e3954] [cursor=pointer]
+                - listitem [ref=f3e3955]:
+                  - generic [ref=f3e3960]:
+                    - link [aria-hidden] [ref=f3e3964] [cursor=pointer]:
+                      - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2QRCBSP/ref=sr_1_40?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-40
+                    - generic [ref=f3e3967]:
+                      - group "colours available" [ref=f3e3969]:
+                        - list
+                        - link "+1 other color/pattern" [ref=f3e3971] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2QRCBSP/ref=cs_sr_dp?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-40
+                      - generic [ref=f3e3972]:
+                        - heading "GRECIILOOKS" [level=2] [ref=f3e3974]
+                        - link [ref=f3e3975] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2QRCBSP/ref=sr_1_40?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-40
+                          - heading "Summer Dress for Women Midi Dress for Woman | Sleeveless Striped Design | Maxi Dresses Stylish | Casual Western Vacation Dresses | Flowy A-Line Resort Wear for Brunch & Beach Styling" [level=2] [ref=f3e3976]
+                      - generic [ref=f3e3978]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=f3e3980] [cursor=pointer]:
+                          - generic [ref=f3e3982]: 3.9 out of 5 stars
+                        - link "120 ratings" [ref=f3e3984] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2QRCBSP/ref=sr_1_40?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-40#customerReviews
+                          - text: (120)
+                      - generic [ref=f3e3985]:
+                        - link "Limited time deal" [ref=f3e3987] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e3993]:
+                          - generic [ref=f3e3994]: Price, product page
+                          - 'link "₹597 M.R.P: ₹1,999 ₹1,999" [ref=f3e3995] [cursor=pointer]':
+                            - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2QRCBSP/ref=sr_1_40?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-40
+                            - generic [ref=f3e3996]:
+                              - generic [ref=f3e3997]: ₹597
+                              - generic [aria-hidden] [ref=f3e3998]: ₹597
+                            - generic [ref=f3e3999]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e4001]:
+                              - generic [ref=f3e4002]: ₹1,999
+                              - text: ₹1,999
+                          - text: (70% off)
+                        - generic [ref=f3e4006]:
+                          - generic [ref=f3e4007]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4008]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4011]:
+                        - generic [ref=f3e4012]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4014]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4026] [cursor=pointer]
+                - listitem [ref=f3e4027]:
+                  - generic [ref=f3e4032]:
+                    - link [aria-hidden] [ref=f3e4036] [cursor=pointer]:
+                      - /url: /Max-Womens-Cotton-AG54008B_Multi-Multicolour/dp/B0DXC56T6J/ref=sr_1_41?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-41
+                    - generic [ref=f3e4039]:
+                      - generic [ref=f3e4040]:
+                        - heading "Max" [level=2] [ref=f3e4042]
+                        - link [ref=f3e4043] [cursor=pointer]:
+                          - /url: /Max-Womens-Cotton-AG54008B_Multi-Multicolour/dp/B0DXC56T6J/ref=sr_1_41?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-41
+                          - heading "Women Casual Dress" [level=2] [ref=f3e4044]
+                      - generic [ref=f3e4046]:
+                        - text: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=f3e4048] [cursor=pointer]:
+                          - generic [ref=f3e4050]: 4.4 out of 5 stars
+                        - link "47 ratings" [ref=f3e4052] [cursor=pointer]:
+                          - /url: /Max-Womens-Cotton-AG54008B_Multi-Multicolour/dp/B0DXC56T6J/ref=sr_1_41?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-41#customerReviews
+                          - text: (47)
+                      - generic [ref=f3e4053]:
+                        - generic [ref=f3e4055]:
+                          - generic [ref=f3e4056]: Price, product page
+                          - 'link "₹839 M.R.P: ₹999 ₹999" [ref=f3e4057] [cursor=pointer]':
+                            - /url: /Max-Womens-Cotton-AG54008B_Multi-Multicolour/dp/B0DXC56T6J/ref=sr_1_41?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-41
+                            - generic [ref=f3e4058]:
+                              - generic [ref=f3e4059]: ₹839
+                              - generic [aria-hidden] [ref=f3e4060]: ₹839
+                            - generic [ref=f3e4061]: "M.R.P: ₹999"
+                            - generic [ref=f3e4063]:
+                              - generic [ref=f3e4064]: ₹999
+                              - text: ₹999
+                          - text: (16% off)
+                        - generic [ref=f3e4068]:
+                          - generic [ref=f3e4069]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4070]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4073]:
+                        - generic [ref=f3e4074]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4076]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4088] [cursor=pointer]
+                - listitem [ref=f3e4089]:
+                  - generic [ref=f3e4094]:
+                    - link [aria-hidden] [ref=f3e4098] [cursor=pointer]:
+                      - /url: /BIBA-Womens-Chanderi-Mid-Calf-FES1588ESS25ORG_Orange/dp/B0F66FGG2P/ref=sr_1_42?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-42
+                    - generic [ref=f3e4101]:
+                      - generic [ref=f3e4102]:
+                        - heading "BIBA" [level=2] [ref=f3e4104]
+                        - link [ref=f3e4105] [cursor=pointer]:
+                          - /url: /BIBA-Womens-Chanderi-Mid-Calf-FES1588ESS25ORG_Orange/dp/B0F66FGG2P/ref=sr_1_42?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-42
+                          - heading "Poly Chanderi Printed Flared Festive Dress with Inner" [level=2] [ref=f3e4106]
+                      - generic [ref=f3e4107]:
+                        - generic [ref=f3e4109]:
+                          - generic [ref=f3e4110]: Price, product page
+                          - 'link "₹1,965 M.R.P: ₹4,595 ₹4,595" [ref=f3e4111] [cursor=pointer]':
+                            - /url: /BIBA-Womens-Chanderi-Mid-Calf-FES1588ESS25ORG_Orange/dp/B0F66FGG2P/ref=sr_1_42?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-42
+                            - generic [ref=f3e4112]:
+                              - generic [ref=f3e4113]: ₹1,965
+                              - generic [aria-hidden] [ref=f3e4114]: ₹1,965
+                            - generic [ref=f3e4115]: "M.R.P: ₹4,595"
+                            - generic [ref=f3e4117]:
+                              - generic [ref=f3e4118]: ₹4,595
+                              - text: ₹4,595
+                          - text: (57% off)
+                        - generic [ref=f3e4122]:
+                          - generic [ref=f3e4123]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4124]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4127]:
+                        - generic [ref=f3e4128]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4130]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4142] [cursor=pointer]
+                - listitem [ref=f3e4143]:
+                  - generic [ref=f3e4148]:
+                    - link [aria-hidden] [ref=f3e4152] [cursor=pointer]:
+                      - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVPF3YHD/ref=sr_1_43?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                    - generic [ref=f3e4155]:
+                      - group "colours available" [ref=f3e4157]:
+                        - list [ref=f3e4158]:
+                          - generic [ref=f3e4159]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVPF3YHD/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                                - generic [ref=f3e4160] [cursor=pointer]
+                          - generic [ref=f3e4162]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVNYD268/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                                - generic [ref=f3e4163] [cursor=pointer]
+                          - generic [ref=f3e4165]:
+                            - listitem:
+                              - link "Burgundy":
+                                - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVP7DSY5/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                                - generic [ref=f3e4166] [cursor=pointer]
+                          - generic [ref=f3e4168]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GY8XXV93/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                                - generic [ref=f3e4169] [cursor=pointer]
+                          - generic [ref=f3e4171]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GY8W6CPP/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                                - generic [ref=f3e4172] [cursor=pointer]
+                      - generic [ref=f3e4174]:
+                        - heading "Zurity" [level=2] [ref=f3e4176]
+                        - link [ref=f3e4177] [cursor=pointer]:
+                          - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVPF3YHD/ref=sr_1_43?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                          - heading "Women's V-Neck Sporty T-Shirt Dress | Stylish Striped Sleeve One Piece for Women | Casual Summer Knee Length Short Dress | Trendy Beach & Resort Wear Western Dress (26 D-1-3)" [level=2] [ref=f3e4178]
+                      - generic [ref=f3e4179]:
+                        - generic [ref=f3e4180]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=f3e4182] [cursor=pointer]:
+                            - generic [ref=f3e4184]: 4.2 out of 5 stars
+                          - link "123 ratings" [ref=f3e4186] [cursor=pointer]:
+                            - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVPF3YHD/ref=sr_1_43?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43#customerReviews
+                            - text: (123)
+                        - generic [ref=f3e4187]: 200+ bought in past month
+                      - generic [ref=f3e4188]:
+                        - generic [ref=f3e4190]:
+                          - generic [ref=f3e4191]: Price, product page
+                          - 'link "₹509 M.R.P: ₹3,999 ₹3,999" [ref=f3e4192] [cursor=pointer]':
+                            - /url: /Zurity-T-Shirt-Stylish-26-D-1/dp/B0GVPF3YHD/ref=sr_1_43?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-43
+                            - generic [ref=f3e4193]:
+                              - generic [ref=f3e4194]: ₹509
+                              - generic [aria-hidden] [ref=f3e4195]: ₹509
+                            - generic [ref=f3e4196]: "M.R.P: ₹3,999"
+                            - generic [ref=f3e4198]:
+                              - generic [ref=f3e4199]: ₹3,999
+                              - text: ₹3,999
+                          - text: (87% off)
+                        - generic [ref=f3e4203]:
+                          - generic [ref=f3e4204]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4205]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4208]:
+                        - generic [ref=f3e4209]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4211]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4223] [cursor=pointer]
+                - listitem [ref=f3e4224]:
+                  - generic [ref=f3e4229]:
+                    - link [aria-hidden] [ref=f3e4233] [cursor=pointer]:
+                      - /url: /Globus-A6WTPLCASDRS7683C-PINK-Women-Dress-8909389062284_Pink_5XL/dp/B0H6MNR92R/ref=sr_1_44?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-44
+                    - generic [ref=f3e4236]:
+                      - generic [ref=f3e4237]:
+                        - heading "Globus" [level=2] [ref=f3e4239]
+                        - link [ref=f3e4240] [cursor=pointer]:
+                          - /url: /Globus-A6WTPLCASDRS7683C-PINK-Women-Dress-8909389062284_Pink_5XL/dp/B0H6MNR92R/ref=sr_1_44?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-44
+                          - heading "Gloplus Women Pink Collared Neck Puff Sleeve Belted A-Line Midi Plus Size Dress" [level=2] [ref=f3e4241]
+                      - generic [ref=f3e4242]:
+                        - generic [ref=f3e4244]:
+                          - generic [ref=f3e4245]: Price, product page
+                          - 'link "₹1,539 M.R.P: ₹2,799 ₹2,799" [ref=f3e4246] [cursor=pointer]':
+                            - /url: /Globus-A6WTPLCASDRS7683C-PINK-Women-Dress-8909389062284_Pink_5XL/dp/B0H6MNR92R/ref=sr_1_44?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-44
+                            - generic [ref=f3e4247]:
+                              - generic [ref=f3e4248]: ₹1,539
+                              - generic [aria-hidden] [ref=f3e4249]: ₹1,539
+                            - generic [ref=f3e4250]: "M.R.P: ₹2,799"
+                            - generic [ref=f3e4252]:
+                              - generic [ref=f3e4253]: ₹2,799
+                              - text: ₹2,799
+                          - text: (45% off)
+                        - generic [ref=f3e4257]:
+                          - generic [ref=f3e4258]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4259]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4262]:
+                        - generic [ref=f3e4263]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4265]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e4277] [cursor=pointer]
+                - listitem [ref=f3e4278]:
+                  - generic [ref=f3e4283]:
+                    - link [aria-hidden] [ref=f3e4287] [cursor=pointer]:
+                      - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWFVWG/ref=sr_1_45?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                    - generic [ref=f3e4290]:
+                      - group "colours available" [ref=f3e4292]:
+                        - list [ref=f3e4293]:
+                          - generic [ref=f3e4294]:
+                            - listitem:
+                              - link "Dusty Pink":
+                                - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWFVWG/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                                - generic [ref=f3e4295] [cursor=pointer]
+                          - generic [ref=f3e4297]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWW55N/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                                - generic [ref=f3e4298] [cursor=pointer]
+                          - generic [ref=f3e4300]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7N4P9JV/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                                - generic [ref=f3e4301] [cursor=pointer]
+                          - generic [ref=f3e4303]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MSW4DD/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                                - generic [ref=f3e4304] [cursor=pointer]
+                          - generic [ref=f3e4306]:
+                            - listitem:
+                              - link "Pink":
+                                - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MT2QKH/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                                - generic [ref=f3e4307] [cursor=pointer]
+                      - generic [ref=f3e4309]:
+                        - heading "Zurity" [level=2] [ref=f3e4311]
+                        - link [ref=f3e4312] [cursor=pointer]:
+                          - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWFVWG/ref=sr_1_45?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                          - heading "Dress for Women | Midi Dress for Women | V Neck Puff Sleeve Casual A Line Frock One Piece for Girls (47-D)" [level=2] [ref=f3e4313]
+                      - generic [ref=f3e4314]:
+                        - generic [ref=f3e4315]:
+                          - text: "3.9"
+                          - button "3.9 out of 5 stars, rating details" [ref=f3e4317] [cursor=pointer]:
+                            - generic [ref=f3e4319]: 3.9 out of 5 stars
+                          - link "24 ratings" [ref=f3e4321] [cursor=pointer]:
+                            - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWFVWG/ref=sr_1_45?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45#customerReviews
+                            - text: (24)
+                        - generic [ref=f3e4322]: 50+ bought in past month
+                      - generic [ref=f3e4323]:
+                        - link "Limited time deal" [ref=f3e4325] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e4331]:
+                          - generic [ref=f3e4332]: Price, product page
+                          - 'link "₹598 M.R.P: ₹3,999 ₹3,999" [ref=f3e4333] [cursor=pointer]':
+                            - /url: /Zurity-Dress-Sleeve-Casual-47-D-4-DUSTY-PINK-S/dp/B0H7MWFVWG/ref=sr_1_45?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-45
+                            - generic [ref=f3e4334]:
+                              - generic [ref=f3e4335]: ₹598
+                              - generic [aria-hidden] [ref=f3e4336]: ₹598
+                            - generic [ref=f3e4337]: "M.R.P: ₹3,999"
+                            - generic [ref=f3e4339]:
+                              - generic [ref=f3e4340]: ₹3,999
+                              - text: ₹3,999
+                          - text: (85% off)
+                        - generic [ref=f3e4344]:
+                          - generic [ref=f3e4345]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4346]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4347]: FREE delivery Fri, 27 Nov
+                      - button "Add to cart" [ref=f3e4362] [cursor=pointer]
+                - listitem [ref=f3e4363]:
+                  - generic [ref=f3e4368]:
+                    - link [aria-hidden] [ref=f3e4372] [cursor=pointer]:
+                      - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=sr_1_46?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                    - generic [ref=f3e4375]:
+                      - group "colours available" [ref=f3e4377]:
+                        - list [ref=f3e4378]:
+                          - generic [ref=f3e4379]:
+                            - listitem:
+                              - link "White":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4380] [cursor=pointer]
+                          - generic [ref=f3e4382]:
+                            - listitem:
+                              - link "KHADI 2":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0FL3PRV1Z/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4383] [cursor=pointer]
+                          - generic [ref=f3e4385]:
+                            - listitem:
+                              - link "BLACK":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0FL3C8PSB/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4386] [cursor=pointer]
+                          - generic [ref=f3e4388]:
+                            - listitem:
+                              - link "GREEN":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0FH788LKD/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4389] [cursor=pointer]
+                          - generic [ref=f3e4391]:
+                            - listitem:
+                              - link "mustard":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0FL38CBZY/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4392] [cursor=pointer]
+                          - generic [ref=f3e4394]:
+                            - listitem:
+                              - link "pista":
+                                - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0FLPYJSKS/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                                - generic [ref=f3e4395] [cursor=pointer]
+                        - link "+2 other colors/patterns" [ref=f3e4398] [cursor=pointer]:
+                          - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                          - text: "+2"
+                      - generic [ref=f3e4399]:
+                        - heading "ROYALICA" [level=2] [ref=f3e4401]
+                        - link [ref=f3e4402] [cursor=pointer]:
+                          - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=sr_1_46?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                          - heading "Women's Pure Cotton Floral Printed Maxi Midi Western Dress" [level=2] [ref=f3e4403]
+                      - generic [ref=f3e4405]:
+                        - text: "3.4"
+                        - button "3.4 out of 5 stars, rating details" [ref=f3e4407] [cursor=pointer]:
+                          - generic [ref=f3e4409]: 3.4 out of 5 stars
+                        - link "1,075 ratings" [ref=f3e4411] [cursor=pointer]:
+                          - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=sr_1_46?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46#customerReviews
+                          - text: (1K)
+                      - generic [ref=f3e4412]:
+                        - generic [ref=f3e4414]:
+                          - generic [ref=f3e4415]: Price, product page
+                          - 'link "₹665 M.R.P: ₹999 ₹999" [ref=f3e4416] [cursor=pointer]':
+                            - /url: /ROYALICA-Womens-Pure-Cotton-Dress/dp/B0F1YGJLT1/ref=sr_1_46?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-46
+                            - generic [ref=f3e4417]:
+                              - generic [ref=f3e4418]: ₹665
+                              - generic [aria-hidden] [ref=f3e4419]: ₹665
+                            - generic [ref=f3e4420]: "M.R.P: ₹999"
+                            - generic [ref=f3e4422]:
+                              - generic [ref=f3e4423]: ₹999
+                              - text: ₹999
+                          - text: (33% off)
+                        - generic [ref=f3e4427]:
+                          - generic [ref=f3e4428]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4429]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4432]:
+                        - generic [ref=f3e4433]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4435]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4447] [cursor=pointer]
+                - listitem [ref=f3e4448]:
+                  - generic [ref=f3e4453]:
+                    - link [aria-hidden] [ref=f3e4457] [cursor=pointer]:
+                      - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=sr_1_47?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                    - generic [ref=f3e4460]:
+                      - group "colours available" [ref=f3e4462]:
+                        - list [ref=f3e4463]:
+                          - generic [ref=f3e4464]:
+                            - listitem:
+                              - link "Skin":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4465] [cursor=pointer]
+                          - generic [ref=f3e4467]:
+                            - listitem:
+                              - link "Baby Pink":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0G2GN5T2R/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4468] [cursor=pointer]
+                          - generic [ref=f3e4470]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYH68LQ/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4471] [cursor=pointer]
+                          - generic [ref=f3e4473]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYJXNR5/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4474] [cursor=pointer]
+                          - generic [ref=f3e4476]:
+                            - listitem:
+                              - link "Hot Pink":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLKG6Z/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4477] [cursor=pointer]
+                          - generic [ref=f3e4479]:
+                            - listitem:
+                              - link "Kiwi":
+                                - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYN4BL6/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                                - generic [ref=f3e4480] [cursor=pointer]
+                        - link "+5 other colors/patterns" [ref=f3e4483] [cursor=pointer]:
+                          - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                          - text: "+5"
+                      - generic [ref=f3e4484]:
+                        - heading "Shasmi" [level=2] [ref=f3e4486]
+                        - link [ref=f3e4487] [cursor=pointer]:
+                          - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=sr_1_47?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                          - heading "Women’s Solid Color Applique Lace-Up Collared Short Sleeve, Side-Tie Waist Long Casual Maxi Women Dress Outfit Long Evening Midi Western Party Dress for Women (Dress 211)" [level=2] [ref=f3e4488]
+                      - generic [ref=f3e4490]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=f3e4492] [cursor=pointer]:
+                          - generic [ref=f3e4494]: 4.2 out of 5 stars
+                        - link "882 ratings" [ref=f3e4496] [cursor=pointer]:
+                          - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=sr_1_47?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47#customerReviews
+                          - text: (882)
+                      - generic [ref=f3e4497]:
+                        - link "Limited time deal" [ref=f3e4499] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e4505]:
+                          - generic [ref=f3e4506]: Price, product page
+                          - 'link "₹649 M.R.P: ₹2,299 ₹2,299" [ref=f3e4507] [cursor=pointer]':
+                            - /url: /Shasmi-Skin-Applique-Collared-211/dp/B0FMYLK3CS/ref=sr_1_47?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-47
+                            - generic [ref=f3e4508]:
+                              - generic [ref=f3e4509]: ₹649
+                              - generic [aria-hidden] [ref=f3e4510]: ₹649
+                            - generic [ref=f3e4511]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e4513]:
+                              - generic [ref=f3e4514]: ₹2,299
+                              - text: ₹2,299
+                          - text: (72% off)
+                        - generic [ref=f3e4518]:
+                          - generic [ref=f3e4519]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4520]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4523]:
+                        - generic [ref=f3e4524]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4526]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4538] [cursor=pointer]
+                - listitem [ref=f3e4539]:
+                  - generic [ref=f3e4544]:
+                    - link [aria-hidden] [ref=f3e4548] [cursor=pointer]:
+                      - /url: /Modestouze-Attires-Womens-Sleeveless-Western/dp/B0HBVV3P2J/ref=sr_1_48?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-48
+                    - generic [ref=f3e4551]:
+                      - generic [ref=f3e4552]:
+                        - heading "Modestouze Attires" [level=2] [ref=f3e4554]
+                        - link [ref=f3e4555] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Womens-Sleeveless-Western/dp/B0HBVV3P2J/ref=sr_1_48?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-48
+                          - heading "Women's Cherry Print Midi Dress | Sleeveless V Neck Fit & Flare Dress with Tie Waist Belt | Casual Summer A-Line Western Dress for Women" [level=2] [ref=f3e4556]
+                      - generic [ref=f3e4558]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=f3e4560] [cursor=pointer]:
+                          - generic [ref=f3e4562]: 4.1 out of 5 stars
+                        - link "21 ratings" [ref=f3e4564] [cursor=pointer]:
+                          - /url: /Modestouze-Attires-Womens-Sleeveless-Western/dp/B0HBVV3P2J/ref=sr_1_48?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-48#customerReviews
+                          - text: (21)
+                      - generic [ref=f3e4565]:
+                        - link "Limited time deal" [ref=f3e4567] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e4573]:
+                          - generic [ref=f3e4574]: Price, product page
+                          - 'link "₹695 M.R.P: ₹1,999 ₹1,999" [ref=f3e4575] [cursor=pointer]':
+                            - /url: /Modestouze-Attires-Womens-Sleeveless-Western/dp/B0HBVV3P2J/ref=sr_1_48?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-48
+                            - generic [ref=f3e4576]:
+                              - generic [ref=f3e4577]: ₹695
+                              - generic [aria-hidden] [ref=f3e4578]: ₹695
+                            - generic [ref=f3e4579]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e4581]:
+                              - generic [ref=f3e4582]: ₹1,999
+                              - text: ₹1,999
+                          - text: (65% off)
+                        - generic [ref=f3e4586]:
+                          - generic [ref=f3e4587]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4588]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4591]:
+                        - generic [ref=f3e4592]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4594]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4606] [cursor=pointer]
+                - listitem [ref=f3e4607]:
+                  - generic [ref=f3e4612]:
+                    - link [aria-hidden] [ref=f3e4616] [cursor=pointer]:
+                      - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=sr_1_49?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                    - generic [ref=f3e4619]:
+                      - group "colours available" [ref=f3e4621]:
+                        - list [ref=f3e4622]:
+                          - generic [ref=f3e4623]:
+                            - listitem:
+                              - link "Maroon":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4624] [cursor=pointer]
+                          - generic [ref=f3e4626]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MNT57V/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4627] [cursor=pointer]
+                          - generic [ref=f3e4629]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MQFC3V/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4630] [cursor=pointer]
+                          - generic [ref=f3e4632]:
+                            - listitem:
+                              - link "Hot Pink":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MR44FQ/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4633] [cursor=pointer]
+                          - generic [ref=f3e4635]:
+                            - listitem:
+                              - link "Light Blue":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F9TDDN8K/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4636] [cursor=pointer]
+                          - generic [ref=f3e4638]:
+                            - listitem:
+                              - link "Light Purple":
+                                - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MRG2CH/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                                - generic [ref=f3e4639] [cursor=pointer]
+                        - link "+5 other colors/patterns" [ref=f3e4642] [cursor=pointer]:
+                          - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                          - text: "+5"
+                      - generic [ref=f3e4643]:
+                        - heading "Shasmi" [level=2] [ref=f3e4645]
+                        - link [ref=f3e4646] [cursor=pointer]:
+                          - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=sr_1_49?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                          - heading "Girl's & Women's Solid A-Line Ruched Puff Sleeve Maxi Long Evening One Piece Long Dress for Women Stylish (Dress 131)" [level=2] [ref=f3e4647]
+                      - generic [ref=f3e4648]:
+                        - generic [ref=f3e4649]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=f3e4651] [cursor=pointer]:
+                            - generic [ref=f3e4653]: 4.1 out of 5 stars
+                          - link "1,386 ratings" [ref=f3e4655] [cursor=pointer]:
+                            - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=sr_1_49?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49#customerReviews
+                            - text: (1.3K)
+                        - generic [ref=f3e4656]: 100+ bought in past month
+                      - generic [ref=f3e4657]:
+                        - link "Limited time deal" [ref=f3e4659] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e4665]:
+                          - generic [ref=f3e4666]: Price, product page
+                          - 'link "₹598 M.R.P: ₹2,299 ₹2,299" [ref=f3e4667] [cursor=pointer]':
+                            - /url: /Shasmi-Maxi-Long-Evening-Dress/dp/B0F1MPRP8C/ref=sr_1_49?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-49
+                            - generic [ref=f3e4668]:
+                              - generic [ref=f3e4669]: ₹598
+                              - generic [aria-hidden] [ref=f3e4670]: ₹598
+                            - generic [ref=f3e4671]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e4673]:
+                              - generic [ref=f3e4674]: ₹2,299
+                              - text: ₹2,299
+                          - text: (74% off)
+                        - generic [ref=f3e4678]:
+                          - generic [ref=f3e4679]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4680]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4681]: FREE delivery Fri, 27 Nov
+                      - button "Add to cart" [ref=f3e4696] [cursor=pointer]
+                - listitem [ref=f3e4697]:
+                  - generic [ref=f3e4702]:
+                    - link [aria-hidden] [ref=f3e4706] [cursor=pointer]:
+                      - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKY6SJ/ref=sr_1_50?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                    - generic [ref=f3e4709]:
+                      - group "colours available" [ref=f3e4711]:
+                        - list [ref=f3e4712]:
+                          - generic [ref=f3e4713]:
+                            - listitem:
+                              - link "Red":
+                                - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKY6SJ/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                                - generic [ref=f3e4714] [cursor=pointer]
+                          - generic [ref=f3e4716]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WHHVSB/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                                - generic [ref=f3e4717] [cursor=pointer]
+                          - generic [ref=f3e4719]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKP34W/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                                - generic [ref=f3e4720] [cursor=pointer]
+                      - generic [ref=f3e4722]:
+                        - heading "GRECIILOOKS" [level=2] [ref=f3e4724]
+                        - link [ref=f3e4725] [cursor=pointer]:
+                          - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKY6SJ/ref=sr_1_50?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                          - 'heading "Women`s Dresses | Maxi Dress for Women Stylish | One Piece for Women Long | A-line Long & Sleevless One piece Womans Dresses | Stripe Designed Squar Neak Outfit" [level=2] [ref=f3e4726]'
+                      - generic [ref=f3e4727]:
+                        - generic [ref=f3e4728]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f3e4730] [cursor=pointer]:
+                            - generic [ref=f3e4732]: 4.0 out of 5 stars
+                          - link "111 ratings" [ref=f3e4734] [cursor=pointer]:
+                            - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKY6SJ/ref=sr_1_50?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50#customerReviews
+                            - text: (111)
+                        - generic [ref=f3e4735]: 100+ bought in past month
+                      - generic [ref=f3e4736]:
+                        - link "Limited time deal" [ref=f3e4738] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e4744]:
+                          - generic [ref=f3e4745]: Price, product page
+                          - 'link "₹627 M.R.P: ₹1,999 ₹1,999" [ref=f3e4746] [cursor=pointer]':
+                            - /url: /GRECIILOOKS-Sleeveless-Striped-Dresses-Vacation/dp/B0H2WKY6SJ/ref=sr_1_50?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-50
+                            - generic [ref=f3e4747]:
+                              - generic [ref=f3e4748]: ₹627
+                              - generic [aria-hidden] [ref=f3e4749]: ₹627
+                            - generic [ref=f3e4750]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e4752]:
+                              - generic [ref=f3e4753]: ₹1,999
+                              - text: ₹1,999
+                          - text: (69% off)
+                        - generic [ref=f3e4757]:
+                          - generic [ref=f3e4758]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4759]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4762]:
+                        - generic [ref=f3e4763]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4765]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4777] [cursor=pointer]
+                - listitem [ref=f3e4778]:
+                  - generic [ref=f3e4783]:
+                    - link [aria-hidden] [ref=f3e4787] [cursor=pointer]:
+                      - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=sr_1_51?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                    - generic [ref=f3e4790]:
+                      - group "colours available" [ref=f3e4792]:
+                        - list [ref=f3e4793]:
+                          - generic [ref=f3e4794]:
+                            - listitem:
+                              - link "Multicolored-Base-Sky Blue":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4795] [cursor=pointer]
+                          - generic [ref=f3e4797]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0CXPXW3FS/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4798] [cursor=pointer]
+                          - generic [ref=f3e4800]:
+                            - listitem:
+                              - link "Black & Lavender":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HQFF2M/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4801] [cursor=pointer]
+                          - generic [ref=f3e4803]:
+                            - listitem:
+                              - link "Blush Pink":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HN5FWZ/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4804] [cursor=pointer]
+                          - generic [ref=f3e4806]:
+                            - listitem:
+                              - link "Bone White":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0GFVGWG3X/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4807] [cursor=pointer]
+                          - generic [ref=f3e4809]:
+                            - listitem:
+                              - link "Burgundy Wine":
+                                - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HQ56P6/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                                - generic [ref=f3e4810] [cursor=pointer]
+                        - link "+76 other colors/patterns" [ref=f3e4813] [cursor=pointer]:
+                          - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                          - text: "+76"
+                      - generic [ref=f3e4814]:
+                        - heading "Miss Chase" [level=2] [ref=f3e4816]
+                        - link [ref=f3e4817] [cursor=pointer]:
+                          - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=sr_1_51?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                          - heading "Women's Round Neck Sleeve Embellished Fit Flare Maxi Dress" [level=2] [ref=f3e4818]
+                      - generic [ref=f3e4820]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f3e4822] [cursor=pointer]:
+                          - generic [ref=f3e4824]: 4.0 out of 5 stars
+                        - link "291 ratings" [ref=f3e4826] [cursor=pointer]:
+                          - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=sr_1_51?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51#customerReviews
+                          - text: (291)
+                      - generic [ref=f3e4827]:
+                        - generic [ref=f3e4829]:
+                          - generic [ref=f3e4830]: Price, product page
+                          - 'link "₹1,558 M.R.P: ₹3,719 ₹3,719" [ref=f3e4831] [cursor=pointer]':
+                            - /url: /Miss-Chase-Layered-MCAW22D99-88-231-03-Multicolored-Base-Sky/dp/B0G3HSSW8R/ref=sr_1_51?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-51
+                            - generic [ref=f3e4832]:
+                              - generic [ref=f3e4833]: ₹1,558
+                              - generic [aria-hidden] [ref=f3e4834]: ₹1,558
+                            - generic [ref=f3e4835]: "M.R.P: ₹3,719"
+                            - generic [ref=f3e4837]:
+                              - generic [ref=f3e4838]: ₹3,719
+                              - text: ₹3,719
+                          - text: (58% off)
+                        - generic [ref=f3e4842]:
+                          - generic [ref=f3e4843]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e4844]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e4847]:
+                        - generic [ref=f3e4848]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4850]: Or fastest delivery Thu, 26 Nov
+                      - button "Add to cart" [ref=f3e4862] [cursor=pointer]
+                - listitem [ref=f3e4863]:
+                  - generic [ref=f3e4868]:
+                    - link [aria-hidden] [ref=f3e4872] [cursor=pointer]:
+                      - /url: /Max-Womens-Cotton-Line-MT55007A_Navy/dp/B0F3JMFP2F/ref=sr_1_52?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-52
+                    - generic [ref=f3e4875]:
+                      - generic [ref=f3e4876]:
+                        - heading "Max" [level=2] [ref=f3e4878]
+                        - link [ref=f3e4879] [cursor=pointer]:
+                          - /url: /Max-Womens-Cotton-Line-MT55007A_Navy/dp/B0F3JMFP2F/ref=sr_1_52?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-52
+                          - heading "Women's Cotton A-Line Midi Dress" [level=2] [ref=f3e4880]
+                      - generic [ref=f3e4882]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=f3e4884] [cursor=pointer]:
+                          - generic [ref=f3e4886]: 4.2 out of 5 stars
+                        - link "13 ratings" [ref=f3e4888] [cursor=pointer]:
+                          - /url: /Max-Womens-Cotton-Line-MT55007A_Navy/dp/B0F3JMFP2F/ref=sr_1_52?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-52#customerReviews
+                          - text: (13)
+                      - generic [ref=f3e4891]:
+                        - generic [ref=f3e4892]: Price, product page
+                        - 'link "₹839 M.R.P: ₹999 ₹999" [ref=f3e4893] [cursor=pointer]':
+                          - /url: /Max-Womens-Cotton-Line-MT55007A_Navy/dp/B0F3JMFP2F/ref=sr_1_52?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-52
+                          - generic [ref=f3e4894]:
+                            - generic [ref=f3e4895]: ₹839
+                            - generic [aria-hidden] [ref=f3e4896]: ₹839
+                          - generic [ref=f3e4897]: "M.R.P: ₹999"
+                          - generic [ref=f3e4899]:
+                            - generic [ref=f3e4900]: ₹999
+                            - text: ₹999
+                        - text: (16% off)
+                      - generic [ref=f3e4901]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e4916] [cursor=pointer]
+                - listitem [ref=f3e4917]:
+                  - generic [ref=f3e4922]:
+                    - link [aria-hidden] [ref=f3e4926] [cursor=pointer]:
+                      - /url: /Max-Women-Floral-Printed-MDDRS41002BGREEN/dp/B0CV7KX413/ref=sr_1_53?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-53
+                    - generic [ref=f3e4929]:
+                      - generic [ref=f3e4930]:
+                        - heading "Max" [level=2] [ref=f3e4932]
+                        - link [ref=f3e4933] [cursor=pointer]:
+                          - /url: /Max-Women-Floral-Printed-MDDRS41002BGREEN/dp/B0CV7KX413/ref=sr_1_53?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-53
+                          - heading "Women Midi Dress" [level=2] [ref=f3e4934]
+                      - generic [ref=f3e4936]:
+                        - text: "3.8"
+                        - button "3.8 out of 5 stars, rating details" [ref=f3e4938] [cursor=pointer]:
+                          - generic [ref=f3e4940]: 3.8 out of 5 stars
+                        - link "140 ratings" [ref=f3e4942] [cursor=pointer]:
+                          - /url: /Max-Women-Floral-Printed-MDDRS41002BGREEN/dp/B0CV7KX413/ref=sr_1_53?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-53#customerReviews
+                          - text: (140)
+                      - generic [ref=f3e4945]:
+                        - generic [ref=f3e4946]: Price, product page
+                        - 'link "₹839 M.R.P: ₹999 ₹999" [ref=f3e4947] [cursor=pointer]':
+                          - /url: /Max-Women-Floral-Printed-MDDRS41002BGREEN/dp/B0CV7KX413/ref=sr_1_53?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-53
+                          - generic [ref=f3e4948]:
+                            - generic [ref=f3e4949]: ₹839
+                            - generic [aria-hidden] [ref=f3e4950]: ₹839
+                          - generic [ref=f3e4951]: "M.R.P: ₹999"
+                          - generic [ref=f3e4953]:
+                            - generic [ref=f3e4954]: ₹999
+                            - text: ₹999
+                        - text: (16% off)
+                      - generic [ref=f3e4957]:
+                        - generic [ref=f3e4958]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e4960]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e4972] [cursor=pointer]
+                - listitem [ref=f3e4973]:
+                  - generic [ref=f3e4978]:
+                    - link [aria-hidden] [ref=f3e4982] [cursor=pointer]:
+                      - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDM72SBF/ref=sr_1_54?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54
+                    - generic [ref=f3e4985]:
+                      - group "colours available" [ref=f3e4987]:
+                        - list [ref=f3e4988]:
+                          - generic [ref=f3e4989]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDM72SBF/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54
+                                - generic [ref=f3e4990] [cursor=pointer]
+                          - generic [ref=f3e4992]:
+                            - listitem:
+                              - link "Beige":
+                                - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDMP9PB8/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54
+                                - generic [ref=f3e4993] [cursor=pointer]
+                      - generic [ref=f3e4995]:
+                        - heading "Leriya Fashion" [level=2] [ref=f3e4997]
+                        - link [ref=f3e4998] [cursor=pointer]:
+                          - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDM72SBF/ref=sr_1_54?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54
+                          - heading "Dress for Women | Western One Piece Dress for Women Short & Long | Sleeveless Casual Summer Dresses for Beach & Stylish Party Outifits Knee-Length" [level=2] [ref=f3e4999]
+                      - generic [ref=f3e5000]:
+                        - generic [ref=f3e5001]:
+                          - text: "3.8"
+                          - button "3.8 out of 5 stars, rating details" [ref=f3e5003] [cursor=pointer]:
+                            - generic [ref=f3e5005]: 3.8 out of 5 stars
+                          - link "459 ratings" [ref=f3e5007] [cursor=pointer]:
+                            - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDM72SBF/ref=sr_1_54?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54#customerReviews
+                            - text: (459)
+                        - generic [ref=f3e5008]: 300+ bought in past month
+                      - generic [ref=f3e5009]:
+                        - link "Limited time deal" [ref=f3e5011] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5017]:
+                          - generic [ref=f3e5018]: Price, product page
+                          - 'link "₹599 M.R.P: ₹1,999 ₹1,999" [ref=f3e5019] [cursor=pointer]':
+                            - /url: /Leriya-Fashion-Western-Sleeveless-Outifits/dp/B0GDM72SBF/ref=sr_1_54?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-54
+                            - generic [ref=f3e5020]:
+                              - generic [ref=f3e5021]: ₹599
+                              - generic [aria-hidden] [ref=f3e5022]: ₹599
+                            - generic [ref=f3e5023]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e5025]:
+                              - generic [ref=f3e5026]: ₹1,999
+                              - text: ₹1,999
+                          - text: (70% off)
+                        - generic [ref=f3e5030]:
+                          - generic [ref=f3e5031]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5032]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5035]:
+                        - generic [ref=f3e5036]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5038]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5050] [cursor=pointer]
+                - listitem [ref=f3e5051]:
+                  - generic [ref=f3e5056]:
+                    - link [aria-hidden] [ref=f3e5060] [cursor=pointer]:
+                      - /url: /Cotton-Western-Seasons-Size-XL-WM17GAGINGTOPWHITE-XL/dp/B0HGQ9D8XK/ref=sr_1_55?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-55
+                    - generic [ref=f3e5063]:
+                      - generic [ref=f3e5064]:
+                        - heading "Generic" [level=2] [ref=f3e5066]
+                        - link [ref=f3e5067] [cursor=pointer]:
+                          - /url: /Cotton-Western-Seasons-Size-XL-WM17GAGINGTOPWHITE-XL/dp/B0HGQ9D8XK/ref=sr_1_55?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-55
+                          - heading "Women and Girls Rayon and Cotton Blend Western Dress for All Seasons |WM17GAGINGTOPWHITE" [level=2] [ref=f3e5068]
+                      - generic [ref=f3e5069]:
+                        - generic [ref=f3e5070]:
+                          - text: "3.5"
+                          - button "3.5 out of 5 stars, rating details" [ref=f3e5072] [cursor=pointer]:
+                            - generic [ref=f3e5074]: 3.5 out of 5 stars
+                          - link "17 ratings" [ref=f3e5076] [cursor=pointer]:
+                            - /url: /Cotton-Western-Seasons-Size-XL-WM17GAGINGTOPWHITE-XL/dp/B0HGQ9D8XK/ref=sr_1_55?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-55#customerReviews
+                            - text: (17)
+                        - generic [ref=f3e5077]: 50+ bought in past month
+                      - generic [ref=f3e5078]:
+                        - generic [ref=f3e5080]:
+                          - generic [ref=f3e5081]: Price, product page
+                          - 'link "₹249 M.R.P: ₹999 ₹999" [ref=f3e5082] [cursor=pointer]':
+                            - /url: /Cotton-Western-Seasons-Size-XL-WM17GAGINGTOPWHITE-XL/dp/B0HGQ9D8XK/ref=sr_1_55?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-55
+                            - generic [ref=f3e5083]:
+                              - generic [ref=f3e5084]: ₹249
+                              - generic [aria-hidden] [ref=f3e5085]: ₹249
+                            - generic [ref=f3e5086]: "M.R.P: ₹999"
+                            - generic [ref=f3e5088]:
+                              - generic [ref=f3e5089]: ₹999
+                              - text: ₹999
+                          - text: (75% off)
+                        - generic [ref=f3e5093]:
+                          - generic [ref=f3e5094]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5095]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5098]:
+                        - img "Bazaar" [ref=f3e5101]
+                        - generic [ref=f3e5102]: FREE delivery Mon, 30 Nov
+                      - generic [ref=f3e5117] [cursor=pointer]:
+                        - button "Add to cart" [ref=f3e5118]
+                        - generic [aria-hidden] [ref=f3e5119]: Add to cart
+                - listitem [ref=f3e5120]:
+                  - generic [ref=f3e5125]:
+                    - link [aria-hidden] [ref=f3e5129] [cursor=pointer]:
+                      - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ8P126/ref=sr_1_56?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56
+                    - generic [ref=f3e5132]:
+                      - group "colours available" [ref=f3e5134]:
+                        - list [ref=f3e5135]:
+                          - generic [ref=f3e5136]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ8P126/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56
+                                - generic [ref=f3e5137] [cursor=pointer]
+                          - generic [ref=f3e5139]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ4C686/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56
+                                - generic [ref=f3e5140] [cursor=pointer]
+                      - generic [ref=f3e5142]:
+                        - heading "KATECLO" [level=2] [ref=f3e5144]
+                        - link [ref=f3e5145] [cursor=pointer]:
+                          - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ8P126/ref=sr_1_56?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56
+                          - heading "Gingham Plaid Mini Dress with Shoulder Ties - Sleeveless Square Neck Fit and Flare Summer Sundress" [level=2] [ref=f3e5146]
+                      - generic [ref=f3e5147]:
+                        - generic [ref=f3e5148]:
+                          - text: "3.5"
+                          - button "3.5 out of 5 stars, rating details" [ref=f3e5150] [cursor=pointer]:
+                            - generic [ref=f3e5152]: 3.5 out of 5 stars
+                          - link "4 ratings" [ref=f3e5154] [cursor=pointer]:
+                            - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ8P126/ref=sr_1_56?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56#customerReviews
+                            - text: (4)
+                        - generic [ref=f3e5155]: 50+ bought in past month
+                      - generic [ref=f3e5156]:
+                        - generic [ref=f3e5158]:
+                          - generic [ref=f3e5159]: Price, product page
+                          - 'link "₹399 M.R.P: ₹1,999 ₹1,999" [ref=f3e5160] [cursor=pointer]':
+                            - /url: /KATECLO-Gingham-Plaid-Dress-Shoulder/dp/B0HJQ8P126/ref=sr_1_56?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-56
+                            - generic [ref=f3e5161]:
+                              - generic [ref=f3e5162]: ₹399
+                              - generic [aria-hidden] [ref=f3e5163]: ₹399
+                            - generic [ref=f3e5164]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e5166]:
+                              - generic [ref=f3e5167]: ₹1,999
+                              - text: ₹1,999
+                          - text: (80% off)
+                        - generic [ref=f3e5171]:
+                          - generic [ref=f3e5172]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5173]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5174]: FREE delivery Sun, 29 Nov on ₹499 of items fulfilled by Amazon
+                      - button "Add to cart" [ref=f3e5189] [cursor=pointer]
+                - listitem [ref=f3e5190]:
+                  - generic [ref=f3e5195]:
+                    - link [aria-hidden] [ref=f3e5199] [cursor=pointer]:
+                      - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HK89JM1Q/ref=sr_1_57?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                    - generic [ref=f3e5202]:
+                      - group "colours available" [ref=f3e5204]:
+                        - list [ref=f3e5205]:
+                          - generic [ref=f3e5206]:
+                            - listitem:
+                              - link "Cream":
+                                - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HK89JM1Q/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                                - generic [ref=f3e5207] [cursor=pointer]
+                          - generic [ref=f3e5209]:
+                            - listitem:
+                              - link "Green":
+                                - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HKMYGBK9/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                                - generic [ref=f3e5210] [cursor=pointer]
+                          - generic [ref=f3e5212]:
+                            - listitem:
+                              - link "Off White":
+                                - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HKMC3T4X/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                                - generic [ref=f3e5213] [cursor=pointer]
+                          - generic [ref=f3e5215]:
+                            - listitem:
+                              - link "Sky":
+                                - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HKMDGZTN/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                                - generic [ref=f3e5216] [cursor=pointer]
+                          - generic [ref=f3e5218]:
+                            - listitem:
+                              - link "White":
+                                - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HND5L5C3/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                                - generic [ref=f3e5219] [cursor=pointer]
+                      - generic [ref=f3e5221]:
+                        - heading "TOPLOT" [level=2] [ref=f3e5223]
+                        - link [ref=f3e5224] [cursor=pointer]:
+                          - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HK89JM1Q/ref=sr_1_57?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                          - heading "Women’s Striped Mini Dresses | Sleeveless, Round Neck Fit & Flare with Waist Tie Belt Dress | Woman Casual for Summer, Party & Outings (5292)" [level=2] [ref=f3e5225]
+                      - generic [ref=f3e5226]:
+                        - generic [ref=f3e5227]:
+                          - text: "4.7"
+                          - button "4.7 out of 5 stars, rating details" [ref=f3e5229] [cursor=pointer]:
+                            - generic [ref=f3e5231]: 4.7 out of 5 stars
+                          - link "28 ratings" [ref=f3e5233] [cursor=pointer]:
+                            - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HK89JM1Q/ref=sr_1_57?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57#customerReviews
+                            - text: (28)
+                        - generic [ref=f3e5234]: 50+ bought in past month
+                      - generic [ref=f3e5235]:
+                        - link "Limited time deal" [ref=f3e5237] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5243]:
+                          - generic [ref=f3e5244]: Price, product page
+                          - 'link "₹498 M.R.P: ₹2,399 ₹2,399" [ref=f3e5245] [cursor=pointer]':
+                            - /url: /TOPLOT-Striped-Dresses-Sleeveless-5292-Cream-XS/dp/B0HK89JM1Q/ref=sr_1_57?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-57
+                            - generic [ref=f3e5246]:
+                              - generic [ref=f3e5247]: ₹498
+                              - generic [aria-hidden] [ref=f3e5248]: ₹498
+                            - generic [ref=f3e5249]: "M.R.P: ₹2,399"
+                            - generic [ref=f3e5251]:
+                              - generic [ref=f3e5252]: ₹2,399
+                              - text: ₹2,399
+                          - text: (79% off)
+                        - generic [ref=f3e5256]:
+                          - generic [ref=f3e5257]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5258]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5261]:
+                        - generic [ref=f3e5262]: FREE delivery Fri, 27 Nov on ₹499 of items fulfilled by Amazon
+                        - generic [ref=f3e5264]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5276] [cursor=pointer]
+                - listitem [ref=f3e5277]:
+                  - generic [ref=f3e5282]:
+                    - link [aria-hidden] [ref=f3e5286] [cursor=pointer]:
+                      - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0G81FNVT2/ref=sr_1_58?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                    - generic [ref=f3e5289]:
+                      - group "colours available" [ref=f3e5291]:
+                        - list [ref=f3e5292]:
+                          - generic [ref=f3e5293]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0G81FNVT2/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                                - generic [ref=f3e5294] [cursor=pointer]
+                          - generic [ref=f3e5296]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0GL1N3S59/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                                - generic [ref=f3e5297] [cursor=pointer]
+                          - generic [ref=f3e5299]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0HFJZ9VRS/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                                - generic [ref=f3e5300] [cursor=pointer]
+                          - generic [ref=f3e5302]:
+                            - listitem:
+                              - link "Dusty Wine":
+                                - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0HFK2468X/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                                - generic [ref=f3e5303] [cursor=pointer]
+                      - generic [ref=f3e5305]:
+                        - heading "Selvia" [level=2] [ref=f3e5307]
+                        - link [ref=f3e5308] [cursor=pointer]:
+                          - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0G81FNVT2/ref=sr_1_58?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                          - heading "Lycra Bodycon Dress for Women, One Piece Western Dress for Women" [level=2] [ref=f3e5309]
+                      - generic [ref=f3e5310]:
+                        - generic [ref=f3e5311]:
+                          - text: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=f3e5313] [cursor=pointer]:
+                            - generic [ref=f3e5315]: 4.3 out of 5 stars
+                          - link "52 ratings" [ref=f3e5317] [cursor=pointer]:
+                            - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0G81FNVT2/ref=sr_1_58?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58#customerReviews
+                            - text: (52)
+                        - generic [ref=f3e5318]: 50+ bought in past month
+                      - generic [ref=f3e5319]:
+                        - link "Limited time deal" [ref=f3e5321] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5327]:
+                          - generic [ref=f3e5328]: Price, product page
+                          - 'link "₹373.15 M.R.P: ₹1,199 ₹1,199" [ref=f3e5329] [cursor=pointer]':
+                            - /url: /Selvia-Lycra-Bodycon-Western-1002DTK13841-M_Brown/dp/B0G81FNVT2/ref=sr_1_58?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-58
+                            - generic [ref=f3e5330]:
+                              - generic [ref=f3e5331]: ₹373.15
+                              - generic [aria-hidden] [ref=f3e5332]:
+                                - text: ₹
+                                - generic [ref=f3e5333]:
+                                  - text: "373"
+                                  - generic [ref=f3e5334]: .
+                                - text: "15"
+                            - generic [ref=f3e5335]: "M.R.P: ₹1,199"
+                            - generic [ref=f3e5337]:
+                              - generic [ref=f3e5338]: ₹1,199
+                              - text: ₹1,199
+                          - text: (69% off)
+                        - generic [ref=f3e5342]:
+                          - generic [ref=f3e5343]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5344]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5347]:
+                        - generic [ref=f3e5348]: FREE delivery Fri, 27 Nov on ₹499 of items fulfilled by Amazon
+                        - generic [ref=f3e5350]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5362] [cursor=pointer]
+                - listitem [ref=f3e5363]:
+                  - generic [ref=f3e5368]:
+                    - link [aria-hidden] [ref=f3e5372] [cursor=pointer]:
+                      - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=sr_1_59?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                    - generic [ref=f3e5375]:
+                      - group "colours available" [ref=f3e5377]:
+                        - list [ref=f3e5378]:
+                          - generic [ref=f3e5379]:
+                            - listitem:
+                              - link "Black":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=cs_sr_dp_1?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5380] [cursor=pointer]
+                          - generic [ref=f3e5382]:
+                            - listitem:
+                              - link "Blue":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN3MQCJ/ref=cs_sr_dp_2?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5383] [cursor=pointer]
+                          - generic [ref=f3e5385]:
+                            - listitem:
+                              - link "Brown":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7Z14H/ref=cs_sr_dp_3?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5386] [cursor=pointer]
+                          - generic [ref=f3e5388]:
+                            - listitem:
+                              - link "CYellow":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN83CGN/ref=cs_sr_dp_4?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5389] [cursor=pointer]
+                          - generic [ref=f3e5391]:
+                            - listitem:
+                              - link "Navy":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHMW6TLB/ref=cs_sr_dp_5?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5392] [cursor=pointer]
+                          - generic [ref=f3e5394]:
+                            - listitem:
+                              - link "White":
+                                - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHNLJ82Y/ref=cs_sr_dp_6?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                                - generic [ref=f3e5395] [cursor=pointer]
+                        - link "+1 other color/pattern" [ref=f3e5398] [cursor=pointer]:
+                          - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=cs_sr_dp_n?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                          - text: "+1"
+                      - generic [ref=f3e5399]:
+                        - heading "Aahwan" [level=2] [ref=f3e5401]
+                        - link [ref=f3e5402] [cursor=pointer]:
+                          - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=sr_1_59?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                          - heading "Polka Dots Halter Long Dress Backless A Line Flared Vintage Party Club Dresses for Women's & Girl's" [level=2] [ref=f3e5403]
+                      - generic [ref=f3e5405]:
+                        - text: "3.6"
+                        - button "3.6 out of 5 stars, rating details" [ref=f3e5407] [cursor=pointer]:
+                          - generic [ref=f3e5409]: 3.6 out of 5 stars
+                        - link "113 ratings" [ref=f3e5411] [cursor=pointer]:
+                          - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=sr_1_59?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59#customerReviews
+                          - text: (113)
+                      - generic [ref=f3e5412]:
+                        - generic [ref=f3e5414]:
+                          - generic [ref=f3e5415]: Price, product page
+                          - 'link "₹599 M.R.P: ₹1,999 ₹1,999" [ref=f3e5416] [cursor=pointer]':
+                            - /url: /Aahwan-Backless-Vintage-Dresses-392-Black-XXL/dp/B0HHN7RV4Y/ref=sr_1_59?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-59
+                            - generic [ref=f3e5417]:
+                              - generic [ref=f3e5418]: ₹599
+                              - generic [aria-hidden] [ref=f3e5419]: ₹599
+                            - generic [ref=f3e5420]: "M.R.P: ₹1,999"
+                            - generic [ref=f3e5422]:
+                              - generic [ref=f3e5423]: ₹1,999
+                              - text: ₹1,999
+                          - text: (70% off)
+                        - generic [ref=f3e5427]:
+                          - generic [ref=f3e5428]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5429]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5432]:
+                        - generic [ref=f3e5433]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5435]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5447] [cursor=pointer]
+                - listitem [ref=f3e5448]:
+                  - generic [ref=f3e5453]:
+                    - link [aria-hidden] [ref=f3e5457] [cursor=pointer]:
+                      - /url: /Max-Womens-Polyester-Line-DTI3709_Ecru/dp/B0F8B4DRCQ/ref=sr_1_60?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-60
+                    - generic [ref=f3e5460]:
+                      - generic [ref=f3e5461]:
+                        - heading "Max" [level=2] [ref=f3e5463]
+                        - link [ref=f3e5464] [cursor=pointer]:
+                          - /url: /Max-Womens-Polyester-Line-DTI3709_Ecru/dp/B0F8B4DRCQ/ref=sr_1_60?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-60
+                          - heading "Women Dress" [level=2] [ref=f3e5465]
+                      - generic [ref=f3e5467]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=f3e5469] [cursor=pointer]:
+                          - generic [ref=f3e5471]: 4.1 out of 5 stars
+                        - link "21 ratings" [ref=f3e5473] [cursor=pointer]:
+                          - /url: /Max-Womens-Polyester-Line-DTI3709_Ecru/dp/B0F8B4DRCQ/ref=sr_1_60?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-60#customerReviews
+                          - text: (21)
+                      - generic [ref=f3e5474]:
+                        - link "Limited time deal" [ref=f3e5476] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5482]:
+                          - generic [ref=f3e5483]: Price, product page
+                          - 'link "₹1,119 M.R.P: ₹1,499 ₹1,499" [ref=f3e5484] [cursor=pointer]':
+                            - /url: /Max-Womens-Polyester-Line-DTI3709_Ecru/dp/B0F8B4DRCQ/ref=sr_1_60?crid=CSIVW4NLTG2W&dib=eyJ2IjoiMSJ9.59Su4UIjIXvvRgyQnaTA-yqJ4mX9Xf4kqpC04TJnyYOUei0mS5lC8n8_wBatwwHI40anON0DfUxpv_YRjCm9ImXjk3MPorCVSXqAzCUYvrt_r92w2GVaxcJRl-K6xZ98NnBarEbNnLSoARIdpjPS3xV9HhW3sHNACztlHQ_5Mvtc12gXt2k6tUqID3TbqBNeXe09cwkjo3RoE2PDMgRaaWV_-6slpAnQn1TnaC5QaaIZmFcDG4xGUmt-FDREF4v1tb3TSV0k1lnpigX0gZZIHWuCjBynjUdGv_3vEJc61YM._CZvObX_E5Z-8yBxt_iY8kKAuCm_sQBof8D70f3DEsY&dib_tag=se&keywords=dresses+for+women+western&qid=1795524076&sprefix=dress%2Caps%2C886&sr=8-60
+                            - generic [ref=f3e5485]:
+                              - generic [ref=f3e5486]: ₹1,119
+                              - generic [aria-hidden] [ref=f3e5487]: ₹1,119
+                            - generic [ref=f3e5488]: "M.R.P: ₹1,499"
+                            - generic [ref=f3e5490]:
+                              - generic [ref=f3e5491]: ₹1,499
+                              - text: ₹1,499
+                          - text: (25% off)
+                        - generic [ref=f3e5495]:
+                          - generic [ref=f3e5496]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5497]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5500]:
+                        - generic [ref=f3e5501]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5503]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5515] [cursor=pointer]
+          - generic [ref=f3e5519]:
+            - generic [ref=f3e5524]:
+              - heading "Today's deals" [level=2] [ref=f3e5526]
+              - button "View Sponsored information or leave ad feedback" [ref=f3e5529] [cursor=pointer]: Sponsored
+            - region "Today's deals" [ref=f3e5531]:
+              - list [ref=f3e5537]:
+                - listitem "1 of 5" [ref=f3e5538]:
+                  - generic [ref=f3e5545]:
+                    - link [aria-hidden] [ref=f3e5549] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM0MDc1MjU0MzI6OjA6Og&url=%2FShasmi-Womens-Brown-Square-Line%2Fdp%2FB0FMYKTBSK%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYKTBSK%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbIEbW6x1G0%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bIEbW6x1G0&sp_cr=ZAZ
+                    - generic [ref=f3e5552]:
+                      - group "colours available" [ref=f3e5554]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=f3e5556] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM0MDc1MjU0MzI6OjA6Og&url=%2FShasmi-Womens-Brown-Square-Line%2Fdp%2FB0FMYKTBSK%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYKTBSK%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbIEbW6x1G0%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bIEbW6x1G0&sp_cr=ZAZ
+                      - generic [ref=f3e5557]:
+                        - heading "Shasmi" [level=2] [ref=f3e5559]
+                        - link [ref=f3e5560] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM0MDc1MjU0MzI6OjA6Og&url=%2FShasmi-Womens-Brown-Square-Line%2Fdp%2FB0FMYKTBSK%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYKTBSK%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbIEbW6x1G0%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bIEbW6x1G0&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women’s Square Neck A-Line Dress – Long Sleeve, Tie Waist, Knitted Stretchable, Casual & Office Outfit, Solid Winter Midi Dress for Women (Dress 221)" [level=2] [ref=f3e5561]: Women’s Square Neck A-Line Dress – Long Sleeve, Tie Waist, Knitted Stretchable, Casual & Office Outfit, Solid Winter Midi Dress for Women (Dress 221)
+                      - generic [ref=f3e5563]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=f3e5565] [cursor=pointer]:
+                          - generic [ref=f3e5567]: 4.1 out of 5 stars
+                        - link "225 ratings" [ref=f3e5569] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM0MDc1MjU0MzI6OjA6Og&url=%2FShasmi-Womens-Brown-Square-Line%2Fdp%2FB0FMYKTBSK%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYKTBSK%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbIEbW6x1G0%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bIEbW6x1G0&sp_cr=ZAZ#customerReviews
+                          - text: (225)
+                      - generic [ref=f3e5570]:
+                        - link "Limited time deal" [ref=f3e5572] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5578]:
+                          - generic [ref=f3e5579]: Price, product page
+                          - 'link "₹699 M.R.P: ₹2,299 ₹2,299" [ref=f3e5580] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM0MDc1MjU0MzI6OjA6Og&url=%2FShasmi-Womens-Brown-Square-Line%2Fdp%2FB0FMYKTBSK%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYKTBSK%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-1-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbIEbW6x1G0%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bIEbW6x1G0&sp_cr=ZAZ
+                            - generic [ref=f3e5581]:
+                              - generic [ref=f3e5582]: ₹699
+                              - generic [aria-hidden] [ref=f3e5583]: ₹699
+                            - generic [ref=f3e5584]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e5586]:
+                              - generic [ref=f3e5587]: ₹2,299
+                              - text: ₹2,299
+                          - text: (70% off)
+                        - generic [ref=f3e5591]:
+                          - generic [ref=f3e5592]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5593]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5596]:
+                        - generic [ref=f3e5597]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5599]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5611] [cursor=pointer]
+                - listitem "2 of 5" [ref=f3e5612]:
+                  - generic [ref=f3e5619]:
+                    - link [aria-hidden] [ref=f3e5623] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM1NzYwMzU0MzI6OjE6Og&url=%2FShasmi-Skin-Applique-Collared-211%2Fdp%2FB0FMYLK3CS%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYLK3CS%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DFBI9rxAfFw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=FBI9rxAfFw&sp_cr=ZAZ
+                    - generic [ref=f3e5626]:
+                      - group "colours available" [ref=f3e5628]:
+                        - list
+                        - link "+10 other colors/patterns" [ref=f3e5630] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM1NzYwMzU0MzI6OjE6Og&url=%2FShasmi-Skin-Applique-Collared-211%2Fdp%2FB0FMYLK3CS%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYLK3CS%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DFBI9rxAfFw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=FBI9rxAfFw&sp_cr=ZAZ
+                      - generic [ref=f3e5631]:
+                        - heading "Shasmi" [level=2] [ref=f3e5633]
+                        - link [ref=f3e5634] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM1NzYwMzU0MzI6OjE6Og&url=%2FShasmi-Skin-Applique-Collared-211%2Fdp%2FB0FMYLK3CS%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYLK3CS%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DFBI9rxAfFw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=FBI9rxAfFw&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women’s Solid Color Applique Lace-Up Collared Short Sleeve, Side-Tie Waist Long Casual Maxi Women Dress Outfit Long Evening Midi Western Party Dress for Women (Dress 211)" [level=2] [ref=f3e5635]: Women’s Solid Color Applique Lace-Up Collared Short Sleeve, Side-Tie Waist Long Casual Maxi Women Dress Outfit Long Evening Midi Western Party Dress for Women (Dress 211)
+                      - generic [ref=f3e5637]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=f3e5639] [cursor=pointer]:
+                          - generic [ref=f3e5641]: 4.2 out of 5 stars
+                        - link "882 ratings" [ref=f3e5643] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM1NzYwMzU0MzI6OjE6Og&url=%2FShasmi-Skin-Applique-Collared-211%2Fdp%2FB0FMYLK3CS%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYLK3CS%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DFBI9rxAfFw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=FBI9rxAfFw&sp_cr=ZAZ#customerReviews
+                          - text: (882)
+                      - generic [ref=f3e5644]:
+                        - link "Limited time deal" [ref=f3e5646] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5652]:
+                          - generic [ref=f3e5653]: Price, product page
+                          - 'link "₹649 M.R.P: ₹2,299 ₹2,299" [ref=f3e5654] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA2NzM1NzYwMzU0MzI6OjE6Og&url=%2FShasmi-Skin-Applique-Collared-211%2Fdp%2FB0FMYLK3CS%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0FMYLK3CS%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-2-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DFBI9rxAfFw%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=FBI9rxAfFw&sp_cr=ZAZ
+                            - generic [ref=f3e5655]:
+                              - generic [ref=f3e5656]: ₹649
+                              - generic [aria-hidden] [ref=f3e5657]: ₹649
+                            - generic [ref=f3e5658]: "M.R.P: ₹2,299"
+                            - generic [ref=f3e5660]:
+                              - generic [ref=f3e5661]: ₹2,299
+                              - text: ₹2,299
+                          - text: (72% off)
+                        - generic [ref=f3e5665]:
+                          - generic [ref=f3e5666]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5667]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5670]:
+                        - generic [ref=f3e5671]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5673]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5685] [cursor=pointer]
+                - listitem "3 of 5" [ref=f3e5686]:
+                  - generic [ref=f3e5693]:
+                    - link [aria-hidden] [ref=f3e5697] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDExNjUyNDAxMzcxMzI6OjI6Og&url=%2FMULVARI-Brown-Flared-Womens-399-Brown-M%2Fdp%2FB0H5KGNXJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0H5KGNXJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DsIrB0mxZpE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=sIrB0mxZpE&sp_cr=ZAZ
+                    - generic [ref=f3e5700]:
+                      - group "colours available" [ref=f3e5702]:
+                        - list
+                        - link "+4 other colors/patterns" [ref=f3e5704] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDExNjUyNDAxMzcxMzI6OjI6Og&url=%2FMULVARI-Brown-Flared-Womens-399-Brown-M%2Fdp%2FB0H5KGNXJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0H5KGNXJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DsIrB0mxZpE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=sIrB0mxZpE&sp_cr=ZAZ
+                      - link [ref=f3e5706] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDExNjUyNDAxMzcxMzI6OjI6Og&url=%2FMULVARI-Brown-Flared-Womens-399-Brown-M%2Fdp%2FB0H5KGNXJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0H5KGNXJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DsIrB0mxZpE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=sIrB0mxZpE&sp_cr=ZAZ
+                        - heading "Sponsored Ad - Solid Fit and Flared Round Neck Midi Dress for Women's & Girl's" [level=2] [ref=f3e5707]: Solid Fit and Flared Round Neck Midi Dress for Women's & Girl's
+                      - generic [ref=f3e5708]:
+                        - generic [ref=f3e5709]:
+                          - text: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=f3e5711] [cursor=pointer]:
+                            - generic [ref=f3e5713]: 4.3 out of 5 stars
+                          - link "85 ratings" [ref=f3e5715] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDExNjUyNDAxMzcxMzI6OjI6Og&url=%2FMULVARI-Brown-Flared-Womens-399-Brown-M%2Fdp%2FB0H5KGNXJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0H5KGNXJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DsIrB0mxZpE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=sIrB0mxZpE&sp_cr=ZAZ#customerReviews
+                            - text: (85)
+                        - generic [ref=f3e5716]: 100+ bought in past month
+                      - generic [ref=f3e5717]:
+                        - link "Limited time deal" [ref=f3e5719] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5725]:
+                          - generic [ref=f3e5726]: Price, product page
+                          - 'link "₹578 M.R.P: ₹1,299 ₹1,299" [ref=f3e5727] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDExNjUyNDAxMzcxMzI6OjI6Og&url=%2FMULVARI-Brown-Flared-Womens-399-Brown-M%2Fdp%2FB0H5KGNXJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0H5KGNXJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-3-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DsIrB0mxZpE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=sIrB0mxZpE&sp_cr=ZAZ
+                            - generic [ref=f3e5728]:
+                              - generic [ref=f3e5729]: ₹578
+                              - generic [aria-hidden] [ref=f3e5730]: ₹578
+                            - generic [ref=f3e5731]: "M.R.P: ₹1,299"
+                            - generic [ref=f3e5733]:
+                              - generic [ref=f3e5734]: ₹1,299
+                              - text: ₹1,299
+                          - text: (56% off)
+                        - generic [ref=f3e5738]:
+                          - generic [ref=f3e5739]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5740]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5741]: FREE delivery Mon, 30 Nov
+                      - button "Add to cart" [ref=f3e5756] [cursor=pointer]
+                - listitem "4 of 5" [ref=f3e5757]:
+                  - generic [ref=f3e5764]:
+                    - link [aria-hidden] [ref=f3e5768] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDEzNDIzOTc0Nzc5MzI6OjM6Og&url=%2FPURVAJA-Womens-Flared-Sleeveless-PU-219-01-L%2Fdp%2FB0HJ8N5ZJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0HJ8N5ZJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DvaOPnrvDda%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=vaOPnrvDda&sp_cr=ZAZ
+                    - generic [ref=f3e5771]:
+                      - group "colours available" [ref=f3e5773]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e5775] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDEzNDIzOTc0Nzc5MzI6OjM6Og&url=%2FPURVAJA-Womens-Flared-Sleeveless-PU-219-01-L%2Fdp%2FB0HJ8N5ZJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0HJ8N5ZJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DvaOPnrvDda%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=vaOPnrvDda&sp_cr=ZAZ
+                      - generic [ref=f3e5776]:
+                        - heading "PURVAJA" [level=2] [ref=f3e5778]
+                        - link [ref=f3e5779] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDEzNDIzOTc0Nzc5MzI6OjM6Og&url=%2FPURVAJA-Womens-Flared-Sleeveless-PU-219-01-L%2Fdp%2FB0HJ8N5ZJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0HJ8N5ZJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DvaOPnrvDda%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=vaOPnrvDda&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Fit & Flared Midi Length Sleeveless Square Neck Solid Dress" [level=2] [ref=f3e5780]: Women's Fit & Flared Midi Length Sleeveless Square Neck Solid Dress
+                      - generic [ref=f3e5782]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=f3e5784] [cursor=pointer]:
+                          - generic [ref=f3e5786]: 4.0 out of 5 stars
+                        - link "2 ratings" [ref=f3e5788] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDEzNDIzOTc0Nzc5MzI6OjM6Og&url=%2FPURVAJA-Womens-Flared-Sleeveless-PU-219-01-L%2Fdp%2FB0HJ8N5ZJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0HJ8N5ZJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DvaOPnrvDda%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=vaOPnrvDda&sp_cr=ZAZ#customerReviews
+                          - text: (2)
+                      - generic [ref=f3e5789]:
+                        - link "Limited time deal" [ref=f3e5791] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5797]:
+                          - generic [ref=f3e5798]: Price, product page
+                          - 'link "₹549 M.R.P: ₹3,399 ₹3,399" [ref=f3e5799] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDEzNDIzOTc0Nzc5MzI6OjM6Og&url=%2FPURVAJA-Womens-Flared-Sleeveless-PU-219-01-L%2Fdp%2FB0HJ8N5ZJ3%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0HJ8N5ZJ3%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-4-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DvaOPnrvDda%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=vaOPnrvDda&sp_cr=ZAZ
+                            - generic [ref=f3e5800]:
+                              - generic [ref=f3e5801]: ₹549
+                              - generic [aria-hidden] [ref=f3e5802]: ₹549
+                            - generic [ref=f3e5803]: "M.R.P: ₹3,399"
+                            - generic [ref=f3e5805]:
+                              - generic [ref=f3e5806]: ₹3,399
+                              - text: ₹3,399
+                          - text: (84% off)
+                        - generic [ref=f3e5810]:
+                          - generic [ref=f3e5811]: Up to 5% back with Amazon Pay ICICI card
+                          - generic [aria-hidden] [ref=f3e5812]: Up to 5% back with Amazon Pay I...
+                      - generic [ref=f3e5813]: FREE delivery Sat, 28 Nov
+                      - button "Add to cart" [ref=f3e5828] [cursor=pointer]
+                - listitem "5 of 5" [ref=f3e5829]:
+                  - generic [ref=f3e5836]:
+                    - link [aria-hidden] [ref=f3e5840] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA0NzQ3NTExMDgwMzI6OjQ6Og&url=%2FSymbol-Premium-Womens-Dinner-SBP-SS25-WDR-119_Peach_L%2Fdp%2FB0DNM4V4QL%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DNM4V4QL%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbFcOoVbi4T%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bFcOoVbi4T&sp_cr=ZAZ
+                    - generic [ref=f3e5843]:
+                      - group "colours available" [ref=f3e5845]:
+                        - list
+                        - link "+3 other colors/patterns" [ref=f3e5847] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA0NzQ3NTExMDgwMzI6OjQ6Og&url=%2FSymbol-Premium-Womens-Dinner-SBP-SS25-WDR-119_Peach_L%2Fdp%2FB0DNM4V4QL%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DNM4V4QL%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbFcOoVbi4T%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bFcOoVbi4T&sp_cr=ZAZ
+                      - generic [ref=f3e5848]:
+                        - heading "Symbol Premium" [level=2] [ref=f3e5850]
+                        - link [ref=f3e5851] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA0NzQ3NTExMDgwMzI6OjQ6Og&url=%2FSymbol-Premium-Womens-Dinner-SBP-SS25-WDR-119_Peach_L%2Fdp%2FB0DNM4V4QL%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DNM4V4QL%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbFcOoVbi4T%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bFcOoVbi4T&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Women's Sheath Dress (Knee Length | Desk-to-Dinner) (Available in Plus Sizes)" [level=2] [ref=f3e5852]: Women's Sheath Dress (Knee Length | Desk-to-Dinner) (Available in Plus Sizes)
+                      - generic [ref=f3e5854]:
+                        - text: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=f3e5856] [cursor=pointer]:
+                          - generic [ref=f3e5858]: 4.1 out of 5 stars
+                        - link "130 ratings" [ref=f3e5860] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA0NzQ3NTExMDgwMzI6OjQ6Og&url=%2FSymbol-Premium-Womens-Dinner-SBP-SS25-WDR-119_Peach_L%2Fdp%2FB0DNM4V4QL%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DNM4V4QL%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbFcOoVbi4T%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bFcOoVbi4T&sp_cr=ZAZ#customerReviews
+                          - text: (130)
+                      - generic [ref=f3e5861]:
+                        - link "Limited time deal" [ref=f3e5863] [cursor=pointer]:
+                          - /url: /deals
+                        - generic [ref=f3e5869]:
+                          - generic [ref=f3e5870]: Price, product page
+                          - 'link "₹1,499 M.R.P: ₹2,999 ₹2,999" [ref=f3e5871] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MToxMTc0NTM3MTg0NDEzMDM5OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX3RoZW1hdGljX2J0ZjozMDA0NzQ3NTExMDgwMzI6OjQ6Og&url=%2FSymbol-Premium-Womens-Dinner-SBP-SS25-WDR-119_Peach_L%2Fdp%2FB0DNM4V4QL%2Fref%3Dsxbs_pa_sp_search_thematic_btf_sspa%3Fcontent-id%3Damzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%253Aamzn1.sym.b8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26crid%3DCSIVW4NLTG2W%26cv_ct_cx%3Ddresses%2Bfor%2Bwomen%2Bwestern%26keywords%3Ddresses%2Bfor%2Bwomen%2Bwestern%26pd_rd_i%3DB0DNM4V4QL%26pd_rd_r%3Dab7a7c27-03a0-4315-9fa3-aee9556379ba%26pd_rd_w%3DwQvGL%26pd_rd_wg%3DWApQx%26pf_rd_p%3Db8d4d3ce-77f7-41ef-84d7-7bf5178ae167%26pf_rd_r%3D9ZQ0K49ATB508R4FESYW%26qid%3D1795524076%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Ddress%252Caps%252C886%26sr%3D1-5-2907eac4-8056-42c7-8014-fdf7bd4c5395-spons%26aref%3DbFcOoVbi4T%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWNfYnRm%26psc%3D1&aref=bFcOoVbi4T&sp_cr=ZAZ
+                            - generic [ref=f3e5872]:
+                              - generic [ref=f3e5873]: ₹1,499
+                              - generic [aria-hidden] [ref=f3e5874]: ₹1,499
+                            - generic [ref=f3e5875]: "M.R.P: ₹2,999"
+                            - generic [ref=f3e5877]:
+                              - generic [ref=f3e5878]: ₹2,999
+                              - text: ₹2,999
+                          - text: (50% off)
+                      - generic [ref=f3e5881]:
+                        - generic [ref=f3e5882]: FREE delivery Fri, 27 Nov
+                        - generic [ref=f3e5884]: Or fastest delivery Tomorrow, 25 Nov
+                      - button "Add to cart" [ref=f3e5896] [cursor=pointer]
+          - generic [ref=f3e5902]:
+            - generic "Related searches in dresses for women western" [ref=f3e5903]:
+              - heading "Related searches" [level=2] [ref=f3e5906]
+            - list [ref=f3e5908]:
+              - generic [ref=f3e5909]:
+                - listitem [ref=f3e5910]:
+                  - link "dresses for women western wear" [ref=f3e5912] [cursor=pointer]:
+                    - /url: /s?k=dresses+for+women+western+wear&ref=rsl_sug_0_0&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+                - listitem [ref=f3e5918]:
+                  - link "black dresses for women western" [ref=f3e5920] [cursor=pointer]:
+                    - /url: /s?k=black+dresses+for+women+western&ref=rsl_sug_0_3&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+              - generic [ref=f3e5926]:
+                - listitem [ref=f3e5927]:
+                  - link "dresses for women" [ref=f3e5929] [cursor=pointer]:
+                    - /url: /s?k=dresses+for+women&ref=rsl_sug_0_1&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+                - listitem [ref=f3e5935]:
+                  - link "dresses for women party wear" [ref=f3e5937] [cursor=pointer]:
+                    - /url: /s?k=dresses+for+women+party+wear&ref=rsl_sug_0_4&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+              - generic [ref=f3e5943]:
+                - listitem [ref=f3e5944]:
+                  - link "short dresses for women western" [ref=f3e5946] [cursor=pointer]:
+                    - /url: /s?k=short+dresses+for+women+western&ref=rsl_sug_0_2&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+                - listitem [ref=f3e5952]:
+                  - link "dresses for women traditional wear" [ref=f3e5954] [cursor=pointer]:
+                    - /url: /s?k=dresses+for+women+traditional+wear&ref=rsl_sug_0_5&pd_rd_w=RvIT4&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=WApQx&pd_rd_r=ab7a7c27-03a0-4315-9fa3-aee9556379ba&qid=1795524076
+          - navigation "pagination" [ref=f3e5962]:
+            - list [ref=f3e5964]:
+              - listitem [ref=f3e5965]:
+                - button "Previous" [disabled] [ref=f3e5967]
+              - listitem [ref=f3e5970]:
+                - button "Page 1" [ref=f3e5972]: "1"
+              - listitem [ref=f3e5973]:
+                - button "Go to page 2" [ref=f3e5975] [cursor=pointer]: "2"
+              - listitem [ref=f3e5976]:
+                - button "Go to page 3" [ref=f3e5978] [cursor=pointer]: "3"
+              - button [disabled] [ref=f3e5979]:
+                - img [aria-hidden] [ref=f3e5980]: ...
+              - button "7" [disabled] [ref=f3e5982]
+              - listitem [ref=f3e5983]:
+                - button "Go to next page, page 2" [ref=f3e5985] [cursor=pointer]: Next
+          - generic [ref=f3e5991]:
+            - separator [aria-hidden] [ref=f3e5992]
+            - generic [ref=f3e5993]:
+              - heading "Brands related to your search" [ref=f3e5994]
+              - button "Leave feedback on Sponsored ad" [ref=f3e5999] [cursor=pointer]: Sponsored
+              - generic [ref=f3e6003]:
+                - generic [ref=f3e6005]:
+                  - generic:
+                    - generic:
+                      - link [aria-hidden]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                      - link [ref=f3e6006] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                        - img "Boldfit" [ref=f3e6007]
+                      - generic [ref=f3e6009]:
+                        - generic [ref=f3e6010]:
+                          - link [aria-hidden] [ref=f3e6011] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link [ref=f3e6012] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - img "Boldfit" [ref=f3e6014]
+                        - generic [ref=f3e6015]:
+                          - link [aria-hidden] [ref=f3e6016] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link "Women's High Waist Under Skirt Shorts" [ref=f3e6017] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM-O0lAUxjMzUUfUSFiMCasJiSwmXij9Q-mYxtzbltKhFIaC0dk0l_ZSqtCWey8wMwv2xr1PYGJifAxfwcQncOfSvWH8k-i3-pLvfDnn_Arh4fe3777eLj2AYmN0NhyPPblrP6_sNU6OpiRNLgOfqOvZWSdJ0qtQti5fnh5JceQqvLecR14fIri66naWr86H90S5WZObNbFVEy72fTQ5hNaoYw0dv_SocCci7DXP8tL9sTe0jL7tOReWWX6zVzjcJcGET0t38QJfZ2ktScuPZwwDSsJssSBphHmSpYARuk5CAhjBNJyBCZ9WbpE0cLwTcbGa8wRMKE4jEFKCebIm4PdGEGIaMZDjJOWEgjBLOUm5WOwhI5AGvhuYlt8d9QeVVmFPKH7-9uXHp_dmufinvTtEytm88lASBKGhyEpLkLSm1BQPHG94emAMjJN-6amJoJG3HaDCLVr-Ugy36HzlXTMZ_qstirfofIvgjYnLRSO2Lu2zdQgT01ohWRc_7hc-7M84z9lpvb7ZbGp_ydQZzyhh9RzHpK42TFNA0ABt1YBA1loIaKrZBhJSjJYsiWoLtp_dFAJKprqPAigogirKiqS49kXHHfXGGtQAFCRFU5qqZMP2uOuKHdh3_GoeBTQK8vksojqvzhgOQhokkS5U53mAWZIyHQnGQHJf9Gz5yY3t9dzOcBcvV4Re6REljBF2PM3o8SZbkPR4QxgnNN2NsHnG9f8pV1mUBzgKYpqtcn1HvClILU1QxIYkVxMd56yKd78gJ-taTsNL7J-ZSOCf&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F71DD0BAC-F7CA-498B-97DF-3B5C843278AF%3Fstore_ref%3DSB_A050724535LGZHLTMU9A9-A03595673GAFUKL2HAOIS%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0CP3LXMG4%2CB0CP3MMLHR%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300060389052134%26i%3Daps%26aref%3DBIoKEI1NiG&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - generic [ref=f3e6019]:
+                              - generic [ref=f3e6020]: Women's High Waist Under Skirt Shorts
+                              - generic [aria-hidden] [ref=f3e6021]: Women's High Waist Under Skirt Shorts
+                - generic [ref=f3e6023]:
+                  - generic:
+                    - generic:
+                      - link [aria-hidden]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                      - link [ref=f3e6024] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                        - img "9shines Label" [ref=f3e6025]
+                      - generic [ref=f3e6027]:
+                        - generic [ref=f3e6028]:
+                          - link [aria-hidden] [ref=f3e6029] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link [ref=f3e6030] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - img "9shines Label" [ref=f3e6032]
+                        - generic [ref=f3e6033]:
+                          - link [aria-hidden] [ref=f3e6034] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link "Think nighties, Buy 9shines" [ref=f3e6035] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUEtv00AYVFsBJYCIcihSTlUkcqjYZL1eO0mRhWzHebV1Ujtp2lysjb1JLBLb3d3EaQ85IiHunLhzR_BfOHOG_4BSHhLMaaRvRvPNZPz9H-_ef72fe6Ijqd9xBgMbnzQvCjvS0cGERuHac2llNeu0wjC68bG1vjo-6LuItv0hldpSM067PdWlw2XqPEJYLWG1hKolONp1jfG-bvVbltN2c88yDwLKX4s4yT0e2I5ldpt2e2TV8293MvvbizcWk9xDsiC3cVQKo_zzGSeAUT9eLGgUEBHGEeCUrUKfAk4J82dgLCaFezTy2vYRWiznIgRjRqIA-IwSEa4o-J0IfMICDhISRoIy4MeRoJFA2TPD9OSee-rVLfek3-0VqpkdKfv947cPbz7X89k_7u0jcsLnhacyhFCFqKJIiqrIKtpr287xntkzj7q5l3VDN5NGG1T0jXH9C1N9Y5wv7VuO9X-xMaYb43xj6Hdkms-aU2vd7Kx8PaxbSwNr6Mtu5tPuTIiEH5fLaZqW_i5T5iJmlJcTMqVl3cINU5INADGyAIZyDdSg3AAqUlVcl2RLwcqrO4PH6ERzDU-HSlVCNUU-g_bF8NQcnLe6VaBDDGUJqfIQthzlatQzOxdOMQk8FnjJfBYwTRRnnHg-88JAg8V54hEeRlwzYGN4We-5svPCgKYzQrjq1Lb08vTM7NfwVnm9pOxGCxjlnPLDScwO03hBo8OUckFZtJXweSy0_wcv8iDxSOBNWbxMNBlCCUsIVSCCSMbFUCMJL5Jtrb5Y84EQSFn9BEdT41k&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAE4FC13B-042E-4039-903F-62664D13E545%3Fstore_ref%3DSB_A05812953M0NVWLCUQHO8-A04031263W0HR5YZPCJVR%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0FWXDPS3R%2CB0CRZ248R9%2CB0CXLMCT94%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300141227020234%26i%3Daps%26aref%3DTtxsUtt25v&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - generic [ref=f3e6037]:
+                              - generic [ref=f3e6038]: Think nighties, Buy 9shines
+                              - generic [aria-hidden] [ref=f3e6039]: Think nighties, Buy 9shines
+                - generic [ref=f3e6041]:
+                  - generic:
+                    - generic:
+                      - link [aria-hidden]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                      - link [ref=f3e6042] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                        - img "SYMBOL PREMIUM" [ref=f3e6043]
+                      - generic [ref=f3e6045]:
+                        - generic [ref=f3e6046]:
+                          - link [aria-hidden] [ref=f3e6047] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link [ref=f3e6048] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - img "SYMBOL PREMIUM" [ref=f3e6050]
+                        - generic [ref=f3e6051]:
+                          - link [aria-hidden] [ref=f3e6052] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                          - link "High Quality Desk-to-dinner Dresses" [ref=f3e6053] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkEtv00AUhdVWQAkgoiyKlFUViSwqTTIZT2ynyEIe22mSJm6epWRjTexJYjWx3ZnJq4vsEXs2ldgj8R_YsGfLn-A_oJSHBGd1dc89ukdfyj_88f7D94eZZyYq9RvdwcDF52eXub3SydGYReHa6zFtOW3UwjDa-NhZvz096tGkr-Hrm9LVBg7Xoj1GfSo73ScIqwWsFpBegMP9Hhkdmk6_5nTrvcyL1KOAiWsZJ5mnA7frWBdnbn3o2Nl3e6nDneON5DjzmM7pbRwVwij7cioo4MyP53MWBVSGcQQE48vQZ0Awyv0pGMlx7gGLvLp7guaLmQzBiNMoAD5nVIZLBn5_BD7lgQAJDSPJOPDjSLJIonSLWJ7S7jU92-md9y_aOT21h9Jfv335fPfJzqb_pHdFlETMcs8VCCFS9QqESFcUFR3U3e7pgdW2Ti4yr2xiWkm1DjRzS25-aWJuSWfh3gps_qstmWxJZ0vM-2GSTVsTZ33WWPpmaDsLgg30cT91tz-VMhGnxeJqtSr8JVMUMuZMFBM6YUVLdaqWpmsAYQIBLmEbVFC1AhRs2U6VoKquVF_fBzzOxkaPeCYsq6qGlZJGBn1kKuRNS3WBCTFSURl3L2Gl0RyqtWHdzSeBxwMvmU0Dbsj8VFDP514YGDA_SzwqwkgYBNpuq9yqdpq73c2C8Y0RcCYEE8fjmB-v4jmLjldMSMaj3YmYxdL4n2xeBIlHA2_C40Vi7CjrGJcQLGuKgvOhQRORp7v-8Hy9mTdrl8n6J6tG3YI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6EFC787-24B0-414D-92F9-34CDEFB2F83F%3Fstore_ref%3DSB_A056674317BUT2A3BWM6N-A0426254RV09JLZ6HZIN%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DNM5MFQL%26lp_query%3Ddresses%20for%20women%20western%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300084412057334%26i%3Daps%26aref%3D0KxymLHVpx&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=BvIyU&content-id=amzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892%3Aamzn1.sym.e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_p=e3b1209d-74b7-4fc9-bd01-2d594919a892&pf_rd_r=9ZQ0K49ATB508R4FESYW&pd_rd_wg=eRbXL&pd_rd_r=e122f583-19c9-4efb-b31b-1ab2252ff759
+                            - generic [ref=f3e6055]:
+                              - generic [ref=f3e6056]: High Quality Desk-to-dinner Dresses
+                              - generic [aria-hidden] [ref=f3e6057]: High Quality Desk-to-dinner Dresses
+          - generic [ref=f3e6063]:
+            - heading "Need help?" [level=2] [ref=f3e6066]
+            - generic [ref=f3e6067]:
+              - link "Visit the help section" [ref=f3e6068] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - text: or
+              - link "contact us" [ref=f3e6069] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=f3e6072]:
+            - iframe [ref=f3e6073]:
+              - generic [ref=f4e4]:
+                - link "SS CRAFT HOUSE Women's Cotton Chikankari Long Anarkali Kurti with Dupatta (White-L)" [ref=f4e7] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/RF0eZbRkrBMu_Hb3EZCt1L4AAAGiDZMmaAoAAAH_AUFvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDmoHcD/clv1c_ek8OM3GX57OOBXc7_aNgPV-pdkAP2r_MNRfKesq18Zv3u7VQKDFAYyqExEJgwMHxvVxrp48mWOVTK3k6H9zzHalOW9Af6hqcbJIzlHK9txbOEZUPUsG7-U9kj2T_jV_6HNfUgjTe65c0Q2D7I3SsN2X3ahMvWHlYIXU5430ZATeul6bRrnZnBJuFuw9Q5DaZhOSL5kvT9BCPm6eppQe0yUML0Y8eJh7i29VMrhq9lsyvdGi0xtO_Iy80Yuel4RxZYDhIqMbtofr1929AIyHrlY-vHVuRqZCWo8OBFC-VVkUVRTvnKJhnWyxwZpNagpdY_OgCmAV0LjNCrIegvAUIfbA8P0i0wqxGBEWE7_-COfTeh6KGQkcqQmtdrRJrAcxzSxeXv-rN0y2GULPGgTW3pOOr2xzKFNnk4G0YOpSOWu2xc4_4Bxxfgh6Q-ka-CKojUfPqJ357NQ/https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo1Njk4MDY1NTg4MDk3NTg3OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAxMzcwODk3NDYwMjMyOjo6Og&url=%2Fdp%2FB0HD84FQW9%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26aref%3D1iSVJsu2U4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA&aref=1iSVJsu2U4&sp_cr=ZAZ
+                - generic [ref=f4e8]:
+                  - img "SS CRAFT HOUSE Women's Cotton Chikankari Long Anarkali Kurti with Dupatta (White-L)" [ref=f4e10]
+                  - generic [ref=f4e11]:
+                    - generic [ref=f4e12]: SS CRAFT HOUSE Women's Cotton Chikankari Long Anarkali Kurti with Dupatta (White-L)
+                    - generic [ref=f4e13]: ₹1,499.00
+                  - link "Shop now" [ref=f4e16] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RF0eZbRkrBMu_Hb3EZCt1L4AAAGiDZMmaAoAAAH_AUFvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICDmoHcD/clv1c_ek8OM3GX57OOBXc7_aNgPV-pdkAP2r_MNRfKesq18Zv3u7VQKDFAYyqExEJgwMHxvVxrp48mWOVTK3k6H9zzHalOW9Af6hqcbJIzlHK9txbOEZUPUsG7-U9kj2T_jV_6HNfUgjTe65c0Q2D7I3SsN2X3ahMvWHlYIXU5430ZATeul6bRrnZnBJuFuw9Q5DaZhOSL5kvT9BCPm6eppQe0yUML0Y8eJh7i29VMrhq9lsyvdGi0xtO_Iy80Yuel4RxZYDhIqMbtofr1929AIyHrlY-vHVuRqZCWo8OBFC-VVkUVRTvnKJhnWyxwZpNagpdY_OgCmAV0LjNCrIegvAUIfbA8P0i0wqxGBEWE7_-COfTeh6KGQkcqQmtdrRJrAcxzSxeXv-rN0y2GULPGgTW3pOOr2xzKFNnk4G0YOpSOWu2xc4_4Bxxfgh6Q-ka-CKojUfPqJ357NQ/https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo1Njk4MDY1NTg4MDk3NTg3OjE3OTU1MjQwNzY6c3Bfc2VhcmNoX2Zvb3Rlcl9zaGFyZWQ6MzAxMzcwODk3NDYwMjMyOjo6Og&url=%2Fdp%2FB0HD84FQW9%2Fref%3Dsspa_dk_bot_sx_aax_0%3Fpsc%3D1%26aref%3D1iSVJsu2U4%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfZm9vdGVyX3NoYXJlZA&aref=1iSVJsu2U4&sp_cr=ZAZ
+            - button "Leave feedback on Sponsored advertisement" [ref=f3e6075] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f3e6076]: Sponsored
+        - link "Go back to filtering menu" [ref=f3e6078] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=f3e6079]:
+        - generic [ref=f3e6080]:
+          - link "Skip to main search results" [ref=f3e6081] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=f3e6083]:
+            - generic [ref=f3e6087]:
+              - group [ref=f3e6088]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f3e6089]
+                - list [ref=f3e6090]:
+                  - listitem [ref=f3e6091]:
+                    - link "Casual" [ref=f3e6093] [cursor=pointer]:
+                      - /url: /s?k=casual+dress+for+woman&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f3e6094]:
+                    - link "Party Wear" [ref=f3e6096] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+party+wear&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f3e6097]:
+                    - link "Long" [ref=f3e6099] [cursor=pointer]:
+                      - /url: /s?k=long+dresses+for+women+western&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f3e6100]:
+                    - link "Office Wear" [ref=f3e6102] [cursor=pointer]:
+                      - /url: /s?k=office+wear+dress+for+women&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=f3e6103]:
+                    - button "See more" [ref=f3e6106] [cursor=pointer]
+              - separator [aria-hidden] [ref=f3e6108]
+              - group [ref=f3e6109]:
+                - heading "Eligible for Free Delivery" [level=2] [ref=f3e6110]
+                - list "Eligible for Free Delivery" [ref=f3e6111]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6112]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f3e6114] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=205563694031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3ACQDVWCFstqGHd8%2F85%2Fc9FHMVSaUfXfFsq6ODYGC5Vng
+                      - checkbox [aria-hidden] [ref=f3e6117]
+                      - text: Free Shipping
+                      - generic [ref=f3e6119]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f3e6120]:
+                - heading "Gender" [level=2] [ref=f3e6121]
+                - list "Gender" [ref=f3e6122]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6123]:
+                    - link "Apply the filter Women to narrow results" [ref=f3e6125] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015233022111%3A207199034031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=207199033031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015233022111_1&ds=v1%3AwzIzILDckAEQFVCqofA7JAOd8llUHucdfenIPKq5Z6M
+                      - checkbox [aria-hidden] [ref=f3e6128]
+                      - text: Women
+                  - listitem "Popular Shopping Ideas" [ref=f3e6130]:
+                    - link "Apply the filter Unisex to narrow results" [ref=f3e6132] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015233022111%3A207199039031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=207199033031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015233022111_2&ds=v1%3A1Lk%2FBTsv57O24MB%2Fa1dd1lPM2Y5rVqKLp5dvvXfIcHU
+                      - checkbox [aria-hidden] [ref=f3e6135]
+                      - text: Unisex
+              - group [ref=f3e6137]:
+                - heading "Customer Reviews" [level=2] [ref=f3e6138]
+                - list "Customer Reviews" [ref=f3e6139]:
+                  - listitem [ref=f3e6140]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f3e6143] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_72%3A1318476031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318475031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_72_1&ds=v1%3A9Ub%2FDyRGh85VyrbSMFDLk74OgIsQfyHY26FAiYLey0I
+                      - generic [ref=f3e6144]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f3e6146]:
+                - heading "Brands" [level=2] [ref=f3e6147]
+                - list "Brands" [ref=f3e6148]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6149]:
+                    - link "Apply the filter VERO MODA to narrow results" [ref=f3e6151] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A359167&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_1&ds=v1%3AAdDCoIt1T6KkeWOF2AB07TBZWG4aWXIywo206Whor0g
+                      - checkbox [aria-hidden] [ref=f3e6154]
+                      - text: VERO MODA
+                  - listitem "Popular Shopping Ideas" [ref=f3e6156]:
+                    - link "Apply the filter BIBA to narrow results" [ref=f3e6158] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A625756&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_2&ds=v1%3AKqJTHZdPdBhEuLsvhHDyTB0JMmEnvzbHQAIqGnE05dI
+                      - checkbox [aria-hidden] [ref=f3e6161]
+                      - text: BIBA
+                  - listitem "Popular Shopping Ideas" [ref=f3e6163]:
+                    - link "Apply the filter Fabindia to narrow results" [ref=f3e6165] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A1478396&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_3&ds=v1%3AzgISLUATDrGylSLBowbvHns9G7y6NxvOdRGdNi5%2FEls
+                      - checkbox [aria-hidden] [ref=f3e6168]
+                      - text: Fabindia
+                  - listitem "Popular Shopping Ideas" [ref=f3e6170]:
+                    - link "Apply the filter Allen Solly to narrow results" [ref=f3e6172] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A398346&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_4&ds=v1%3Al99cGeEdUNFRJmFfEcRIw%2FBuILdz6ENW6hB6CQjrWXY
+                      - checkbox [aria-hidden] [ref=f3e6175]
+                      - text: Allen Solly
+                  - listitem "Popular Shopping Ideas" [ref=f3e6177]:
+                    - link "Apply the filter W for Woman to narrow results" [ref=f3e6179] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A485147&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_5&ds=v1%3AAQkwg1FXpxzzhMRY4PvAr2OrotEX%2FzxKKiYLTr0GzX0
+                      - checkbox [aria-hidden] [ref=f3e6182]
+                      - text: W for Woman
+                  - listitem "Popular Shopping Ideas" [ref=f3e6184]:
+                    - link "Apply the filter FOREVER 21 to narrow results" [ref=f3e6186] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A560565&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_6&ds=v1%3Arc8aEstYzMyOLGH2bvVWSk7s8lBQKn36C754I7AIu0o
+                      - checkbox [aria-hidden] [ref=f3e6189]
+                      - text: FOREVER 21
+                  - listitem "Popular Shopping Ideas" [ref=f3e6191]:
+                    - link "Apply the filter Janasya to narrow results" [ref=f3e6193] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_123%3A44424&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=91049095031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_123_7&ds=v1%3A3f9fh18J2M1yVTvJGXZvxSh5E4A3WrdzCkJVrCzXtdQ
+                      - checkbox [aria-hidden] [ref=f3e6196]
+                      - text: Janasya
+                  - listitem [ref=f3e6198]:
+                    - button "See more, Brands" [ref=f3e6201] [cursor=pointer]: See more
+              - group [ref=f3e6203]:
+                - heading "Amazon Fashion" [level=2] [ref=f3e6204]
+                - list "Amazon Fashion" [ref=f3e6205]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6206]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=f3e6208] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1004227705091%3A11301357031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=11301356031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1004227705091_1&ds=v1%3Ad6%2FbQr%2BSxhFs5nKK8zuyWyDZD5Ckq1Kdt5Fq1yoc2wY
+                      - checkbox [aria-hidden] [ref=f3e6211]
+                      - text: Top Brands
+                  - listitem "Popular Shopping Ideas" [ref=f3e6213]:
+                    - link "Apply the filter Made for Amazon to narrow results" [ref=f3e6215] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1004227705091%3A14852585031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=11301356031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1004227705091_2&ds=v1%3AH4CvZne8amq4Q8%2BLVBidXRswtopS15Q2dEI8KxIl95w
+                      - checkbox [aria-hidden] [ref=f3e6218]
+                      - text: Made for Amazon
+                  - listitem "Popular Shopping Ideas" [ref=f3e6220]:
+                    - link "Apply the filter Premium Brands to narrow results" [ref=f3e6222] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1004227705091%3A27064186031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=11301356031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1004227705091_3&ds=v1%3ALOnvDge6aS5NRF1n4LIWpbwnvl%2FNBcvWhOr7tXHZKWg
+                      - checkbox [aria-hidden] [ref=f3e6225]
+                      - text: Premium Brands
+              - group [ref=f3e6227]:
+                - heading "Discount" [level=2] [ref=f3e6228]
+                - list "Discount" [ref=f3e6229]:
+                  - listitem [ref=f3e6230]:
+                    - link "10% Off or more" [ref=f3e6232] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3A%2F9adTLtlMT3%2B5Cq4XFwxkcnM485vsgtIpbbBfs4NBiU
+                  - listitem [ref=f3e6233]:
+                    - link "25% Off or more" [ref=f3e6235] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3ASuZLwbktxXS07o0UU48To3LUBGHHmRB6l4COnvaoFsk
+                  - listitem [ref=f3e6236]:
+                    - link "35% Off or more" [ref=f3e6238] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3A%2F%2F70EPzxTRKjk0JGNHsB5XqoPV8cSuBIAontiUxf17g
+                  - listitem [ref=f3e6239]:
+                    - link "50% Off or more" [ref=f3e6241] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AHJYsEb6gTfeE%2FuejZihl6W0byA1S%2Fi5BCVxIjFWoYLc
+                  - listitem [ref=f3e6242]:
+                    - link "60% Off or more" [ref=f3e6244] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3AUDw%2BhVRFNzVf0AGz7gAe7%2FFas5O8RIKEF4pG2FB4O7g
+                  - listitem [ref=f3e6245]:
+                    - link "70% Off or more" [ref=f3e6247] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=2665398031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3A1QQpOZfnZ104IAfiQegnd7v2mKg3nJgXwGx1qRDiL1Q
+              - group [ref=f3e6248]:
+                - heading "Colour" [level=2] [ref=f3e6249]
+                - list "Colour" [ref=f3e6250]:
+                  - listitem [ref=f3e6251]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975317031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3AktlaZwCJjV8h1butnPAT7exI7Q0tzv56B8a0Ox8OXZg
+                        - generic [ref=f3e6252] [cursor=pointer]
+                  - listitem [ref=f3e6253]:
+                    - generic:
+                      - link "Apply the filter Greys to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975322031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3AwQz5kcuzay5X1TZcxrCh73WFAUwm1GSeDkSaKJeIZM8
+                        - generic [ref=f3e6254] [cursor=pointer]
+                  - listitem [ref=f3e6255]:
+                    - generic:
+                      - link "Apply the filter White to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975332031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3A93z05egWFHTcAz33hPZGRHHdoUKNZWeJbOiMyMZIqaw
+                        - generic [ref=f3e6256] [cursor=pointer]
+                  - listitem [ref=f3e6257]:
+                    - generic:
+                      - link "Apply the filter Browns to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975319031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3AJjeYxUAq3mh%2Fpw63IvrQUCd0VUEnrDB7KtDSl7lRluQ
+                        - generic [ref=f3e6258] [cursor=pointer]
+                  - listitem [ref=f3e6259]:
+                    - generic:
+                      - link "Apply the filter Beige to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975316031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_5&ds=v1%3AaaqM2M3Z5dafuCI4S3eOYaU%2BXL%2BKiPefN3eb4EsYpm4
+                        - generic [ref=f3e6260] [cursor=pointer]
+                  - listitem [ref=f3e6261]:
+                    - generic:
+                      - link "Apply the filter Reds to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975329031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_6&ds=v1%3Aq6MoTCwTvXGPeg0n9iT6lvNPyhNnHDo3jvJZsYAB%2B4A
+                        - generic [ref=f3e6262] [cursor=pointer]
+                  - listitem [ref=f3e6263]:
+                    - generic:
+                      - link "Apply the filter Pinks to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975327031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_7&ds=v1%3AIa9G6c2FcSMIcZQIOLUDmb%2BoKjnb6ZrMy8ZmOU%2BeXiw
+                        - generic [ref=f3e6264] [cursor=pointer]
+                  - listitem [ref=f3e6265]:
+                    - generic:
+                      - link "Apply the filter Oranges to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975326031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_8&ds=v1%3A4rOeeXTNDpwLwVi9HaPFsjvnDTIPYNbkeyn5iOEPS28
+                        - generic [ref=f3e6266] [cursor=pointer]
+                  - listitem [ref=f3e6267]:
+                    - generic:
+                      - link "Apply the filter Yellows to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975333031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_9&ds=v1%3A2AfQZT%2FQOd4Ij66q%2B%2BEggfRZC2aY8HNzsRQKtnAX%2Bl8
+                        - generic [ref=f3e6268] [cursor=pointer]
+                  - listitem [ref=f3e6269]:
+                    - generic:
+                      - link "Apply the filter Off-White to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975323031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_10&ds=v1%3ACU%2BxgVEVuPSFp3fBYTnQr2ZzExtCxX28ddSCne1hAZ0
+                        - generic [ref=f3e6270] [cursor=pointer]
+                  - listitem [ref=f3e6271]:
+                    - generic:
+                      - link "Apply the filter Greens to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975321031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_11&ds=v1%3AzL6O0Fer1LpgBsTgpnhB3vDGdSlxDeVz54MlGUC2I7c
+                        - generic [ref=f3e6272] [cursor=pointer]
+                  - listitem [ref=f3e6273]:
+                    - generic:
+                      - link "Apply the filter Turquoise to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975331031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_12&ds=v1%3AyQs7xIi4Iit2q9MfdDcV1dySUaa0aHHMHQ0%2BCNG8m%2B4
+                        - generic [ref=f3e6274] [cursor=pointer]
+                  - listitem [ref=f3e6275]:
+                    - generic:
+                      - link "Apply the filter Blues to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975318031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_13&ds=v1%3ATiJGMXgFU6KpnfBGnCHUsgxXzDZVUsih%2BMRMkA7mXK8
+                        - generic [ref=f3e6276] [cursor=pointer]
+                  - listitem [ref=f3e6277]:
+                    - generic:
+                      - link "Apply the filter Purples to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975328031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_14&ds=v1%3A%2Bf3boNHfJsgJdaHmimKbW7qoba1Uxj9mkEVXT%2FhJlS8
+                        - generic [ref=f3e6278] [cursor=pointer]
+                  - listitem [ref=f3e6279]:
+                    - generic:
+                      - link "Apply the filter Golds to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975320031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_15&ds=v1%3AeZfc2pY4Zb2E0QqbFicuEHe%2FpjN3f4rH6UmU1LrS32k
+                        - generic [ref=f3e6280] [cursor=pointer]
+                  - listitem [ref=f3e6281]:
+                    - generic:
+                      - link "Apply the filter Silvers to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975330031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_16&ds=v1%3AZ65u63SwlCY3q4bEHyJ20kPbIhxokEku9TLAE4yRkQE
+                        - generic [ref=f3e6282] [cursor=pointer]
+                  - listitem [ref=f3e6283]:
+                    - generic:
+                      - link "Apply the filter Multicoloured to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A1975325031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_17&ds=v1%3ArBr5olb9sjwQ%2BQhfvLjP%2FsIu78vOyf7iVNHe1feQV5Q
+                        - generic [ref=f3e6284] [cursor=pointer]
+                  - listitem [ref=f3e6285]:
+                    - generic:
+                      - link "Apply the filter Transparent to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_two_browse-vebin%3A4294888031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1974754031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_two_browse-vebin_18&ds=v1%3AxgpSzBoOvr0XyDEcgIgLH0kaeu5O0sQiak1SQ31NAKI
+                        - generic [ref=f3e6286] [cursor=pointer]
+              - group [ref=f3e6287]:
+                - heading "Pay On Delivery" [level=2] [ref=f3e6288]
+                - list "Pay On Delivery" [ref=f3e6289]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6290]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f3e6292] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4931670031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AybZf%2Folq2gdLZPbKvfhsLnbbMjJ2dVa7GnoVxa7WoJ8
+                      - checkbox [aria-hidden] [ref=f3e6295]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f3e6297]:
+                - generic [ref=f3e6298]:
+                  - generic [ref=f3e6299]: Price
+                  - generic [ref=f3e6302]:
+                    - generic [ref=f3e6303]:
+                      - generic [ref=f3e6304]: ₹120
+                      - generic [aria-hidden] [ref=f3e6305]: –
+                      - generic [ref=f3e6306]: ₹80,700+
+                    - generic [ref=f3e6309]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f3e6310]:
+                        - slider "Maximum price": "187"
+                - list [ref=f3e6311]:
+                  - listitem [ref=f3e6312]:
+                    - link "Up to ₹450" [ref=f3e6314] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_36%3A-45000&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4595083031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_36_1&ds=v1%3A%2BIv6wb9YGSs593iVSRIB7NDeIJHsf3Z%2F05pDab7iDo0
+                  - listitem [ref=f3e6315]:
+                    - link "₹450 - ₹600" [ref=f3e6317] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_36%3A45000-60000&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4595083031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_36_2&ds=v1%3AbowaQDMxt4nhTkqcNe%2FC6w%2BZ2ecU9thdesQxHgOW8QU
+                  - listitem [ref=f3e6318]:
+                    - link "₹600 - ₹800" [ref=f3e6320] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_36%3A60000-80000&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4595083031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_36_3&ds=v1%3AqDIaZLAtyFcBHh3asARgkc9nUKSxXFSEzjAN49orK3Y
+                  - listitem [ref=f3e6321]:
+                    - link "₹800 - ₹1,100" [ref=f3e6323] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_36%3A80000-110000&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4595083031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_36_4&ds=v1%3AHhkQCu3d6%2Fa8R4j%2BtzSDLg4WuKU4Dx9p%2BX%2FAuBMzGsQ
+                  - listitem [ref=f3e6324]:
+                    - link "Over ₹1,100" [ref=f3e6326] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_36%3A110000-&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=4595083031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_36_5&ds=v1%3AX4w4twDd1wgrcxkYEdi8RdZ9WW7XpUv3fbrWBJ7nWEs
+                - heading "Deals & Discounts" [level=2] [ref=f3e6327]
+                - list "Deals & Discounts" [ref=f3e6328]:
+                  - listitem [ref=f3e6329]:
+                    - link "All Discounts" [ref=f3e6331] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_deal_type%3A26921226031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=26921223031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_deal_type_1&ds=v1%3A0RflGprITP6WIEiAKAQjX4l9eSVJydGnlMQEb%2BEmors
+                  - listitem [ref=f3e6332]:
+                    - link "Buy More, Save More" [ref=f3e6334] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_deal_type%3A210770213031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=26921223031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_deal_type_2&ds=v1%3Aq2T5FzVDgZY1vf9axiiY%2BtXUCL1G2I3FPxH5Aq0amEg
+                  - listitem [ref=f3e6335]:
+                    - link "Coupons" [ref=f3e6337] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_deal_type%3A210770212031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=26921223031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_deal_type_3&ds=v1%3A7sXCrmO8MA3jl9xjtZCgn1CavtgszXEbpt4Fnv0mz7g
+                  - listitem [ref=f3e6338]:
+                    - link "Today's Deals" [ref=f3e6340] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_deal_type%3A26921224031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=26921223031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_deal_type_4&ds=v1%3AnlF4e1y41cYqJSVPqaGn80PQ3wQuEkDaaLmdcC1%2BdMk
+              - group [ref=f3e6341]:
+                - heading "Availability" [level=2] [ref=f3e6342]
+                - list "Availability" [ref=f3e6343]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6344]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f3e6346] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_availability%3A1318485031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318483031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_availability_2&ds=v1%3AoWsBvVCmitH7Wsir%2FZbF7etDWjvSU%2FGNs3vlQKtrCsA
+                      - checkbox [aria-hidden] [ref=f3e6349]
+                      - text: Include Out of Stock
+              - group [ref=f3e6351]:
+                - heading "Seller" [level=2] [ref=f3e6352]
+                - list "Seller" [ref=f3e6353]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6354]:
+                    - link "Apply the filter Cocoblu Retail to narrow results" [ref=f3e6356] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_6%3AA1WYWER0W24N8S&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318474031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_6_1&ds=v1%3A0qlgRT8LsyU1QBvGOnGJSlKPG9zUM%2F6tlDAHBdAhka8
+                      - checkbox [aria-hidden] [ref=f3e6359]
+                      - text: Cocoblu Retail
+                  - listitem "Popular Shopping Ideas" [ref=f3e6361]:
+                    - link "Apply the filter Infinitikart to narrow results" [ref=f3e6363] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_6%3AA2BWJVKSWP7TR2&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318474031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_6_2&ds=v1%3A6qNp14Ins91mR1V4qBnKhCoJudpvLpM4xxmuj57hg7A
+                      - checkbox [aria-hidden] [ref=f3e6366]
+                      - text: Infinitikart
+                  - listitem [ref=f3e6368]:
+                    - button "See more, Seller" [ref=f3e6371] [cursor=pointer]: See more
+              - group [ref=f3e6373]:
+                - heading "Women's General Size" [level=2] [ref=f3e6374]
+                - list "Women's General Size" [ref=f3e6375]:
+                  - listitem [ref=f3e6376]:
+                    - generic:
+                      - link "Apply the filter 2XS to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975364031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_1&ds=v1%3AEENLaZ0dC7WrkbCKVyNQpoWCUkPFOcwpkE2%2F7%2FDiNWk
+                        - button "2XS" [ref=f3e6379] [cursor=pointer]
+                  - listitem [ref=f3e6380]:
+                    - generic:
+                      - link "Apply the filter XS to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975365031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_2&ds=v1%3ATLegqpC0LfVf7vXoRgVZ7zAXPvwhlFzCY5W9AghWMc8
+                        - button "XS" [ref=f3e6383] [cursor=pointer]
+                  - listitem [ref=f3e6384]:
+                    - generic:
+                      - link "Apply the filter S to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975366031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_3&ds=v1%3AyHFEZePRNsTNzeH%2FaanxnydXYxWlIpmEWkXIhAxmtC0
+                        - button "S" [ref=f3e6387] [cursor=pointer]
+                  - listitem [ref=f3e6388]:
+                    - generic:
+                      - link "Apply the filter M to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975367031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_4&ds=v1%3AW0bFkYBUnaTy7GKDnU9aSdUFKeyTwUGf5JCaNjMdbPA
+                        - button "M" [ref=f3e6391] [cursor=pointer]
+                  - listitem [ref=f3e6392]:
+                    - generic:
+                      - link "Apply the filter L to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975368031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_5&ds=v1%3Ae9K9ZT0IBc2r6xByOwtQSonWGHx4FQacgg7BXmpiRAo
+                        - button "L" [ref=f3e6395] [cursor=pointer]
+                  - listitem [ref=f3e6396]:
+                    - generic:
+                      - link "Apply the filter XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975369031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_6&ds=v1%3A4IDbKZRnwyQYL0r8gyxmnfdDErj0Lgbj%2BmdottCU3Xw
+                        - button "XL" [ref=f3e6399] [cursor=pointer]
+                  - listitem [ref=f3e6400]:
+                    - generic:
+                      - link "Apply the filter 2XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975370031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_7&ds=v1%3Avf1thcT4KsuZAe71Z3p1vMWrjyNe4EWMyWQkWlqI7%2FA
+                        - button "2XL" [ref=f3e6403] [cursor=pointer]
+                  - listitem [ref=f3e6404]:
+                    - generic:
+                      - link "Apply the filter 3XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975371031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_8&ds=v1%3AAMAyH7FNTPspOzVKv1YK91hjDVhnsX7lw%2FNR2QPNSSE
+                        - button "3XL" [ref=f3e6407] [cursor=pointer]
+                  - listitem [ref=f3e6408]:
+                    - generic:
+                      - link "Apply the filter 4XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975372031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_9&ds=v1%3AzGqHibxQ4c2zLO7CosmzEI%2BXulK588Fs9%2F7zwhAim1E
+                        - button "4XL" [ref=f3e6411] [cursor=pointer]
+                  - listitem [ref=f3e6412]:
+                    - generic:
+                      - link "Apply the filter 5XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A1975373031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_10&ds=v1%3Ai3ELjAPqTOZKiJkLBgwElo3N7%2BFgFxdUCemQS50gYhI
+                        - button "5XL" [ref=f3e6415] [cursor=pointer]
+                  - listitem [ref=f3e6416]:
+                    - generic:
+                      - link "Apply the filter 6XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A22308301031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_11&ds=v1%3ABuI5a7OwctbHYkFbJ%2BrhMTDVKOnCoz83DHwTQjxAHFU
+                        - button "6XL" [ref=f3e6419] [cursor=pointer]
+                  - listitem [ref=f3e6420]:
+                    - generic:
+                      - link "Apply the filter 7XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A22308304031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_12&ds=v1%3A%2Fee7tCAnTxwtUtMlGaARbwDz%2F6e4Agn0vQJO016WWzQ
+                        - button "7XL" [ref=f3e6423] [cursor=pointer]
+                  - listitem [ref=f3e6424]:
+                    - generic:
+                      - link "Apply the filter 8XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A22308308031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_13&ds=v1%3ATxgmjjqC3%2FEpzC71TyFUgP86DHk0Z2qCtFGG0tTY3Zk
+                        - button "8XL" [ref=f3e6427] [cursor=pointer]
+                  - listitem [ref=f3e6428]:
+                    - generic:
+                      - link "Apply the filter 9XL to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A100572756031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_14&ds=v1%3Am00LhEgX%2FMuBsY4rVIMpE8ioNK7yEcT98wlSodwh%2FMc
+                        - button "9XL" [ref=f3e6431] [cursor=pointer]
+                  - listitem [ref=f3e6432]:
+                    - generic:
+                      - link "Apply the filter Free Size to narrow results":
+                        - /url: /s?k=dresses+for+women+western&rh=p_n_size_five_browse-vebin%3A100572757031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1975309031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_size_five_browse-vebin_15&ds=v1%3AJRJbGL%2FmHe67x8OhgiHEW00ho1pDK8WF1fTzEgEXxSw
+                        - button "Free Size" [ref=f3e6435] [cursor=pointer]
+              - group [ref=f3e6436]:
+                - heading "Material" [level=2] [ref=f3e6437]
+                - list "Material" [ref=f3e6438]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6439]:
+                    - link "Apply the filter Acrylic to narrow results" [ref=f3e6441] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585313031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_1&ds=v1%3Am3AX%2BmKP6NVjmIwmcjrL08mZu9miHj%2F%2BIpoTgGirpMQ
+                      - checkbox [aria-hidden] [ref=f3e6444]
+                      - text: Acrylic
+                  - listitem "Popular Shopping Ideas" [ref=f3e6446]:
+                    - link "Apply the filter Acrylic Blend to narrow results" [ref=f3e6448] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585314031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_2&ds=v1%3A0RA1kdr551SQow6hIwVlQo13qMfNgadWfnL0s9ASDOo
+                      - checkbox [aria-hidden] [ref=f3e6451]
+                      - text: Acrylic Blend
+                  - listitem "Popular Shopping Ideas" [ref=f3e6453]:
+                    - link "Apply the filter Art Silk to narrow results" [ref=f3e6455] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585290031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_3&ds=v1%3AzIVcdILs91OHWYw6cKPNuQXL4kGkjgTSq7piFw%2F%2Flrs
+                      - checkbox [aria-hidden] [ref=f3e6458]
+                      - text: Art Silk
+                  - listitem "Popular Shopping Ideas" [ref=f3e6460]:
+                    - link "Apply the filter Cotton to narrow results" [ref=f3e6462] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585299031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_4&ds=v1%3AghuqF5ErIoorm0F7ldFwkzD3alFHq1nRDOfD8u0N0co
+                      - checkbox [aria-hidden] [ref=f3e6465]
+                      - text: Cotton
+                  - listitem "Popular Shopping Ideas" [ref=f3e6467]:
+                    - link "Apply the filter Cotton Blend to narrow results" [ref=f3e6469] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585301031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_5&ds=v1%3ATalHACeMy7pyjcHb5%2FdyC57JpTEeqd9GTuiDSrfPfp8
+                      - checkbox [aria-hidden] [ref=f3e6472]
+                      - text: Cotton Blend
+                  - listitem "Popular Shopping Ideas" [ref=f3e6474]:
+                    - link "Apply the filter Faux Leather to narrow results" [ref=f3e6476] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585308031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_6&ds=v1%3Ag%2F2kvRiR0lM8QvE%2B5nndtcQxjpNR3IrSffgNESRDmvY
+                      - checkbox [aria-hidden] [ref=f3e6479]
+                      - text: Faux Leather
+                  - listitem "Popular Shopping Ideas" [ref=f3e6481]:
+                    - link "Apply the filter Leather to narrow results" [ref=f3e6483] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017751154111%3A217585319031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=217585288031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017751154111_7&ds=v1%3AFtMt2ViEJ9nTyvWDfvX4brLwp%2FAbfGFs1JeAqZLxyEY
+                      - checkbox [aria-hidden] [ref=f3e6486]
+                      - text: Leather
+                  - listitem [ref=f3e6488]:
+                    - button "See more, Material" [ref=f3e6491] [cursor=pointer]: See more
+              - group [ref=f3e6493]:
+                - heading "New Arrivals" [level=2] [ref=f3e6494]
+                - list "New Arrivals" [ref=f3e6495]:
+                  - listitem [ref=f3e6496]:
+                    - link "Last 30 days" [ref=f3e6498] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318486031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AOhs8bYA4zxfrGgaRhVhR3vtbZGzww7%2BOU4iJbXz6AB0
+                  - listitem [ref=f3e6499]:
+                    - link "Last 90 days" [ref=f3e6501] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=1318486031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3A2lrw3u8qgU3etrdBJScorqcrC3A9y4K8qk2WTi%2BB%2B4w
+              - group [ref=f3e6502]:
+                - heading "Lifestyle" [level=2] [ref=f3e6503]
+                - list "Lifestyle" [ref=f3e6504]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6505]:
+                    - link "Apply the filter Business Casual to narrow results" [ref=f3e6507] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987780031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AU90tiCj%2B%2FiLrYxR3WtkUeIudZuttnJq1p%2FKFwtsseMI
+                      - checkbox [aria-hidden] [ref=f3e6510]
+                      - text: Business Casual
+                  - listitem "Popular Shopping Ideas" [ref=f3e6512]:
+                    - link "Apply the filter Casual to narrow results" [ref=f3e6514] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987781031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AZC6EzDeMcc%2BMs0mlybKJJgPs87%2BR%2FJji5lyw5DDRTlY
+                      - checkbox [aria-hidden] [ref=f3e6517]
+                      - text: Casual
+                  - listitem "Popular Shopping Ideas" [ref=f3e6519]:
+                    - link "Apply the filter Club to narrow results" [ref=f3e6521] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987777031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AQNsLi%2FY5TqF5TldbZ3xicSNj8N%2FurM8Mdxelh6%2BrCxk
+                      - checkbox [aria-hidden] [ref=f3e6524]
+                      - text: Club
+                  - listitem "Popular Shopping Ideas" [ref=f3e6526]:
+                    - link "Apply the filter Cocktail to narrow results" [ref=f3e6528] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987776031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3AcyxAKuuON1LFNp%2Fj5l%2Bfj%2Farp6BUcj9SV6E2wxNOUlc
+                      - checkbox [aria-hidden] [ref=f3e6531]
+                      - text: Cocktail
+                  - listitem "Popular Shopping Ideas" [ref=f3e6533]:
+                    - link "Apply the filter Evening to narrow results" [ref=f3e6535] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987779031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_5&ds=v1%3AiaYUyabpl1jQBFHrwrHU9RzPHWio2JT9qJ7iLppEShc
+                      - checkbox [aria-hidden] [ref=f3e6538]
+                      - text: Evening
+                  - listitem "Popular Shopping Ideas" [ref=f3e6540]:
+                    - link "Apply the filter Formal to narrow results" [ref=f3e6542] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987778031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_6&ds=v1%3ADcTjWq%2Bl9OkDErU0bvK5Y8OZ3bqenI%2B1hd1ZeiI72MA
+                      - checkbox [aria-hidden] [ref=f3e6545]
+                      - text: Formal
+                  - listitem "Popular Shopping Ideas" [ref=f3e6547]:
+                    - link "Apply the filter Wedding to narrow results" [ref=f3e6549] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_feature_browse-bin%3A210987782031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=210987773031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_feature_browse-bin_7&ds=v1%3Ah2qkk2wH0xEF15zjvXY6e3PjGyYQJGJSksyChP4c2Qg
+                      - checkbox [aria-hidden] [ref=f3e6552]
+                      - text: Wedding
+              - group [ref=f3e6554]:
+                - heading "Weave Method" [level=2] [ref=f3e6555]
+                - list "Weave Method" [ref=f3e6556]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6557]:
+                    - link "Apply the filter Handloom to narrow results" [ref=f3e6559] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015680852111%3A202676757031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=202676755031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015680852111_1&ds=v1%3AzDbl%2BnV2r8Jsuh3XAGaGPFdQYmYB3B%2Fr3L2%2FapoMwLk
+                      - checkbox [aria-hidden] [ref=f3e6562]
+                      - text: Handloom
+                  - listitem "Popular Shopping Ideas" [ref=f3e6564]:
+                    - link "Apply the filter Powerloom to narrow results" [ref=f3e6566] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015680852111%3A202676756031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=202676755031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015680852111_2&ds=v1%3AWomQkr5LbVoGrxKgGMIcOvLMxGoZMTFF1%2FYxsq74HyQ
+                      - checkbox [aria-hidden] [ref=f3e6569]
+                      - text: Powerloom
+              - group [ref=f3e6571]:
+                - heading "Sleeve Length Description" [level=2] [ref=f3e6572]
+                - list "Sleeve Length Description" [ref=f3e6573]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6574]:
+                    - link "Apply the filter Sleeveless to narrow results" [ref=f3e6576] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628128031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_1&ds=v1%3A422cNSNGQBLmC2mLRgu5l%2FCHpV%2BT8nm7tRfe2r0bIBc
+                      - checkbox [aria-hidden] [ref=f3e6579]
+                      - text: Sleeveless
+                  - listitem "Popular Shopping Ideas" [ref=f3e6581]:
+                    - link "Apply the filter Short Sleeve to narrow results" [ref=f3e6583] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628125031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_2&ds=v1%3ArEbiK77WNraFfg3zdfWzOWb8Snnoq%2Fyct%2Bs7CfyrtO8
+                      - checkbox [aria-hidden] [ref=f3e6586]
+                      - text: Short Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6588]:
+                    - link "Apply the filter Half Sleeve to narrow results" [ref=f3e6590] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628127031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_3&ds=v1%3AXoLk%2FHLI68rasupQn8BTnpVu2VTCdf4Q27EzRy%2FTLNY
+                      - checkbox [aria-hidden] [ref=f3e6593]
+                      - text: Half Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6595]:
+                    - link "Apply the filter 3/4 Sleeve to narrow results" [ref=f3e6597] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628126031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_4&ds=v1%3ARGI4ZEGM1O6tR6NVnKggTWCq%2FFOmC2F5FdfJNY%2Bt5wI
+                      - checkbox [aria-hidden] [ref=f3e6600]
+                      - text: 3/4 Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6602]:
+                    - link "Apply the filter Bracelet Sleeve to narrow results" [ref=f3e6604] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628130031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_5&ds=v1%3ABNmd9kkYXIcTHe9SjEcIAeV1fc4eUsxB66jDfOgmne4
+                      - checkbox [aria-hidden] [ref=f3e6607]
+                      - text: Bracelet Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6609]:
+                    - link "Apply the filter Long Sleeve to narrow results" [ref=f3e6611] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017421486111%3A215628129031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215628124031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017421486111_6&ds=v1%3A975bbCLJxsxFMKd0%2FnFVyKDwTt41ScGlkqPdP7lDRns
+                      - checkbox [aria-hidden] [ref=f3e6614]
+                      - text: Long Sleeve
+              - group [ref=f3e6616]:
+                - heading "Care Instructions" [level=2] [ref=f3e6617]
+                - list "Care Instructions" [ref=f3e6618]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6619]:
+                    - link "Apply the filter Dry Clean Only to narrow results" [ref=f3e6621] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003486170111%3A41594544031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=41594485031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003486170111_1&ds=v1%3A1lD5TSqpoiy5YAFpIVWaEv4hqd9Pm5opPQWOdaWN4No
+                      - checkbox [aria-hidden] [ref=f3e6624]
+                      - text: Dry Clean Only
+                  - listitem "Popular Shopping Ideas" [ref=f3e6626]:
+                    - link "Apply the filter Hand Wash Only to narrow results" [ref=f3e6628] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003486170111%3A41594542031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=41594485031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003486170111_2&ds=v1%3ATx82tYKVxjsxi1oibAqtdmtHnGtjhSERHZHGQTEL91Q
+                      - checkbox [aria-hidden] [ref=f3e6631]
+                      - text: Hand Wash Only
+                  - listitem "Popular Shopping Ideas" [ref=f3e6633]:
+                    - link "Apply the filter Machine Wash to narrow results" [ref=f3e6635] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003486170111%3A41594543031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=41594485031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003486170111_3&ds=v1%3AsFgH%2F9tcPYNQd0AvtFdWYXp2lUfdq9oAablieaEDcJk
+                      - checkbox [aria-hidden] [ref=f3e6638]
+                      - text: Machine Wash
+              - group [ref=f3e6640]:
+                - heading "Occasion" [level=2] [ref=f3e6641]
+                - list "Occasion" [ref=f3e6642]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6643]:
+                    - link "Apply the filter Birthday to narrow results" [ref=f3e6645] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A29590883031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_1&ds=v1%3AXy24aaomhVvZReMlq8WIdBOJHBAcOf39UAQfx%2F7X%2B4o
+                      - checkbox [aria-hidden] [ref=f3e6648]
+                      - text: Birthday
+                  - listitem "Popular Shopping Ideas" [ref=f3e6650]:
+                    - link "Apply the filter Wedding to narrow results" [ref=f3e6652] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A29590872031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_2&ds=v1%3AzrCiukPDkfICW4w%2Fq8vamI%2BJzUi5Ew16cwH1ExdkH2E
+                      - checkbox [aria-hidden] [ref=f3e6655]
+                      - text: Wedding
+                  - listitem "Popular Shopping Ideas" [ref=f3e6657]:
+                    - link "Apply the filter Anniversary to narrow results" [ref=f3e6659] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A29590879031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_3&ds=v1%3AOkn2aNee5nEibj%2FH6mJOoUwU3KiWlJIPxoKPtbW7Rr0
+                      - checkbox [aria-hidden] [ref=f3e6662]
+                      - text: Anniversary
+                  - listitem "Popular Shopping Ideas" [ref=f3e6664]:
+                    - link "Apply the filter Baby Shower to narrow results" [ref=f3e6666] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A67657883031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_4&ds=v1%3ACZi5HkcSDEiMWIj%2BSy8mXZbsyBybVb0yGH%2F9Zw4l2Wo
+                      - checkbox [aria-hidden] [ref=f3e6669]
+                      - text: Baby Shower
+                  - listitem "Popular Shopping Ideas" [ref=f3e6671]:
+                    - link "Apply the filter Bachelorette Party to narrow results" [ref=f3e6673] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A29590865031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_5&ds=v1%3AsEiIlniFrXd%2BNRPu8ap0VFvBAcS8Kna4Tpm57fzp1W8
+                      - checkbox [aria-hidden] [ref=f3e6676]
+                      - text: Bachelorette Party
+                  - listitem "Popular Shopping Ideas" [ref=f3e6678]:
+                    - link "Apply the filter Bridal Shower to narrow results" [ref=f3e6680] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A67657881031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_6&ds=v1%3AWyztjiL%2BJ1fEim0%2FIuGZDMrARcBR1ZMumQeLDXQno8w
+                      - checkbox [aria-hidden] [ref=f3e6683]
+                      - text: Bridal Shower
+                  - listitem "Popular Shopping Ideas" [ref=f3e6685]:
+                    - link "Apply the filter Graduation to narrow results" [ref=f3e6687] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003373032111%3A29590878031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590758031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003373032111_7&ds=v1%3AAz4qdzGwwmkRIqbEczUB%2F%2BLP3vi7rv6Qvzk6ctsFdLI
+                      - checkbox [aria-hidden] [ref=f3e6690]
+                      - text: Graduation
+                  - listitem [ref=f3e6692]:
+                    - button "See more, Occasion" [ref=f3e6695] [cursor=pointer]: See more
+              - group [ref=f3e6697]:
+                - heading "Item Length Description" [level=2] [ref=f3e6698]
+                - list "Item Length Description" [ref=f3e6699]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6700]:
+                    - link "Apply the filter Above the Knee to narrow results" [ref=f3e6702] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111270031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_1&ds=v1%3Ak5IFtsjxP0M0nRXIcmz1xe%2BzbtP%2B1DqBlWihFdJslro
+                      - checkbox [aria-hidden] [ref=f3e6705]
+                      - text: Above the Knee
+                  - listitem "Popular Shopping Ideas" [ref=f3e6707]:
+                    - link "Apply the filter Ankle Length to narrow results" [ref=f3e6709] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111274031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_2&ds=v1%3A4M%2ByvcLTwq%2FYB6KWfhuVFwkv4e1R84HiFtfV7yG8pW8
+                      - checkbox [aria-hidden] [ref=f3e6712]
+                      - text: Ankle Length
+                  - listitem "Popular Shopping Ideas" [ref=f3e6714]:
+                    - link "Apply the filter Below the Knee to narrow results" [ref=f3e6716] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111275031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_3&ds=v1%3AHWLnaE76pyfYQJT%2BFXMjfVkRvERUWKJeuQweJmXQSRs
+                      - checkbox [aria-hidden] [ref=f3e6719]
+                      - text: Below the Knee
+                  - listitem "Popular Shopping Ideas" [ref=f3e6721]:
+                    - link "Apply the filter Calf Length to narrow results" [ref=f3e6723] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111277031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_4&ds=v1%3AL55yYyS8BW%2Bw5iHxeK32oJ1%2F37C%2Fm5FZIFl2eftS1vE
+                      - checkbox [aria-hidden] [ref=f3e6726]
+                      - text: Calf Length
+                  - listitem "Popular Shopping Ideas" [ref=f3e6728]:
+                    - link "Apply the filter Floor Length to narrow results" [ref=f3e6730] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111278031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_5&ds=v1%3AVAfswZQHF96vqrHX0Tsyzhke8j%2FZMHlE9CtuASPZjcc
+                      - checkbox [aria-hidden] [ref=f3e6733]
+                      - text: Floor Length
+                  - listitem "Popular Shopping Ideas" [ref=f3e6735]:
+                    - link "Apply the filter High-Low to narrow results" [ref=f3e6737] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111273031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_6&ds=v1%3AAAuRsAjzUuB1zDAGGmDCx%2Bv%2FuUTx1PdS%2F%2BBKlyUoeys
+                      - checkbox [aria-hidden] [ref=f3e6740]
+                      - text: High-Low
+                  - listitem "Popular Shopping Ideas" [ref=f3e6742]:
+                    - link "Apply the filter Knee-Length to narrow results" [ref=f3e6744] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003491835111%3A42111268031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=42111267031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003491835111_7&ds=v1%3A5i15H2SKdzuhMS4LPXtFtgXiG9TGjojaeOJY9NDgQbk
+                      - checkbox [aria-hidden] [ref=f3e6747]
+                      - text: Knee-Length
+                  - listitem [ref=f3e6749]:
+                    - button "See more, Item Length Description" [ref=f3e6752] [cursor=pointer]: See more
+              - group [ref=f3e6754]:
+                - heading "Pattern" [level=2] [ref=f3e6755]
+                - list "Pattern" [ref=f3e6756]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6757]:
+                    - link "Apply the filter Animal Print to narrow results" [ref=f3e6759] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218824994031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_1&ds=v1%3AXfQMcVvm%2BqIH6XnNCMQC6fledhbo%2BCsjpg9A5pgN%2Bzg
+                      - checkbox [aria-hidden] [ref=f3e6762]
+                      - text: Animal Print
+                  - listitem "Popular Shopping Ideas" [ref=f3e6764]:
+                    - link "Apply the filter Checkered to narrow results" [ref=f3e6766] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218824987031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_2&ds=v1%3Autrmx9VVe%2F8U86Zkc8hTujT5LZz6oOvG8%2BeicEryflw
+                      - checkbox [aria-hidden] [ref=f3e6769]
+                      - text: Checkered
+                  - listitem "Popular Shopping Ideas" [ref=f3e6771]:
+                    - link "Apply the filter Chevron to narrow results" [ref=f3e6773] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218825002031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_3&ds=v1%3Aq9joETe5sUsnOZmISYInF9tyR0MozcwcPIVO8dfr%2BV4
+                      - checkbox [aria-hidden] [ref=f3e6776]
+                      - text: Chevron
+                  - listitem "Popular Shopping Ideas" [ref=f3e6778]:
+                    - link "Apply the filter Floral to narrow results" [ref=f3e6780] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218824996031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_4&ds=v1%3A7fnvQQwwpfgsxbyIMIZWMdphZiLGNxYJjLJrSUpHIPA
+                      - checkbox [aria-hidden] [ref=f3e6783]
+                      - text: Floral
+                  - listitem "Popular Shopping Ideas" [ref=f3e6785]:
+                    - link "Apply the filter Fruits to narrow results" [ref=f3e6787] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218824990031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_5&ds=v1%3ACrC%2BzZY2bYJxRBB6SBlICmLrEi1zfaSUIioXzMxh2V0
+                      - checkbox [aria-hidden] [ref=f3e6790]
+                      - text: Fruits
+                  - listitem "Popular Shopping Ideas" [ref=f3e6792]:
+                    - link "Apply the filter Geometric to narrow results" [ref=f3e6794] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218824995031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_6&ds=v1%3Aj43%2FLQlGyQbfZvWYeqED8q1EcyeGw%2FeDoKtY1%2FJU%2B0M
+                      - checkbox [aria-hidden] [ref=f3e6797]
+                      - text: Geometric
+                  - listitem "Popular Shopping Ideas" [ref=f3e6799]:
+                    - link "Apply the filter Paisley to narrow results" [ref=f3e6801] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017789175111%3A218825001031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218824982031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017789175111_7&ds=v1%3AfDmrpFqgP6GZJKVB6ByjlGyoWzA3MV9ct6cil4tGiFU
+                      - checkbox [aria-hidden] [ref=f3e6804]
+                      - text: Paisley
+                  - listitem [ref=f3e6806]:
+                    - button "See more, Pattern" [ref=f3e6809] [cursor=pointer]: See more
+              - group [ref=f3e6811]:
+                - heading "Apparel Silhouette" [level=2] [ref=f3e6812]
+                - list "Apparel Silhouette" [ref=f3e6813]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6814]:
+                    - link "Apply the filter A-line to narrow results" [ref=f3e6816] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192492031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_1&ds=v1%3AG8eIZQJijwM5bVNXfEXZSUS8fsZ3X68mLksuy2ar568
+                      - checkbox [aria-hidden] [ref=f3e6819]
+                      - text: A-line
+                  - listitem "Popular Shopping Ideas" [ref=f3e6821]:
+                    - link "Apply the filter Fit & Flare to narrow results" [ref=f3e6823] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192490031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_2&ds=v1%3AebNwUhIDE43uzW5rcha6yKJiV4I2DDcrs69SkaLVG3Y
+                      - checkbox [aria-hidden] [ref=f3e6826]
+                      - text: Fit & Flare
+                  - listitem "Popular Shopping Ideas" [ref=f3e6828]:
+                    - link "Apply the filter Bodycon to narrow results" [ref=f3e6830] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192488031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_3&ds=v1%3Awb2cH87FRZMrGC1PPCM04J9l09dw64Ns2PGmuC%2ByigY
+                      - checkbox [aria-hidden] [ref=f3e6833]
+                      - text: Bodycon
+                  - listitem "Popular Shopping Ideas" [ref=f3e6835]:
+                    - link "Apply the filter Mermaid to narrow results" [ref=f3e6837] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192486031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_4&ds=v1%3ADOIFUpDBJZ1F5zyuDzrp2lJkq99cl%2FKfM4S4oCnHA28
+                      - checkbox [aria-hidden] [ref=f3e6840]
+                      - text: Mermaid
+                  - listitem "Popular Shopping Ideas" [ref=f3e6842]:
+                    - link "Apply the filter Princess to narrow results" [ref=f3e6844] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192496031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_5&ds=v1%3AzDGNTczPyEViZi%2FQ1NKb%2F0%2F6BqAXlX1N2s7JTy%2BBpgY
+                      - checkbox [aria-hidden] [ref=f3e6847]
+                      - text: Princess
+                  - listitem "Popular Shopping Ideas" [ref=f3e6849]:
+                    - link "Apply the filter Sheath to narrow results" [ref=f3e6851] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192494031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_6&ds=v1%3AQaQGPJ2xzKxiakEclJ8n6AhbEZmED0CEWc5lzc%2BeRi8
+                      - checkbox [aria-hidden] [ref=f3e6854]
+                      - text: Sheath
+                  - listitem "Popular Shopping Ideas" [ref=f3e6856]:
+                    - link "Apply the filter Shift to narrow results" [ref=f3e6858] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003256131111%3A28192489031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28192484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003256131111_7&ds=v1%3A%2FbMDOYjP7ynfr%2FVeGIKlA24yLvAcNBfLzmaWXZJSk%2BQ
+                      - checkbox [aria-hidden] [ref=f3e6861]
+                      - text: Shift
+                  - listitem [ref=f3e6863]:
+                    - button "See more, Apparel Silhouette" [ref=f3e6866] [cursor=pointer]: See more
+              - group [ref=f3e6868]:
+                - heading "Sleeve Type" [level=2] [ref=f3e6869]
+                - list "Sleeve Type" [ref=f3e6870]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6871]:
+                    - link "Apply the filter Balloon Sleeve to narrow results" [ref=f3e6873] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449732031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_1&ds=v1%3Aj%2BweFZOsarB4lQgNSkMxfe%2BAdNur0eYVbizsaqKPAT4
+                      - checkbox [aria-hidden] [ref=f3e6876]
+                      - text: Balloon Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6878]:
+                    - link "Apply the filter Batwing Sleeve to narrow results" [ref=f3e6880] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449728031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_2&ds=v1%3Ao%2F8b%2BfjQqnmkCvDmRh2Qrx7oLNm3oxKKr5m7MDv8Aag
+                      - checkbox [aria-hidden] [ref=f3e6883]
+                      - text: Batwing Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6885]:
+                    - link "Apply the filter Bell Sleeve to narrow results" [ref=f3e6887] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449734031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_3&ds=v1%3AmWYWribHigUjm3IHIJ7%2F59FkNAcYabz4DswOmgNb%2BMM
+                      - checkbox [aria-hidden] [ref=f3e6890]
+                      - text: Bell Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6892]:
+                    - link "Apply the filter Bishop Sleeve to narrow results" [ref=f3e6894] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449731031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_4&ds=v1%3AkB3wPWeq6uweCoXRrXEk4W%2FEySvVkzPxCm5DCDoHlOI
+                      - checkbox [aria-hidden] [ref=f3e6897]
+                      - text: Bishop Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6899]:
+                    - link "Apply the filter Butterfly Sleeve to narrow results" [ref=f3e6901] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449733031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_5&ds=v1%3AtBfX1eXaX8Y0cW5VuUwZAnRflrAqRKL95urd2J9%2BAAQ
+                      - checkbox [aria-hidden] [ref=f3e6904]
+                      - text: Butterfly Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6906]:
+                    - link "Apply the filter Cap Sleeve to narrow results" [ref=f3e6908] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449715031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_6&ds=v1%3AIlEJ8XbGFGTso9ByL53TpSMfXEniOujfbwHLTtJTZPA
+                      - checkbox [aria-hidden] [ref=f3e6911]
+                      - text: Cap Sleeve
+                  - listitem "Popular Shopping Ideas" [ref=f3e6913]:
+                    - link "Apply the filter Cape Sleeve to narrow results" [ref=f3e6915] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017772694111%3A218449717031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=218449713031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017772694111_7&ds=v1%3AhnwdAVSpqlx504kqrJjx1DRVzXHUZTXQLgCDzFxNics
+                      - checkbox [aria-hidden] [ref=f3e6918]
+                      - text: Cape Sleeve
+                  - listitem [ref=f3e6920]:
+                    - button "See more, Sleeve Type" [ref=f3e6923] [cursor=pointer]: See more
+              - group [ref=f3e6925]:
+                - heading "Pocket Description" [level=2] [ref=f3e6926]
+                - list "Pocket Description" [ref=f3e6927]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6928]:
+                    - link "Apply the filter Slit Pocket to narrow results" [ref=f3e6930] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590886031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_1&ds=v1%3AMppEsriM77qkaqwbGmVqHiiocMBtVFr4RWsW4jNihD8
+                      - checkbox [aria-hidden] [ref=f3e6933]
+                      - text: Slit Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6935]:
+                    - link "Apply the filter Slant Pocket to narrow results" [ref=f3e6937] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590889031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_2&ds=v1%3AZZ%2FEBKESaYtixon%2FKR7cmH9WU6Pb7xWk2cEXOlh5FvY
+                      - checkbox [aria-hidden] [ref=f3e6940]
+                      - text: Slant Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6942]:
+                    - link "Apply the filter Hidden Pocket to narrow results" [ref=f3e6944] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590888031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_3&ds=v1%3AyPVdCy1hsl8PCPa94SvM3L4wWQm0nUzxdrsxAq9CI0o
+                      - checkbox [aria-hidden] [ref=f3e6947]
+                      - text: Hidden Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6949]:
+                    - link "Apply the filter Cargo Pocket to narrow results" [ref=f3e6951] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590885031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_4&ds=v1%3A01%2BYVfVR6K3DhXpbzD1gCBcpyUjSWt%2Feek4zpO9hoaw
+                      - checkbox [aria-hidden] [ref=f3e6954]
+                      - text: Cargo Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6956]:
+                    - link "Apply the filter Kangaroo Pocket to narrow results" [ref=f3e6958] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590887031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_5&ds=v1%3AiTgMAIZbIyYVAFyJuljX5V1QodZpSL%2B2Jl5hDGttxew
+                      - checkbox [aria-hidden] [ref=f3e6961]
+                      - text: Kangaroo Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6963]:
+                    - link "Apply the filter Side Seam Pocket to narrow results" [ref=f3e6965] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A221076472031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_6&ds=v1%3AMIn2KkCr1vDcWeP4IPGX6Qsj2jv%2FkFdrw1jcwHv6mz0
+                      - checkbox [aria-hidden] [ref=f3e6968]
+                      - text: Side Seam Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6970]:
+                    - link "Apply the filter Straight Pocket to narrow results" [ref=f3e6972] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A29590890031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_7&ds=v1%3A8V4aNr%2FYjMzRcQT%2F%2FbO%2FD04oglGjy9B45O8JUT%2FxaT0
+                      - checkbox [aria-hidden] [ref=f3e6975]
+                      - text: Straight Pocket
+                  - listitem "Popular Shopping Ideas" [ref=f3e6977]:
+                    - link "Apply the filter Welt Pocket to narrow results" [ref=f3e6979] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003389116111%3A65947322031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=29590759031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003389116111_8&ds=v1%3AgYEfbYVdnOHTGonQ2RnLjM3n56DJ2Xg4vjD7g5QWhx4
+                      - checkbox [aria-hidden] [ref=f3e6982]
+                      - text: Welt Pocket
+              - group [ref=f3e6984]:
+                - heading "Fit" [level=2] [ref=f3e6985]
+                - list "Fit" [ref=f3e6986]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e6987]:
+                    - link "Apply the filter Athletic to narrow results" [ref=f3e6989] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314664031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_1&ds=v1%3AZ9kOZm6jhsbiVMZJQXKBtrS8gXL1aVs4PJh31yjzeqw
+                      - checkbox [aria-hidden] [ref=f3e6992]
+                      - text: Athletic
+                  - listitem "Popular Shopping Ideas" [ref=f3e6994]:
+                    - link "Apply the filter Boxy to narrow results" [ref=f3e6996] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314662031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_2&ds=v1%3AxOifPZjdalay46aeTl7BuBBjt%2FBnArZIzH5dUijSr7Y
+                      - checkbox [aria-hidden] [ref=f3e6999]
+                      - text: Boxy
+                  - listitem "Popular Shopping Ideas" [ref=f3e7001]:
+                    - link "Apply the filter Fitted to narrow results" [ref=f3e7003] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314669031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_3&ds=v1%3ACCJuPOg00pLwKBrmAwd7U36mCDeYNEPS4rS0NzgI9Rc
+                      - checkbox [aria-hidden] [ref=f3e7006]
+                      - text: Fitted
+                  - listitem "Popular Shopping Ideas" [ref=f3e7008]:
+                    - link "Apply the filter Flowy to narrow results" [ref=f3e7010] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314663031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_4&ds=v1%3AzRLSK7FKdYoGVOPKNTxGIE9D%2Fzzfe0bJSQE1KaN5gIg
+                      - checkbox [aria-hidden] [ref=f3e7013]
+                      - text: Flowy
+                  - listitem "Popular Shopping Ideas" [ref=f3e7015]:
+                    - link "Apply the filter Loose to narrow results" [ref=f3e7017] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314660031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_5&ds=v1%3A4ZsXNREH5XDOc9yiJ2TNKAW1r8BSaK%2BIU6aPDQtuGfw
+                      - checkbox [aria-hidden] [ref=f3e7020]
+                      - text: Loose
+                  - listitem "Popular Shopping Ideas" [ref=f3e7022]:
+                    - link "Apply the filter Regular to narrow results" [ref=f3e7024] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314667031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_6&ds=v1%3ALowTbNwh0O4IPz5BZbLlII3SKvvOBJ9OwY1ec2fpGZI
+                      - checkbox [aria-hidden] [ref=f3e7027]
+                      - text: Regular
+                  - listitem "Popular Shopping Ideas" [ref=f3e7029]:
+                    - link "Apply the filter Relaxed to narrow results" [ref=f3e7031] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017107061111%3A213314661031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=213314659031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017107061111_7&ds=v1%3APDfUuBZGyPb%2FbiL2NWSpWF4Rw05mlRM361xDaW7nWgY
+                      - checkbox [aria-hidden] [ref=f3e7034]
+                      - text: Relaxed
+                  - listitem [ref=f3e7036]:
+                    - button "See more, Fit" [ref=f3e7039] [cursor=pointer]: See more
+              - group [ref=f3e7041]:
+                - heading "Neckline" [level=2] [ref=f3e7042]
+                - list "Neckline" [ref=f3e7043]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7044]:
+                    - link "Apply the filter Asymmetric Neck to narrow results" [ref=f3e7046] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251650031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_1&ds=v1%3A8BUfbfgorM450YuDTEiHaNLJGpaid%2FmN8bylmscOLnU
+                      - checkbox [aria-hidden] [ref=f3e7049]
+                      - text: Asymmetric Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7051]:
+                    - link "Apply the filter Boat Neck to narrow results" [ref=f3e7053] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251668031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_2&ds=v1%3ApSmoNdVYvGyorA%2BLrpJ2MUfAYNAEelHOsh5DAub8hKg
+                      - checkbox [aria-hidden] [ref=f3e7056]
+                      - text: Boat Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7058]:
+                    - link "Apply the filter Choker Neck to narrow results" [ref=f3e7060] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251677031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_3&ds=v1%3Awjkj%2FJOW2BNuM18aFc4nrfEXmRe6kiwKQDoUKkS6wfM
+                      - checkbox [aria-hidden] [ref=f3e7063]
+                      - text: Choker Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7065]:
+                    - link "Apply the filter Collared Neck to narrow results" [ref=f3e7067] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251660031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_4&ds=v1%3A3C6OokATdxQnC%2FLfFG6NaNiDuZqUaChJFYk%2BgXRlMrQ
+                      - checkbox [aria-hidden] [ref=f3e7070]
+                      - text: Collared Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7072]:
+                    - link "Apply the filter Cowl Neck to narrow results" [ref=f3e7074] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251647031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_5&ds=v1%3AFz9sJg7zZIRJSoxBetbahXSSBmDZNvkESAsUirz0h1s
+                      - checkbox [aria-hidden] [ref=f3e7077]
+                      - text: Cowl Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7079]:
+                    - link "Apply the filter Crew Neck to narrow results" [ref=f3e7081] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251676031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_6&ds=v1%3Aq%2FoBJbcDFwXshFzsvdg64%2FW8HTugK2sfUigIsGrMt3Q
+                      - checkbox [aria-hidden] [ref=f3e7084]
+                      - text: Crew Neck
+                  - listitem "Popular Shopping Ideas" [ref=f3e7086]:
+                    - link "Apply the filter Envelope Neck to narrow results" [ref=f3e7088] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017439598111%3A216251651031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=216251646031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017439598111_7&ds=v1%3AAH43L96ODJFTz3ZMBakn96%2BORVYiOHRgF4kD6okMFZA
+                      - checkbox [aria-hidden] [ref=f3e7091]
+                      - text: Envelope Neck
+                  - listitem [ref=f3e7093]:
+                    - button "See more, Neckline" [ref=f3e7096] [cursor=pointer]: See more
+              - group [ref=f3e7098]:
+                - heading "Closure Type" [level=2] [ref=f3e7099]
+                - list "Closure Type" [ref=f3e7100]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7101]:
+                    - link "Apply the filter Button to narrow results" [ref=f3e7103] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338886031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_1&ds=v1%3Aq1gkgDsUIH3LZ6stzuHDMjr0khQA%2B4x6MaFqWqrCJbA
+                      - checkbox [aria-hidden] [ref=f3e7106]
+                      - text: Button
+                  - listitem "Popular Shopping Ideas" [ref=f3e7108]:
+                    - link "Apply the filter Double Ring to narrow results" [ref=f3e7110] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338888031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_2&ds=v1%3AoAXbDTFFHqVxq1Hfop9I8SM7AjZ0WNRYm4EtnkoQhIk
+                      - checkbox [aria-hidden] [ref=f3e7113]
+                      - text: Double Ring
+                  - listitem "Popular Shopping Ideas" [ref=f3e7115]:
+                    - link "Apply the filter Drawstring to narrow results" [ref=f3e7117] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338882031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_3&ds=v1%3AyS3lLgku6MeHIOb0esKh1CZSF%2BYOZZog%2BakoMF6bjok
+                      - checkbox [aria-hidden] [ref=f3e7120]
+                      - text: Drawstring
+                  - listitem "Popular Shopping Ideas" [ref=f3e7122]:
+                    - link "Apply the filter Hook and Bar to narrow results" [ref=f3e7124] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338890031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_4&ds=v1%3AXyMCU1iZ63hvRov5mgA1Nwcg16RvylZtMIXyLZdMKLw
+                      - checkbox [aria-hidden] [ref=f3e7127]
+                      - text: Hook and Bar
+                  - listitem "Popular Shopping Ideas" [ref=f3e7129]:
+                    - link "Apply the filter Hook and Eye to narrow results" [ref=f3e7131] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338887031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_5&ds=v1%3A8WtL71YPt21Ph5Vxmg8%2BL2oP27JnjlmeOtQBE0Kc2z8
+                      - checkbox [aria-hidden] [ref=f3e7134]
+                      - text: Hook and Eye
+                  - listitem "Popular Shopping Ideas" [ref=f3e7136]:
+                    - link "Apply the filter Hook and Loop to narrow results" [ref=f3e7138] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338885031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_6&ds=v1%3AZneUiJjuFjYfpps%2BNGngeM3grdwAsPxpZ2TUWdVeeks
+                      - checkbox [aria-hidden] [ref=f3e7141]
+                      - text: Hook and Loop
+                  - listitem "Popular Shopping Ideas" [ref=f3e7143]:
+                    - link "Apply the filter Magnetic to narrow results" [ref=f3e7145] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101015681996111%3A204338891031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=204338881031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101015681996111_7&ds=v1%3AfSWwNCnObw1WkBn7wk6Sa7Z3FBgfOYQ9pgzGuWrrZZU
+                      - checkbox [aria-hidden] [ref=f3e7148]
+                      - text: Magnetic
+                  - listitem [ref=f3e7150]:
+                    - button "See more, Closure Type" [ref=f3e7153] [cursor=pointer]: See more
+              - group [ref=f3e7155]:
+                - heading "Embellishment Feature" [level=2] [ref=f3e7156]
+                - list "Embellishment Feature" [ref=f3e7157]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7158]:
+                    - link "Apply the filter Lace to narrow results" [ref=f3e7160] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A28179708031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_1&ds=v1%3AJx17w5YbneNNglFaly0vmSscbncNQWCFaQoNY9oTV8k
+                      - checkbox [aria-hidden] [ref=f3e7163]
+                      - text: Lace
+                  - listitem "Popular Shopping Ideas" [ref=f3e7165]:
+                    - link "Apply the filter Sequin to narrow results" [ref=f3e7167] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A28179702031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_2&ds=v1%3A70Bkg0J18v3hBUFfFsLB%2Bmd8SBX%2BIrTao0V0ZqxiXsw
+                      - checkbox [aria-hidden] [ref=f3e7170]
+                      - text: Sequin
+                  - listitem "Popular Shopping Ideas" [ref=f3e7172]:
+                    - link "Apply the filter Bow to narrow results" [ref=f3e7174] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A65947324031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_3&ds=v1%3AiNO%2FIHrNFatPyC6T1Zi7oZPaoEGtNLL7We9nDVlg4Hk
+                      - checkbox [aria-hidden] [ref=f3e7177]
+                      - text: Bow
+                  - listitem "Popular Shopping Ideas" [ref=f3e7179]:
+                    - link "Apply the filter Glitter to narrow results" [ref=f3e7181] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A28179711031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_4&ds=v1%3AWi03t4Sh675wal3QBHorRe4B1EM5AsFN2LyRTyk3d%2BI
+                      - checkbox [aria-hidden] [ref=f3e7184]
+                      - text: Glitter
+                  - listitem "Popular Shopping Ideas" [ref=f3e7186]:
+                    - link "Apply the filter Bead to narrow results" [ref=f3e7188] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A28179696031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_5&ds=v1%3AesaMSx5g8hxp5vB3jmldUi8%2BjmvmXiJ6UIlS%2FqiHhfQ
+                      - checkbox [aria-hidden] [ref=f3e7191]
+                      - text: Bead
+                  - listitem "Popular Shopping Ideas" [ref=f3e7193]:
+                    - link "Apply the filter Buckle to narrow results" [ref=f3e7195] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A216959888031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_6&ds=v1%3A6B5yqGmi0cyrw0IdfOF6O0Ql6%2Bqlx2fRLXiOuhY9n1o
+                      - checkbox [aria-hidden] [ref=f3e7198]
+                      - text: Buckle
+                  - listitem "Popular Shopping Ideas" [ref=f3e7200]:
+                    - link "Apply the filter Crystal to narrow results" [ref=f3e7202] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-1003257316111%3A216959885031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=28179691031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-1003257316111_7&ds=v1%3AFDU3kn456iz98tJhLlKeTbTcY5bBEVX1xAOlFQCN88c
+                      - checkbox [aria-hidden] [ref=f3e7205]
+                      - text: Crystal
+                  - listitem [ref=f3e7207]:
+                    - button "See more, Embellishment Feature" [ref=f3e7210] [cursor=pointer]: See more
+              - group [ref=f3e7212]:
+                - heading "Country of Origin" [level=2] [ref=f3e7213]
+                - list "Country of Origin" [ref=f3e7214]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7215]:
+                    - link "Apply the filter India to narrow results" [ref=f3e7217] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_country_of_origin-bin%3AIN&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3AV5oEj8tLkKKa4h6Fh7F5OGktt50Fk2rSW25csw7ylgo
+                      - checkbox [aria-hidden] [ref=f3e7220]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f3e7222]:
+                    - link "Apply the filter United States to narrow results" [ref=f3e7224] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_country_of_origin-bin%3AUS&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3A%2FZxoTqx0%2F7pewdXdncbYlw3ivOeH6lDeCQSWf8OmDoM
+                      - checkbox [aria-hidden] [ref=f3e7227]
+                      - text: United States
+                  - listitem "Popular Shopping Ideas" [ref=f3e7229]:
+                    - link "Apply the filter China to narrow results" [ref=f3e7231] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_country_of_origin-bin%3ACN&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_country_of_origin-bin_3&ds=v1%3A%2BCrt%2FyK5hhwugdYQLG2hqLs9AONvQ65Lg8mZXl76avk
+                      - checkbox [aria-hidden] [ref=f3e7234]
+                      - text: China
+                  - listitem "Popular Shopping Ideas" [ref=f3e7236]:
+                    - link "Apply the filter Hong Kong to narrow results" [ref=f3e7238] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_country_of_origin-bin%3AHK&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_country_of_origin-bin_4&ds=v1%3AIgyodWrMWS9WW8iyAlCkyeJBLc9XqRPmZcG9b6%2Ffmn8
+                      - checkbox [aria-hidden] [ref=f3e7241]
+                      - text: Hong Kong
+                  - listitem "Popular Shopping Ideas" [ref=f3e7243]:
+                    - link "Apply the filter Bangladesh to narrow results" [ref=f3e7245] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_country_of_origin-bin%3ABD&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263484031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_country_of_origin-bin_5&ds=v1%3AHGAnDY1Ipl64Si%2BIHPomEjoHjfihch5JthWQn4G3wuA
+                      - checkbox [aria-hidden] [ref=f3e7248]
+                      - text: Bangladesh
+                  - listitem [ref=f3e7250]:
+                    - button "See more, Country of Origin" [ref=f3e7253] [cursor=pointer]: See more
+              - group [ref=f3e7255]:
+                - heading "UV Protection" [level=2] [ref=f3e7256]
+                - list "UV Protection" [ref=f3e7257]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7258]:
+                    - link "Apply the filter UPF 15 to narrow results" [ref=f3e7260] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263501031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_1&ds=v1%3A5bzPjJsNRlFBglbXmlA27Wtv%2BNB5hcHHiRtSl6fuBI8
+                      - checkbox [aria-hidden] [ref=f3e7263]
+                      - text: UPF 15
+                  - listitem "Popular Shopping Ideas" [ref=f3e7265]:
+                    - link "Apply the filter UPF 25 to narrow results" [ref=f3e7267] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263496031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_2&ds=v1%3ApMdkgYqICuFjwz7urL484GpqcirZUFetyKCjXK9qB%2B8
+                      - checkbox [aria-hidden] [ref=f3e7270]
+                      - text: UPF 25
+                  - listitem "Popular Shopping Ideas" [ref=f3e7272]:
+                    - link "Apply the filter UPF 30 to narrow results" [ref=f3e7274] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263495031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_3&ds=v1%3ANHIQkrDWESfAK%2FvJVHVa%2FocXkj8HgK%2FWOUcIss1g5So
+                      - checkbox [aria-hidden] [ref=f3e7277]
+                      - text: UPF 30
+                  - listitem "Popular Shopping Ideas" [ref=f3e7279]:
+                    - link "Apply the filter UPF 40 to narrow results" [ref=f3e7281] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263499031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_4&ds=v1%3A5nytJMZhq5jM0ep%2FI44y2s1kqYSSzCSYQumh62sHfLw
+                      - checkbox [aria-hidden] [ref=f3e7284]
+                      - text: UPF 40
+                  - listitem "Popular Shopping Ideas" [ref=f3e7286]:
+                    - link "Apply the filter UPF 50 to narrow results" [ref=f3e7288] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263498031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_5&ds=v1%3A9aL8HKR9oGSVE2cnhldcBviS43awCOXsEetr9lD9m%2FM
+                      - checkbox [aria-hidden] [ref=f3e7291]
+                      - text: UPF 50
+                  - listitem "Popular Shopping Ideas" [ref=f3e7293]:
+                    - link "Apply the filter UPF 50+ to narrow results" [ref=f3e7295] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_g-101017404099111%3A215263493031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=215263492031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_g-101017404099111_6&ds=v1%3AFXEJnlFl74pgQjznCThuR4lhqxiwNkRIdpmIkp9WocA
+                      - checkbox [aria-hidden] [ref=f3e7298]
+                      - text: UPF 50+
+              - group [ref=f3e7300]:
+                - heading "Customizable Products" [level=2] [ref=f3e7301]
+                - list "Customizable Products" [ref=f3e7302]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e7303]:
+                    - link "Apply the filter Customizable to narrow results" [ref=f3e7305] [cursor=pointer]:
+                      - /url: /s?k=dresses+for+women+western&rh=p_n_customizable_template_name%3A206762212031&dc&crid=CSIVW4NLTG2W&qid=1795524076&rnid=206762211031&sprefix=dress%2Caps%2C886&ref=sr_nr_p_n_customizable_template_name_1&ds=v1%3AG7wZZ1RU1tGrE%2FftjF%2FFy8grxmZf4blE8SqqvJDXCC4
+                      - checkbox [aria-hidden] [ref=f3e7308]
+                      - text: Customizable
+            - generic [ref=f3e7313]:
+              - iframe [ref=f3e7314]:
+                - region "Sponsored ad from Yash Gallery" [ref=f5e3]:
+                  - link "Yash Gallery Yash Gallery Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations 81% off Limited time deal ₹539.00 List price was ₹2,899.00 Eligible for Amazon Prime." [ref=f5e4] [cursor=pointer]:
+                    - generic [ref=f5e5]:
+                      - img "Yash Gallery" [ref=f5e12]
+                      - img "Yash Gallery Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations" [ref=f5e20]
+                      - generic [ref=f5e21]:
+                        - generic [ref=f5e22]: Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations
+                        - generic [ref=f5e24]:
+                          - generic [ref=f5e27]:
+                            - generic [ref=f5e28]: 81% off
+                            - generic [ref=f5e31]: Limited time deal
+                          - generic [ref=f5e36]:
+                            - generic [ref=f5e37]: ₹539.00
+                            - generic [aria-hidden] [ref=f5e38]:
+                              - generic [ref=f5e39]: ₹
+                              - generic [ref=f5e40]: "539"
+                              - generic [ref=f5e41]: "00"
+                            - generic [ref=f5e42]:
+                              - generic [ref=f5e43]: List price was ₹2,899.00
+                              - generic [aria-hidden] [ref=f5e44]: ₹2,899.00
+                              - img "Eligible for Amazon Prime." [ref=f5e46]
+              - button "Leave feedback on Sponsored advertisement" [ref=f3e7316] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f3e7317]: Sponsored
+            - generic [ref=f3e7322]:
+              - iframe [ref=f3e7323]:
+                - region "Sponsored ad from Yash Gallery" [ref=f6e3]:
+                  - link "Yash Gallery Yash Gallery Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations 81% off Limited time deal ₹539.00 List price was ₹2,899.00 Eligible for Amazon Prime." [ref=f6e4] [cursor=pointer]:
+                    - generic [ref=f6e5]:
+                      - img "Yash Gallery" [ref=f6e12]
+                      - img "Yash Gallery Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations" [ref=f6e20]
+                      - generic [ref=f6e21]:
+                        - generic [ref=f6e22]: Women’s Geometric Print Adjustable Spaghetti Straps A-Line Midi Dress | Lightweight Summer Dress with Frill Hem | Casual for Office, Brunch & Vacations
+                        - generic [ref=f6e24]:
+                          - generic [ref=f6e27]:
+                            - generic [ref=f6e28]: 81% off
+                            - generic [ref=f6e31]: Limited time deal
+                          - generic [ref=f6e36]:
+                            - generic [ref=f6e37]: ₹539.00
+                            - generic [aria-hidden] [ref=f6e38]:
+                              - generic [ref=f6e39]: ₹
+                              - generic [ref=f6e40]: "539"
+                              - generic [ref=f6e41]: "00"
+                            - generic [ref=f6e42]:
+                              - generic [ref=f6e43]: List price was ₹2,899.00
+                              - generic [aria-hidden] [ref=f6e44]: ₹2,899.00
+                              - img "Eligible for Amazon Prime." [ref=f6e46]
+              - button "Leave feedback on Sponsored advertisement" [ref=f3e7325] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f3e7326]: Sponsored
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=f3e7328]:
+    - button "Back to top" [ref=f3e7329] [cursor=pointer]
+    - generic [ref=f3e7331]:
+      - generic [ref=f3e7332]:
+        - heading "Get to Know Us" [level=6] [ref=f3e7333]
+        - list [ref=f3e7334]:
+          - listitem [ref=f3e7335]:
+            - link "About Amazon" [ref=f3e7336] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f3e7337]:
+            - link "Careers" [ref=f3e7338] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=f3e7339]:
+            - link "Press Releases" [ref=f3e7340] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f3e7341]:
+            - link "Amazon Science" [ref=f3e7342] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f3e7344]:
+        - heading "Connect with Us" [level=6] [ref=f3e7345]
+        - list [ref=f3e7346]:
+          - listitem [ref=f3e7347]:
+            - link "Facebook" [ref=f3e7348] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=f3e7349]:
+            - link "Twitter" [ref=f3e7350] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=f3e7351]:
+            - link "Instagram" [ref=f3e7352] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=f3e7354]:
+        - heading "Make Money with Us" [level=6] [ref=f3e7355]
+        - list [ref=f3e7356]:
+          - listitem [ref=f3e7357]:
+            - link "Sell on Amazon" [ref=f3e7358] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=f3e7359]:
+            - link "Sell under Amazon Accelerator" [ref=f3e7360] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=f3e7361]:
+            - link "Protect and Build Your Brand" [ref=f3e7362] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=f3e7363]:
+            - link "Amazon Global Selling" [ref=f3e7364] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=f3e7365]:
+            - link "Supply to Amazon" [ref=f3e7366] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=f3e7367]:
+            - link "Become an Affiliate" [ref=f3e7368] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=f3e7369]:
+            - link "Fulfilment by Amazon" [ref=f3e7370] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=f3e7371]:
+            - link "Advertise Your Products" [ref=f3e7372] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=f3e7373]:
+            - link "Amazon Pay on Merchants" [ref=f3e7374] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+      - generic [ref=f3e7376]:
+        - heading "Let Us Help You" [level=6] [ref=f3e7377]
+        - list [ref=f3e7378]:
+          - listitem [ref=f3e7379]:
+            - link "Your Account" [ref=f3e7380] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f3e7381]:
+            - link "Returns Centre" [ref=f3e7382] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f3e7383]:
+            - link "Recalls and Product Safety Alerts" [ref=f3e7384] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=f3e7385]:
+            - link "100% Purchase Protection" [ref=f3e7386] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=f3e7387]:
+            - link "Amazon App Download" [ref=f3e7388] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=f3e7389]:
+            - link "Help" [ref=f3e7390] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=f3e7392]:
+      - link "Amazon India Home" [ref=f3e7395] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=f3e7398]:
+        - generic [ref=f3e7399]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f3e7400] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f3e7402]: English
+          - button "Expand to Change Language or Country" [ref=f3e7403] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=f3e7404] [cursor=pointer]:
+          - generic [ref=f3e7406]: India
+    - generic "More on Amazon" [ref=f3e7407]:
+      - generic "More on Amazon" [ref=f3e7408]:
+        - list [ref=f3e7409]:
+          - listitem [ref=f3e7410]:
+            - link [ref=f3e7411] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=f3e7412]
+              - generic [ref=f3e7413]: Books, art& collectibles
+          - listitem [aria-hidden] [ref=f3e7414]
+          - listitem [ref=f3e7415]:
+            - link [ref=f3e7416] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f3e7417]
+              - generic [ref=f3e7418]: Scalable CloudComputing Services
+          - listitem [aria-hidden] [ref=f3e7419]
+          - listitem [ref=f3e7420]:
+            - link [ref=f3e7421] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=f3e7422]
+              - generic [ref=f3e7423]: DownloadAudio Books
+          - listitem [aria-hidden] [ref=f3e7424]
+          - listitem [ref=f3e7425]:
+            - link [ref=f3e7426] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=f3e7427]
+              - generic [ref=f3e7428]: Movies, TV& Celebrities
+        - list [ref=f3e7429]:
+          - listitem [ref=f3e7430]:
+            - link [ref=f3e7431] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=f3e7432]
+              - generic [ref=f3e7433]: DesignerFashion Brands
+          - listitem [aria-hidden] [ref=f3e7434]
+          - listitem [ref=f3e7435]:
+            - link [ref=f3e7436] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=f3e7437]
+              - generic [ref=f3e7438]: Everything ForYour Business
+          - listitem [aria-hidden] [ref=f3e7439]
+          - listitem [ref=f3e7440]:
+            - link "Amazon Music Stream millions of songs" [ref=f3e7441] [cursor=pointer]:
+              - /url: /music/player?ref=footer_apm
+              - heading "Amazon Music" [level=5] [ref=f3e7442]
+              - generic [ref=f3e7443]: Stream millions of songs
+          - listitem [aria-hidden] [ref=f3e7444]
+          - listitem [aria-hidden] [ref=f3e7445]
+    - generic [ref=f3e7446]:
+      - list [ref=f3e7447]:
+        - listitem [ref=f3e7448]:
+          - link "Conditions of Use & Sale" [ref=f3e7449] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=f3e7450]:
+          - link "Privacy Notice" [ref=f3e7451] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=f3e7452]:
+          - link "Interest-Based Ads" [ref=f3e7453] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=f3e7454]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=f3e7456]:
+    - iframe [ref=f8e2]
+```
+
+# Test source
+
+```ts
+  1  | // use npx playwright codegen to run codegen to record video in browser and locator generates
+  2  | //npx playwright codegen url
+  3  | //npx playwright codegen --output=acgn.spec.ts https://www.amazon.in/ 
+  4  | //npx playwright codegen -o or --output= tests/aman.spec.ts https://www.amazon.in/
+  5  | //codegen
+  6  | 
+  7  | 
+  8  | 
+  9  | 
+  10 | import { test, expect } from '@playwright/test';
+  11 | 
+  12 | test('test1', async ({ page }) => {
+  13 |   await page.goto('https://www.amazon.in/');
+  14 |   await expect(page.getByRole('searchbox', { name: 'Search Amazon.in' })).toBeVisible();
+  15 |   await page.getByRole('searchbox', { name: 'Search Amazon.in' }).click();
+  16 |   await page.getByRole('searchbox', { name: 'Search Amazon.in' }).fill('dress');
+  17 |   await page.getByRole('button', { name: 'dresses for women western' }).click();
+> 18 |   await page.getByRole('link', { name: 'Apply the filter Get It Today' }).click();
+     |                                                                           ^ Error: locator.click: Test timeout of 30000ms exceeded.
+  19 |   const page1Promise = page.waitForEvent('popup');
+  20 |   await page.locator('.a-link-normal', { hasText: 'Get It Today' }).first().click();
+  21 |   const page1 = await page1Promise;
+  22 |   await page.locator('#a-autoid-91-announce').click();
+  23 |   await page.getByRole('button', { name: 'Add to cart' }).click();
+  24 |   await page.getByRole('link', { name: 'Go to Cart' }).click();
+  25 |   await page.getByRole('button', { name: 'Proceed to Buy Buy Amazon' }).click();
+  26 | });
+```
