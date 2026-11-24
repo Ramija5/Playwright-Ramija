@@ -78,7 +78,7 @@ test('clickonautomobile',async({page})=>{
     const testdata= reader.readExcel(xlfilepath,sheetname);
     console.log(testdata);
 */
-test.only('truckinsurance',async({page,HomePage,InsurantDataPage,ProductDataPage,PricePage,QuotePage, VehicleDataPage})=>{
+test('truckinsurance',async({page,HomePage,InsurantDataPage,ProductDataPage,PricePage,QuotePage, VehicleDataPage})=>{
     await HomePage.navigatetoapp();
     await HomePage.clicktruck();
 
