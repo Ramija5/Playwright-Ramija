@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 import {db} from '../database/dbconnection';
-import {Queryuery} from 'pg';
+import {Query} from 'pg';
 
 
 test('dbops',async()=>{
