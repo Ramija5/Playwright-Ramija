@@ -3,12 +3,13 @@
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\node_modules\\@playwright\\test\\cli.js",
-      "test"
+      "test",
+      "dbops.spec.ts"
     ],
     "configFile": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\playwright.config.ts",
     "rootDir": "C:/Users/rpore/Desktop/PlaywrightProject/Playwright Project 8pm Oct2026/tests",
     "failOnFlakyTests": false,
-    "forbidOnly": true,
+    "forbidOnly": false,
     "fullyParallel": true,
     "globalSetup": null,
     "globalTeardown": null,
@@ -17,59 +18,35 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "ci": {
-        "commitHref": "http://localhost:8080/job/jenkinsPlaywright1/2/"
-      },
-      "gitCommit": {
-        "shortHash": "58f0f79",
-        "hash": "58f0f7936a39469fdd0b11193f830829723c6883",
-        "subject": "commit nw",
-        "body": "commit nw\n",
-        "author": {
-          "name": "Shakeera1232",
-          "email": "118653705+Shakeera1232@users.noreply.github.com",
-          "time": 1795529844000
-        },
-        "committer": {
-          "name": "Shakeera1232",
-          "email": "118653705+Shakeera1232@users.noreply.github.com",
-          "time": 1795529844000
-        },
-        "branch": "main"
-      },
-      "actualWorkers": 1
+      "actualWorkers": 2
     },
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Users/rpore/Desktop/PlaywrightProject/Playwright Project 8pm Oct2026/test-results",
         "repeatEach": 1,
-        "retries": 2,
+        "retries": 0,
         "metadata": {
-          "ci": {
-            "commitHref": "http://localhost:8080/job/jenkinsPlaywright1/2/"
-          },
-          "gitCommit": {
-            "shortHash": "58f0f79",
-            "hash": "58f0f7936a39469fdd0b11193f830829723c6883",
-            "subject": "commit nw",
-            "body": "commit nw\n",
-            "author": {
-              "name": "Shakeera1232",
-              "email": "118653705+Shakeera1232@users.noreply.github.com",
-              "time": 1795529844000
-            },
-            "committer": {
-              "name": "Shakeera1232",
-              "email": "118653705+Shakeera1232@users.noreply.github.com",
-              "time": 1795529844000
-            },
-            "branch": "main"
-          },
-          "actualWorkers": 1
+          "actualWorkers": 2
         },
         "id": "firefox",
         "name": "firefox",
+        "testDir": "C:/Users/rpore/Desktop/PlaywrightProject/Playwright Project 8pm Oct2026/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/rpore/Desktop/PlaywrightProject/Playwright Project 8pm Oct2026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
         "testDir": "C:/Users/rpore/Desktop/PlaywrightProject/Playwright Project 8pm Oct2026/tests",
         "testIgnore": [],
         "testMatch": [
@@ -84,29 +61,9 @@
         "grepInvert": null,
         "outputDir": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results",
         "repeatEach": 1,
-        "retries": 2,
+        "retries": 0,
         "metadata": {
-          "ci": {
-            "commitHref": "http://localhost:8080/job/jenkinsPlaywright1/2/"
-          },
-          "gitCommit": {
-            "shortHash": "58f0f79",
-            "hash": "58f0f7936a39469fdd0b11193f830829723c6883",
-            "subject": "commit nw",
-            "body": "commit nw\n",
-            "author": {
-              "name": "Shakeera1232",
-              "email": "118653705+Shakeera1232@users.noreply.github.com",
-              "time": 1795529844000
-            },
-            "committer": {
-              "name": "Shakeera1232",
-              "email": "118653705+Shakeera1232@users.noreply.github.com",
-              "time": 1795529844000
-            },
-            "branch": "main"
-          },
-          "actualWorkers": 1
+          "actualWorkers": 2
         },
         "name": "firefox",
         "testDir": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests",
@@ -136,6 +93,44 @@
         "dependencies": [],
         "ignoreSnapshots": false,
         "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "Mobile Chrome",
+        "testDir": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests",
+        "snapshotDir": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://sampleapp.tricentis.com/101/index.php",
+          "trace": "on-first-retry",
+          "video": "on",
+          "screenshot": "on",
+          "userAgent": "Mozilla/5.0 (Linux; Android 11; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Mobile Safari/537.36",
+          "viewport": {
+            "width": 393,
+            "height": 727
+          },
+          "screen": {
+            "width": 393,
+            "height": 851
+          },
+          "deviceScaleFactor": 2.75,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "Mobile Chrome"
       }
     ],
     "quiet": false,
@@ -184,18 +179,18 @@
     "updateSnapshots": "default",
     "updateSourceMethod": "patch",
     "version": "1.64.1",
-    "workers": 1,
+    "workers": 4,
     "webServer": null
   },
   "suites": [
     {
-      "title": "amazoncodegen.spec.ts",
-      "file": "amazoncodegen.spec.ts",
+      "title": "dbops.spec.ts",
+      "file": "dbops.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "test1",
+          "title": "dbops",
           "ok": true,
           "tags": [],
           "tests": [
@@ -209,222 +204,55 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 36774,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\amazoncodegen.spec.ts",
-                        "column": 21,
-                        "line": 41
-                      },
-                      "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.amazon.in/gp/cart/view.html\", waiting until \"load\"\u001b[22m\n\n\n  39 |     /[1-9]\\d* items? in cart/i,\n  40 |   );\n> 41 |   await productPage.goto('https://www.amazon.in/gp/cart/view.html');\n     |                     ^\n  42 |   await expect(productPage.getByRole('heading', { name: 'Your Amazon Cart is empty' })).toBeHidden();\n  43 |   await productPage.getByRole('button', { name: /Proceed to Buy/i }).click();\n  44 | });\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\amazoncodegen.spec.ts:41:21"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 145,
+                  "errors": [],
                   "stdout": [
                     {
-                      "text": "Get It Today filter is not available for these search results; continuing without it.\n"
+                      "text": "[ { emp_id: \u001b[33m111\u001b[39m, emp_name: \u001b[32m'ramijaasia'\u001b[39m, emp_desc: \u001b[32m'job'\u001b[39m } ]\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-02T19:05:55.876Z",
+                  "startTime": "2026-12-03T17:48:12.807Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox\\test-failed-2.png"
-                    },
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox\\video.webm"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox\\video-1.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox\\error-context.md"
-                    }
-                  ]
-                },
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "585e792158ba09acd835-7839432500d92a809b65",
+          "file": "dbops.spec.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "dbops",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Mobile Chrome",
+              "projectName": "Mobile Chrome",
+              "results": [
                 {
                   "workerIndex": 1,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 45778,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\amazoncodegen.spec.ts",
-                        "column": 21,
-                        "line": 41
-                      },
-                      "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.amazon.in/gp/cart/view.html\", waiting until \"load\"\u001b[22m\n\n\n  39 |     /[1-9]\\d* items? in cart/i,\n  40 |   );\n> 41 |   await productPage.goto('https://www.amazon.in/gp/cart/view.html');\n     |                     ^\n  42 |   await expect(productPage.getByRole('heading', { name: 'Your Amazon Cart is empty' })).toBeHidden();\n  43 |   await productPage.getByRole('button', { name: /Proceed to Buy/i }).click();\n  44 | });\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\amazoncodegen.spec.ts:41:21"
-                    }
-                  ],
-                  "stdout": [
-                    {
-                      "text": "Get It Today filter is not available for these search results; continuing without it.\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 1,
-                  "startTime": "2026-12-02T19:06:37.921Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\test-failed-2.png"
-                    },
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\video-1.webm"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry1\\trace.zip"
-                    }
-                  ]
-                },
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 26030,
+                  "duration": 85,
                   "errors": [],
                   "stdout": [
                     {
-                      "text": "Get It Today filter is not available for these search results; continuing without it.\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 2,
-                  "startTime": "2026-12-02T19:07:32.385Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry2\\test-finished-1.png"
-                    },
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry2\\test-finished-2.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry2\\video.webm"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\amazoncodegen-test1-firefox-retry2\\video-1.webm"
-                    }
-                  ]
-                }
-              ],
-              "status": "flaky"
-            }
-          ],
-          "id": "03b831d5113871aab7de-f17217a9ca76ed144305",
-          "file": "amazoncodegen.spec.ts",
-          "line": 12,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "apitesting.spec.ts",
-      "file": "apitesting.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "Get the Calculator",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 978,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "Response text: <?xml version=\"1.0\" encoding=\"utf-8\"?><wsdl:definitions name=\"CalculatorService\" targetNamespace=\"http://CalculatorService\" xmlns:wsdl=\"http://schemas.xmlsoap.org/wsdl/\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:wsp=\"http://schemas.xmlsoap.org/ws/2004/09/policy\" xmlns:wsu=\"http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd\" xmlns:wsa=\"http://schemas.xmlsoap.org/ws/2004/08/addressing\" xmlns:wsap=\"http://schemas.xmlsoap.org/ws/2004/08/addressing/policy\" xmlns:wsa10=\"http://www.w3.org/2005/08/addressing\" xmlns:wsaw=\"http://www.w3.org/2006/05/addressing/wsdl\" xmlns:wsam=\"http://www.w3.org/2007/05/addressing/metadata\" xmlns:wsx=\"http://schemas.xmlsoap.org/ws/2004/09/mex\" xmlns:msc=\"http://schemas.microsoft.com/ws/2005/12/wsdl/contract\" xmlns:soapenc=\"http://schemas.xmlsoap.org/soap/encoding/\" xmlns:soap12=\"http://schemas.xmlsoap.org/wsdl/soap12/\" xmlns:soap=\"http://schemas.xmlsoap.org/wsdl/soap/\" xmlns:tns=\"http://CalculatorService\"><wsdl:types><xs:schema elementFormDefault=\"qualified\" targetNamespace=\"http://CalculatorService\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"><xs:element name=\"Add\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"n1\" type=\"xs:int\"/><xs:element minOccurs=\"0\" name=\"n2\" type=\"xs:int\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"AddResponse\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"AddResult\" type=\"xs:int\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"Divide\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"n1\" type=\"xs:float\"/><xs:element minOccurs=\"0\" name=\"n2\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"DivideResponse\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"DivideResult\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"Multiply\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"n1\" type=\"xs:float\"/><xs:element minOccurs=\"0\" name=\"n2\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"MultiplyResponse\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"MultiplyResult\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"Subtract\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"n1\" type=\"xs:float\"/><xs:element minOccurs=\"0\" name=\"n2\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element><xs:element name=\"SubtractResponse\"><xs:complexType><xs:sequence><xs:element minOccurs=\"0\" name=\"SubtractResult\" type=\"xs:float\"/></xs:sequence></xs:complexType></xs:element></xs:schema><xs:schema attributeFormDefault=\"qualified\" elementFormDefault=\"qualified\" targetNamespace=\"http://schemas.microsoft.com/2003/10/Serialization/\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:tns=\"http://schemas.microsoft.com/2003/10/Serialization/\"><xs:element name=\"anyType\" nillable=\"true\" type=\"xs:anyType\"/><xs:element name=\"anyURI\" nillable=\"true\" type=\"xs:anyURI\"/><xs:element name=\"base64Binary\" nillable=\"true\" type=\"xs:base64Binary\"/><xs:element name=\"boolean\" nillable=\"true\" type=\"xs:boolean\"/><xs:element name=\"byte\" nillable=\"true\" type=\"xs:byte\"/><xs:element name=\"dateTime\" nillable=\"true\" type=\"xs:dateTime\"/><xs:element name=\"decimal\" nillable=\"true\" type=\"xs:decimal\"/><xs:element name=\"double\" nillable=\"true\" type=\"xs:double\"/><xs:element name=\"float\" nillable=\"true\" type=\"xs:float\"/><xs:element name=\"int\" nillable=\"true\" type=\"xs:int\"/><xs:element name=\"long\" nillable=\"true\" type=\"xs:long\"/><xs:element name=\"QName\" nillable=\"true\" type=\"xs:QName\"/><xs:element name=\"short\" nillable=\"true\" type=\"xs:short\"/><xs:element name=\"string\" nillable=\"true\" type=\"xs:string\"/><xs:element name=\"unsignedByte\" nillable=\"true\" type=\"xs:unsignedByte\"/><xs:element name=\"unsignedInt\" nillable=\"true\" type=\"xs:unsignedInt\"/><xs:element name=\"unsignedLong\" nillable=\"true\" type=\"xs:unsignedLong\"/><xs:element name=\"unsignedShort\" nillable=\"true\" type=\"xs:unsignedShort\"/><xs:element name=\"char\" nillable=\"true\" type=\"tns:char\"/><xs:simpleType name=\"char\"><xs:restriction base=\"xs:int\"/></xs:simpleType><xs:element name=\"duration\" nillable=\"true\" type=\"tns:duration\"/><xs:simpleType name=\"duration\"><xs:restriction base=\"xs:duration\"><xs:pattern value=\"\\-?P(\\d*D)?(T(\\d*H)?(\\d*M)?(\\d*(\\.\\d*)?S)?)?\"/><xs:minInclusive value=\"-P10675199DT2H48M5.4775808S\"/><xs:maxInclusive value=\"P10675199DT2H48M5.4775807S\"/></xs:restriction></xs:simpleType><xs:element name=\"guid\" nillable=\"true\" type=\"tns:guid\"/><xs:simpleType name=\"guid\"><xs:restriction base=\"xs:string\"><xs:pattern value=\"[\\da-fA-F]{8}-[\\da-fA-F]{4}-[\\da-fA-F]{4}-[\\da-fA-F]{4}-[\\da-fA-F]{12}\"/></xs:restriction></xs:simpleType><xs:attribute name=\"FactoryType\" type=\"xs:QName\"/><xs:attribute name=\"Id\" type=\"xs:ID\"/><xs:attribute name=\"Ref\" type=\"xs:IDREF\"/><xs:simpleType name=\"dateOnly\"><xs:restriction base=\"xs:date\"><xs:pattern value=\"([0-9]{4})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])\"/></xs:restriction></xs:simpleType><xs:simpleType name=\"timeOnly\"><xs:restriction base=\"xs:time\"><xs:pattern value=\"([01][0-9]|2[0-3]):([0-5][0-9])(:([0-5][0-9])(\\.[0-9]{1,7})?)?\"/></xs:restriction></xs:simpleType></xs:schema></wsdl:types><wsdl:message name=\"ICalculator_Add_InputMessage\"><wsdl:part name=\"parameters\" element=\"tns:Add\"/></wsdl:message><wsdl:message name=\"ICalculator_Add_OutputMessage\"><wsdl:part name=\"parameters\" element=\"tns:AddResponse\"/></wsdl:message><wsdl:message name=\"ICalculator_Divide_InputMessage\"><wsdl:part name=\"parameters\" element=\"tns:Divide\"/></wsdl:message><wsdl:message name=\"ICalculator_Divide_OutputMessage\"><wsdl:part name=\"parameters\" element=\"tns:DivideResponse\"/></wsdl:message><wsdl:message name=\"ICalculator_Multiply_InputMessage\"><wsdl:part name=\"parameters\" element=\"tns:Multiply\"/></wsdl:message><wsdl:message name=\"ICalculator_Multiply_OutputMessage\"><wsdl:part name=\"parameters\" element=\"tns:MultiplyResponse\"/></wsdl:message><wsdl:message name=\"ICalculator_Subtract_InputMessage\"><wsdl:part name=\"parameters\" element=\"tns:Subtract\"/></wsdl:message><wsdl:message name=\"ICalculator_Subtract_OutputMessage\"><wsdl:part name=\"parameters\" element=\"tns:SubtractResponse\"/></wsdl:message><wsdl:portType name=\"ICalculator\"><wsdl:operation name=\"Add\"><wsdl:input wsaw:Action=\"http://CalculatorService/ICalculator/Add\" message=\"tns:ICalculator_Add_InputMessage\"/><wsdl:output wsaw:Action=\"http://CalculatorService/ICalculator/AddResponse\" message=\"tns:ICalculator_Add_OutputMessage\"/></wsdl:operation><wsdl:operation name=\"Divide\"><wsdl:input wsaw:Action=\"http://CalculatorService/ICalculator/Divide\" message=\"tns:ICalculator_Divide_InputMessage\"/><wsdl:output wsaw:Action=\"http://CalculatorService/ICalculator/DivideResponse\" message=\"tns:ICalculator_Divide_OutputMessage\"/></wsdl:operation><wsdl:operation name=\"Multiply\"><wsdl:input wsaw:Action=\"http://CalculatorService/ICalculator/Multiply\" message=\"tns:ICalculator_Multiply_InputMessage\"/><wsdl:output wsaw:Action=\"http://CalculatorService/ICalculator/MultiplyResponse\" message=\"tns:ICalculator_Multiply_OutputMessage\"/></wsdl:operation><wsdl:operation name=\"Subtract\"><wsdl:input wsaw:Action=\"http://CalculatorService/ICalculator/Subtract\" message=\"tns:ICalculator_Subtract_InputMessage\"/><wsdl:output wsaw:Action=\"http://CalculatorService/ICalculator/SubtractResponse\" message=\"tns:ICalculator_Subtract_OutputMessage\"/></wsdl:operation></wsdl:portType><wsdl:binding name=\"BasicHttpBinding_ICalculator\" type=\"tns:ICalculator\"><soap:binding transport=\"http://schemas.xmlsoap.org/soap/http\"/><wsdl:operation name=\"Add\"><soap:operation soapAction=\"http://CalculatorService/ICalculator/Add\" style=\"document\"/><wsdl:input><soap:body use=\"literal\"/></wsdl:input><wsdl:output><soap:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Divide\"><soap:operation soapAction=\"http://CalculatorService/ICalculator/Divide\" style=\"document\"/><wsdl:input><soap:body use=\"literal\"/></wsdl:input><wsdl:output><soap:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Multiply\"><soap:operation soapAction=\"http://CalculatorService/ICalculator/Multiply\" style=\"document\"/><wsdl:input><soap:body use=\"literal\"/></wsdl:input><wsdl:output><soap:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Subtract\"><soap:operation soapAction=\"http://CalculatorService/ICalculator/Subtract\" style=\"document\"/><wsdl:input><soap:body use=\"literal\"/></wsdl:input><wsdl:output><soap:body use=\"literal\"/></wsdl:output></wsdl:operation></wsdl:binding><wsdl:binding name=\"CustomBinding_ICalculator\" type=\"tns:ICalculator\"><soap12:binding transport=\"http://schemas.xmlsoap.org/soap/http\"/><wsdl:operation name=\"Add\"><soap12:operation soapAction=\"http://CalculatorService/ICalculator/Add\" style=\"document\"/><wsdl:input><soap12:body use=\"literal\"/></wsdl:input><wsdl:output><soap12:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Divide\"><soap12:operation soapAction=\"http://CalculatorService/ICalculator/Divide\" style=\"document\"/><wsdl:input><soap12:body use=\"literal\"/></wsdl:input><wsdl:output><soap12:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Multiply\"><soap12:operation soapAction=\"http://CalculatorService/ICalculator/Multiply\" style=\"document\"/><wsdl:input><soap12:body use=\"literal\"/></wsdl:input><wsdl:output><soap12:body use=\"literal\"/></wsdl:output></wsdl:operation><wsdl:operation name=\"Subtract\"><soap12:operation soapAction=\"http://CalculatorService/ICalculator/Subtract\" style=\"document\"/><wsdl:input><soap12:body use=\"literal\"/></wsdl:input><wsdl:output><soap12:body use=\"literal\"/></wsdl:output></wsdl:operation></wsdl:binding><wsdl:service name=\"CalculatorService\"><wsdl:port name=\"BasicHttpBinding_ICalculator\" binding=\"tns:BasicHttpBinding_ICalculator\"><soap:address location=\"https://webservice.toscacloud.com/soap11/Calculator.svc\"/></wsdl:port><wsdl:port name=\"CustomBinding_ICalculator\" binding=\"tns:CustomBinding_ICalculator\"><soap12:address location=\"https://webservice.toscacloud.com/soap12/Calculator.svc\"/></wsdl:port><wsdl:port name=\"BasicHttpBinding_ICalculator1\" binding=\"tns:BasicHttpBinding_ICalculator\"><soap:address location=\"https://webservice.toscacloud.com/ssl/Calculator.svc\"/></wsdl:port></wsdl:service></wsdl:definitions>\n"
-                    },
-                    {
-                      "text": "Status: \u001b[33m200\u001b[39m\n"
-                    },
-                    {
-                      "text": "OK: \u001b[33mtrue\u001b[39m\n"
-                    },
-                    {
-                      "text": "Status Text: OK\n"
-                    },
-                    {
-                      "text": "Headers: {\n  \u001b[32m'content-type'\u001b[39m: \u001b[32m'text/xml; charset=UTF-8'\u001b[39m,\n  date: \u001b[32m'Wed, 02 Dec 2026 19:07:59 GMT'\u001b[39m,\n  \u001b[32m'content-encoding'\u001b[39m: \u001b[32m'gzip'\u001b[39m,\n  \u001b[32m'set-cookie'\u001b[39m: \u001b[32m'ARRAffinity=a49e0f8ab240b39b4907e637cfb2809cc16b82d0b7fafe7739b53cea268e3195;Path=/;HttpOnly;Secure;Domain=webservice.toscacloud.com\\n'\u001b[39m +\n    \u001b[32m'ARRAffinitySameSite=a49e0f8ab240b39b4907e637cfb2809cc16b82d0b7fafe7739b53cea268e3195;Path=/;HttpOnly;SameSite=None;Secure;Domain=webservice.toscacloud.com'\u001b[39m,\n  \u001b[32m'transfer-encoding'\u001b[39m: \u001b[32m'chunked'\u001b[39m,\n  vary: \u001b[32m'Accept-Encoding'\u001b[39m,\n  \u001b[32m'content-security-policy'\u001b[39m: \u001b[32m\"default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'\"\u001b[39m,\n  \u001b[32m'x-frame-options'\u001b[39m: \u001b[32m'DENY'\u001b[39m,\n  \u001b[32m'x-content-type-options'\u001b[39m: \u001b[32m'nosniff'\u001b[39m\n}\n"
-                    },
-                    {
-                      "text": "Body: Promise { \u001b[36m<pending>\u001b[39m }\n"
+                      "text": "[ { emp_id: \u001b[33m111\u001b[39m, emp_name: \u001b[32m'ramijaasia'\u001b[39m, emp_desc: \u001b[32m'job'\u001b[39m } ]\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-02T19:07:59.450Z",
+                  "startTime": "2026-12-03T17:48:12.854Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -432,586 +260,9 @@
               "status": "expected"
             }
           ],
-          "id": "9e14a593e22fd0b5feae-70484a936cf97127ba95",
-          "file": "apitesting.spec.ts",
-          "line": 7,
-          "column": 5
-        },
-        {
-          "title": "Post New Coffee to the Server",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 798,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "status \u001b[33m200\u001b[39m\n"
-                    },
-                    {
-                      "text": "Responce Body {\n  description: \u001b[32m'new Coffee Details in HYD'\u001b[39m,\n  id: \u001b[33m258\u001b[39m,\n  name: \u001b[32m'BlackCoffeee'\u001b[39m\n}\n"
-                    },
-                    {
-                      "text": "Description:  new Coffee Details in HYD\n"
-                    },
-                    {
-                      "text": "Dynamic ID:  \u001b[33m258\u001b[39m\n"
-                    },
-                    {
-                      "text": "name: BlackCoffeee\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:08:00.468Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "9e14a593e22fd0b5feae-b63cd872295541045ba5",
-          "file": "apitesting.spec.ts",
-          "line": 22,
-          "column": 5
-        },
-        {
-          "title": "Get All Coffee from the Server",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 733,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "status \u001b[33m200\u001b[39m\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:08:01.309Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "9e14a593e22fd0b5feae-469782d66193d2608053",
-          "file": "apitesting.spec.ts",
-          "line": 82,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "example.spec.ts",
-      "file": "example.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "has title",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 1903,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:08:02.094Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\example-has-title-firefox\\test-finished-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\example-has-title-firefox\\video.webm"
-                    }
-                  ]
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "a30a6eba6312f6b87ea5-f53a5ad453cd33dc57d5",
-          "file": "example.spec.ts",
-          "line": 3,
-          "column": 5
-        },
-        {
-          "title": "get started link",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2293,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:08:04.051Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\example-get-started-link-firefox\\test-finished-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\example-get-started-link-firefox\\video.webm"
-                    }
-                  ]
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "a30a6eba6312f6b87ea5-bfe080d6fe34297f494c",
-          "file": "example.spec.ts",
-          "line": 10,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "oct24automobileE2E.spec.ts",
-      "file": "oct24automobileE2E.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "clickonautomobile",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 30382,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts",
-                        "column": 26,
-                        "line": 44
-                      },
-                      "message": "Error: locator.fill: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#firstname')\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" id=\"firstname\" name=\"First Name\"/>\u001b[22m\n\u001b[2m    - fill(\"Ram\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    43 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying fill action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n\n   at ..\\src\\pages\\EnterInsuranceData.ts:44\n\n  42 | async enterInsurantData(data:automobile)\n  43 | {\n> 44 |     await this.firstName.fill(String(data.firstName));\n     |                          ^\n  45 |     await this.lastName.fill(String(data.lastName));\n  46 |     await this.dateofBirth.fill(String(data.dateofBirth));\n  47 |     await this.gender.click({force:true});\n    at EnterInsurantDataPage.enterInsurantData (C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts:44:26)\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\oct24automobileE2E.spec.ts:43:15"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:08:06.847Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox\\error-context.md"
-                    }
-                  ]
-                },
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 11356,
-                  "error": {
-                    "message": "Error: locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[value=\"Female\"]')\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"Gender\" value=\"Female\" id=\"genderfemale\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n",
-                    "stack": "Error: locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[value=\"Female\"]')\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"Gender\" value=\"Female\" id=\"genderfemale\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\n    at EnterInsurantDataPage.enterInsurantData (C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts:47:23)\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\oct24automobileE2E.spec.ts:43:5",
-                    "location": {
-                      "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts",
-                      "column": 23,
-                      "line": 47
-                    },
-                    "snippet": "\u001b[90m   at \u001b[39m..\\src\\pages\\EnterInsuranceData.ts:47\n\n\u001b[0m \u001b[90m 45 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlastName\u001b[33m.\u001b[39mfill(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39mlastName))\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mdateofBirth\u001b[33m.\u001b[39mfill(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39mdateofBirth))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mgender\u001b[33m.\u001b[39mclick({force\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mstreetAddress\u001b[33m.\u001b[39mfill(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39mstreetAddress)\u001b[33m,\u001b[39m {force\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39m\u001b[33mCountry\u001b[39m\u001b[33m.\u001b[39mselectOption(data\u001b[33m.\u001b[39m\u001b[33mCountry\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39m\u001b[33mZipcode\u001b[39m\u001b[33m.\u001b[39mfill(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39m\u001b[33mZipcode\u001b[39m))\u001b[33m;\u001b[39m\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts",
-                        "column": 23,
-                        "line": 47
-                      },
-                      "message": "Error: locator.click: Element is not visible\nCall log:\n\u001b[2m  - waiting for locator('[value=\"Female\"]')\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"Gender\" value=\"Female\" id=\"genderfemale\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\n\n   at ..\\src\\pages\\EnterInsuranceData.ts:47\n\n  45 |     await this.lastName.fill(String(data.lastName));\n  46 |     await this.dateofBirth.fill(String(data.dateofBirth));\n> 47 |     await this.gender.click({force:true});\n     |                       ^\n  48 |     await this.streetAddress.fill(String(data.streetAddress), {force:true});\n  49 |     await this.Country.selectOption(data.Country);\n  50 |     await this.Zipcode.fill(String(data.Zipcode));\n    at EnterInsurantDataPage.enterInsurantData (C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts:47:23)\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\oct24automobileE2E.spec.ts:43:5"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 1,
-                  "startTime": "2026-12-02T19:08:39.116Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry1\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry1\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry1\\error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry1\\trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts",
-                    "column": 23,
-                    "line": 47
-                  }
-                },
-                {
-                  "workerIndex": 4,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 30333,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts",
-                        "column": 26,
-                        "line": 44
-                      },
-                      "message": "Error: locator.fill: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#firstname')\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" id=\"firstname\" name=\"First Name\"/>\u001b[22m\n\u001b[2m    - fill(\"Ram\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    43 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying fill action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n\n   at ..\\src\\pages\\EnterInsuranceData.ts:44\n\n  42 | async enterInsurantData(data:automobile)\n  43 | {\n> 44 |     await this.firstName.fill(String(data.firstName));\n     |                          ^\n  45 |     await this.lastName.fill(String(data.lastName));\n  46 |     await this.dateofBirth.fill(String(data.dateofBirth));\n  47 |     await this.gender.click({force:true});\n    at EnterInsurantDataPage.enterInsurantData (C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\src\\pages\\EnterInsuranceData.ts:44:26)\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\oct24automobileE2E.spec.ts:43:15"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 2,
-                  "startTime": "2026-12-02T19:08:53.847Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry2\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry2\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-clickonautomobile-firefox-retry2\\error-context.md"
-                    }
-                  ]
-                }
-              ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "2c806a7fa68514d78204-efaf9d7a013c3f0af751",
-          "file": "oct24automobileE2E.spec.ts",
-          "line": 21,
-          "column": 5
-        },
-        {
-          "title": "truckinsurance",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 5,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 20892,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:09:26.522Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-truckinsurance-firefox\\test-finished-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\oct24automobileE2E-truckinsurance-firefox\\video.webm"
-                    }
-                  ]
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "2c806a7fa68514d78204-c49c1bc3220dd8f3b83c",
-          "file": "oct24automobileE2E.spec.ts",
-          "line": 81,
-          "column": 5
-        }
-      ]
-    },
-    {
-      "title": "report.spec.ts",
-      "file": "report.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "test",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "firefox",
-              "projectName": "firefox",
-              "results": [
-                {
-                  "workerIndex": 5,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 33382,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts",
-                        "column": 75,
-                        "line": 18
-                      },
-                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Apply the filter Get It Today' })\u001b[22m\n\n\n  16 |   await page.getByRole('searchbox', { name: 'Search Amazon.in' }).fill('dress');\n  17 |   await page.getByRole('button', { name: 'dresses for women western' }).click();\n> 18 |   await page.getByRole('link', { name: 'Apply the filter Get It Today' }).click();\n     |                                                                           ^\n  19 |   const page1Promise = page.waitForEvent('popup');\n  20 |   await page.locator('.a-link-normal', { hasText: 'Get It Today' }).first().click();\n  21 |   const page1 = await page1Promise;\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts:18:75"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-02T19:09:48.264Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox\\error-context.md"
-                    }
-                  ]
-                },
-                {
-                  "workerIndex": 6,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 44462,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts",
-                        "column": 29,
-                        "line": 19
-                      },
-                      "message": "Error: page.waitForEvent: Test timeout of 30000ms exceeded.\n=========================== logs ===========================\nwaiting for event \"popup\"\n============================================================\n\n  17 |   await page.getByRole('button', { name: 'dresses for women western' }).click();\n  18 |   await page.getByRole('link', { name: 'Apply the filter Get It Today' }).click();\n> 19 |   const page1Promise = page.waitForEvent('popup');\n     |                             ^\n  20 |   await page.locator('.a-link-normal', { hasText: 'Get It Today' }).first().click();\n  21 |   const page1 = await page1Promise;\n  22 |   await page.locator('#a-autoid-91-announce').click();\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts:19:29"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 1,
-                  "startTime": "2026-12-02T19:10:23.275Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry1\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry1\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry1\\error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry1\\trace.zip"
-                    }
-                  ]
-                },
-                {
-                  "workerIndex": 7,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 33243,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                    },
-                    {
-                      "location": {
-                        "file": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts",
-                        "column": 29,
-                        "line": 19
-                      },
-                      "message": "Error: page.waitForEvent: Test timeout of 30000ms exceeded.\n=========================== logs ===========================\nwaiting for event \"popup\"\n============================================================\n\n  17 |   await page.getByRole('button', { name: 'dresses for women western' }).click();\n  18 |   await page.getByRole('link', { name: 'Apply the filter Get It Today' }).click();\n> 19 |   const page1Promise = page.waitForEvent('popup');\n     |                             ^\n  20 |   await page.locator('.a-link-normal', { hasText: 'Get It Today' }).first().click();\n  21 |   const page1 = await page1Promise;\n  22 |   await page.locator('#a-autoid-91-announce').click();\n    at C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\tests\\report.spec.ts:19:29"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 2,
-                  "startTime": "2026-12-02T19:11:14.013Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry2\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry2\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\rpore\\Desktop\\PlaywrightProject\\Playwright Project 8pm Oct2026\\test-results\\report-test-firefox-retry2\\error-context.md"
-                    }
-                  ]
-                }
-              ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "de0b0b91aa0163f47401-052ad3b0bca7a6941a43",
-          "file": "report.spec.ts",
-          "line": 12,
+          "id": "585e792158ba09acd835-87d1fccaa769145376e9",
+          "file": "dbops.spec.ts",
+          "line": 6,
           "column": 5
         }
       ]
@@ -1019,11 +270,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-02T19:05:54.856Z",
-    "duration": 354395.094,
-    "expected": 6,
+    "startTime": "2026-12-03T17:48:12.089Z",
+    "duration": 992.0090000000001,
+    "expected": 2,
     "skipped": 0,
-    "unexpected": 2,
-    "flaky": 1
+    "unexpected": 0,
+    "flaky": 0
   }
 }
